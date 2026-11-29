@@ -4,7 +4,7 @@
 import { createClient } from 'npm:@supabase/supabase-js@2.45.4'
 import { encodeBase64, decodeBase64 } from 'jsr:@std/encoding@1.0.5/base64'
 
-const REPO = 'FoeFelaar010/Handleidingen'
+const REPO = 'melanchthon-mms/Handleidingen'
 const TAK = 'main'
 const MAX_MB = 20
 
