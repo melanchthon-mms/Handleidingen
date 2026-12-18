@@ -80,6 +80,14 @@ class Omzetter:
                 kop = ''.join(f'<th>{inline(c)}</th>' for c in rijen[0])
                 body = ''.join('<tr>' + ''.join(f'<td>{inline(c)}</td>' for c in rij) + '</tr>' for rij in rijen[1:])
                 uit.append(f'<div class="tw"><table><thead><tr>{kop}</tr></thead><tbody>{body}</tbody></table></div>'); continue
+            if r.startswith('```'):                     # codeblok
+                i, code = i + 1, []
+                while i < len(regels) and not regels[i].startswith('```'):
+                    code.append(regels[i]); i += 1
+                i += 1
+                uit.append('<div class="code"><pre>' + html.escape('\n'.join(code), quote=False) + '</pre></div>'); continue
+            if r.startswith('!plek '):                  # plek voor een screenshot die nog komt
+                uit.append(f'<aside class="blk ph"><p>📷 {inline(r[6:].strip())}</p></aside>'); i += 1; continue
             if r.startswith('??? '):                    # ??? Meer weten: titel ... ???
                 titel, i, binnen = r[4:].strip(), i + 1, []
                 while i < len(regels) and regels[i].strip() != '???':
