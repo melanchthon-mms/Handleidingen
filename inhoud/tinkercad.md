@@ -64,18 +64,6 @@ Je bouwt een 3D-ontwerp met blokken, cilinders en letters, net als met LEGO. Tin
 De kleur maakt niet uit voor de printer: die print in de kleur van het filament.
 ???
 
-# Oefen: bouw een zittende beer
-![Zo ziet je beer eruit](beeld/tinkercad/beer-klaar.webp){klein}
-+ Sleep een **bol** naar het werkvlak. Dit is het lijf.
-+ Sleep een tweede bol **op** het lijf. Tinkercad zet hem er vanzelf bovenop: dit is de kop.
-+ Maak een kleine bol voor een oor en zet hem op de kop. Druk op [[Ctrl + D]] en schuif de kopie met de pijltjestoetsen naar de andere kant.
-  ![Oor gekopieerd met Ctrl + D](beeld/tinkercad/beer-oren.webp){klein}
-+ Maak zo ook twee poten onder het lijf.
-+ Maak twee kleine bollen, klik op **Gat** en schuif ze half in de kop. Dit worden de ogen.
-  ![De ogen zijn grijze gaten](beeld/tinkercad/beer-ogen-gat.webp){klein}
-+ Druk op [[Ctrl + A]] en dan [[Ctrl + G]]. Kies een kleur. Klaar!
-!tip: Zit alles echt vast? | Klik op het kubusje linksboven op **FRONT** om recht van voren te kijken. Met [[Ctrl + ↑]] en [[Ctrl + ↓]] schuif je een vorm 1 mm omhoog of omlaag.
-
 # Exporteer voor de 3D-printer
 !info: Check eerst | Niets zweeft, alles staat op het werkvlak. | Gaten zijn gegroepeerd. | Niets is dunner dan 1 mm.
 + Klik op een leeg stuk werkvlak.
