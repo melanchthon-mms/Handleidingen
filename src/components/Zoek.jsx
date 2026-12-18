@@ -47,7 +47,7 @@ export default function Zoek() {
     <div className={`zoek${open ? ' open' : ''}`} ref={vak} role="search">
       <div className="zoek-veld">
         <svg className="zoek-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>
-        <input ref={invoer} type="search" value={vraag} placeholder="Zoek in de handleidingen" aria-label="Zoek in de handleidingen"
+        <input ref={invoer} type="search" value={vraag} placeholder="Zoeken" aria-label="Zoek in de handleidingen"
           autoComplete="off" enterKeyHint="search" aria-expanded={toon} aria-controls="zoek-res"
           onFocus={() => { setOpen(true); laadIndex() }} onChange={(e) => { setVraag(e.target.value); setOpen(true) }} onKeyDown={toets} />
       </div>

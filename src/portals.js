@@ -10,10 +10,10 @@ export const portalGroepen = [
     { naam: 'Teams', url: 'https://teams.microsoft.com/', img: 'ico-teams.webp' },
   ] },
   { titel: 'Ontwerpen, maken & programmeren', kort: 'Ontwerpen & maken', links: [
-    { naam: 'Adobe Express', url: 'https://express.adobe.com/edu/', img: 'logo-adobe.png' },
+    { naam: 'Adobe Express', url: 'https://express.adobe.com/', img: 'logo-adobe.png' },
     { naam: 'Tinkercad', url: 'https://www.tinkercad.com/', img: 'ico-tinkercad.webp' },
     { naam: 'MakeCode', url: 'https://makecode.microbit.org/', img: 'logo-makecode.png' },
     { naam: 'LEGO SPIKE', url: 'https://spike.legoeducation.com/', img: 'logo-lego.png' },
-    { naam: 'Clipchamp', url: 'https://www.microsoft365.com/launch/clipchamp', img: 'ico-clipchamp.webp' },
+    { naam: 'Clipchamp', url: 'https://app.clipchamp.com/', img: 'ico-clipchamp.webp' },
   ] },
 ]

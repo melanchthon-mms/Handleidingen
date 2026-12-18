@@ -1,0 +1,75 @@
+---
+titel: Excel 3 · Gevorderd
+sub: Excel laat zelf beslissen
+versie: 28.01
+start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
+---
+Maakt de kantine winst? Je laat Excel rekenen, beslissen en zelf kleuren:
+![Alleen de croissant kleurt rood](beeld/excel-3-gevorderd/09-alleen-de-croissant-kleurt-rood.webp)
+
+# Reken de winst uit
++ Typ de tabel: product, prijs, inkoop en verkocht.
+  ![Winst = omzet min kosten](beeld/excel-3-gevorderd/03-winst-omzet-min-kosten-trek-de-formules-.webp)
++ Typ in **E2** **=B2*D2** (omzet), in **F2** **=C2*D2** (kosten) en in **G2** **=E2-F2** (winst).
++ Trek de drie formules door tot rij 7.
++ Tel in rij 8 op met **=SOM(E2:E7)**.
+!tip | Kijk naar de croissant: hij kost de kantine meer dan hij oplevert.
+
+# Laat Excel beslissen met ALS
++ Typ in **H2**: **=ALS(G2>0;"Winst";"Verlies")**
+  ![Bij de croissant zegt Excel zelf Verlies](beeld/excel-3-gevorderd/04-trek-de-formule-door-bij-de-croissant-ze.webp)
++ Trek de formule door tot rij 7.
++ Tel hoeveel producten winst maken: **=AANTAL.ALS(H2:H7;"Winst")**
+  ![Excel telt 5 keer Winst](beeld/excel-3-gevorderd/05-excel-telt-5-keer-winst-in-h2-h7.webp)
+!letop | Gebruik een puntkomma **;** tussen de delen. Woorden zet je tussen **" "**.
+??? Meer weten: tekens in een vraag
+| Teken | Betekenis |
+| > | groter dan |
+| < | kleiner dan |
+| = | gelijk aan |
+| >= | groter dan of gelijk aan |
+| <= | kleiner dan of gelijk aan |
+Niets laten zien bij nee? Typ **""**. Bijvoorbeeld **=ALS(D2>=30;"Topper";"")**.
+???
+
+# Laat verlies vanzelf rood kleuren
++ Selecteer **G2** tot en met **G7** en klik op **Voorwaardelijke opmaak**.
+  ![Voorwaardelijke opmaak](beeld/excel-3-gevorderd/06-beeld.webp){klein}
++ Kies **Markeringsregels voor cellen** en **Kleiner dan...**
+  ![Kies Kleiner dan...](beeld/excel-3-gevorderd/07-het-submenu-kies-kleiner-dan.webp){klein}
++ Typ **0** en klik op **OK**.
+  ![Het venster Kleiner dan...](beeld/excel-3-gevorderd/08-het-venster-kleiner-dan.webp)
+!tip | Maak de inkoop van de croissant **1,20**. Het rood verdwijnt vanzelf.
+
+# Zet een cel vast met $
+Alle prijzen gaan **20%** omhoog. Het percentage staat in **E1**.
++ Typ in **C2**: **=B2*(1+$E$1)**
++ Trek de formule door. Alle prijzen worden duurder.
+  ![Met $E$1 blijft Excel naar E1 kijken](beeld/excel-3-gevorderd/11-beeld.webp){klein}
+!info: Onthoud | **E1** schuift mee als je doortrekt. **$E$1** blijft staan. Klik in de formule op E1 en druk op [[F4]].
+
+# Maak een blad per dag
++ Klik onderaan op het **plusje** voor een nieuw blad.
++ Klik met de rechtermuisknop op een blad, kies **Naam wijzigen** en typ **Maandag**. Maak ook **Dinsdag** en **Week**.
+  ![Bladen per dag](beeld/excel-3-gevorderd/12-beeld.webp){klein}
++ Typ op **Week**: **=**, klik op blad **Maandag**, klik op **G8**, typ **+**, klik op blad **Dinsdag**, klik op **G8** en druk op [[Enter]].
+  ![=Maandag!G8 is cel G8 op het blad Maandag](beeld/excel-3-gevorderd/13-maandag-g8-betekent-cel-g8-op-het-blad-m.webp){klein}
+!info: Klaar? | Winst is een formule. | ALS zegt zelf Winst of Verlies. | Verlies kleurt vanzelf rood. | Nieuwe prijzen gebruiken $E$1. | Lever je werkmap in via **Teams**.
+
+# Er gaat iets mis
+| Probleem | Wat doe je? |
+| #NAAM? bij ALS | Je bent de **" "** vergeten, of ALS is fout getypt. |
+| Excel accepteert de formule niet | Gebruik een puntkomma **;**, geen komma. |
+| Na doortrekken klopt rij 3 niet | Maak van E1 **$E$1** met [[F4]]. |
+| De kleur verandert niet mee | Selecteer G2:G7 en maak de regel opnieuw. |
+| #VERW! | De formule kijkt naar een cel of blad dat weg is. Maak hem opnieuw. |
+| Een kleur die ik niet meer wil | **Voorwaardelijke opmaak**, **Regels wissen**. |
+
+# Begrippen
+| Woord | Betekenis |
+| Winst | Omzet min kosten. Negatief = verlies. |
+| ALS | Stelt een vraag en kiest tussen twee antwoorden. |
+| AANTAL.ALS | Telt alleen cellen die aan een voorwaarde voldoen. |
+| Voorwaardelijke opmaak | Een kleur die vanzelf verandert. |
+| Vaste cel ($) | Een cel die niet meeschuift, zoals $E$1. |
+| Werkblad | Eén blad in je werkmap, zoals Maandag. |

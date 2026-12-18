@@ -45,6 +45,15 @@ export function verfraai(html, sectie) {
     if (w && w < 300 && !f.matches('.multi, .tel')) f.style.maxWidth = `${w}px`
   })
 
+  // Kader met de titel "Meer weten ..." (Word: Blok Info) staat dichtgeklapt: alleen voor wie meer wil weten
+  body.querySelectorAll('aside.blk').forEach((a) => {
+    const t = a.querySelector('.blk-t')
+    if (!t || !/^meer weten/i.test(t.textContent.trim())) return
+    const d = doc.createElement('details'); d.className = 'meer'
+    const s = doc.createElement('summary'); s.textContent = t.textContent.trim()
+    t.remove(); d.append(s, ...a.childNodes); a.replaceWith(d)
+  })
+
   // tussenkoppen krijgen een adres, zodat het menu ernaartoe kan springen
   const koppen = [...body.querySelectorAll('h3')].map((h, i) => {
     h.id = `${sectie.id}--${i + 1}`

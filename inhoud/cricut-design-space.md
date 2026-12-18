@@ -1,0 +1,92 @@
+---
+titel: Snijden en persen met Cricut
+sub: Van ontwerp in Design Space tot opdruk op een pet
+versie: 28.01
+start: Open **Cricut Design Space** (Windows-toets, typ **cricut**). Je bent al ingelogd met het Cricut-account van school.
+---
+Je ontwerpt, snijdt het uit strijkvinyl, haalt het overbodige vinyl weg en perst het met je docent op een pet.
+![Van ontwerp tot pet in vier stappen](beeld/cricut-design-space/02-van-ontwerp-tot-pet-in-vier-stappen.webp)
+!letop | Koop nooit iets. Klik niet op **Start gratis proefperiode** of **Cricut Access**.
+
+# Start een project
++ Klik links op **Nieuw** [1].
+  ![Wat wil je maken?](beeld/cricut-design-space/05-beeld.webp)
++ Kies **Iron-On-accessoires** en klik op **Begin met ontwerpen**.
++ Kies **Pet**. Zie je dat niet? Kies **Leeg canvas**.
++ Klik op het **potlood** [9] en typ een naam met jouw naam erin.
+
+# Maak je ontwerp
++ Klik op **Tekst** [5] en typ je tekst. Of klik op **Afbeeldingen** [4].
++ Kies een **dik** lettertype [17].
+  ![Tekst op het canvas](beeld/cricut-design-space/08-beeld.webp){klein}
++ Maak het ongeveer **10 cm breed** en niet hoger dan **5 cm** [19].
++ Tekst? Klik op **•••** [23], **Combineren** en voeg de letters samen.
+  ![Letters samenvoegen](beeld/cricut-design-space/10-beeld.webp){klein}
+!tip | Plaatjes zoeken? Klik op het filter [24] en vink **Gratis** aan.
+
+# Spiegel en snijd
++ Klik rechtsboven op **Maken** [14] en kies **Op de mat**, **30,5 × 30,5 cm**.
++ Zet **Spiegelen** aan. Je tekst staat nu achterstevoren. Klik op **Doorgaan**.
+  ![Gespiegeld op de mat](beeld/cricut-design-space/17-gespiegeld-de-tekst-staat-achterstevoren.webp){klein}
++ Kies het materiaal, bijvoorbeeld **Everyday Iron-On**.
++ Leg het vinyl op de **groene mat**, glanzende kant naar beneden.
+  ![Vinyl op de snijmat](beeld/cricut-design-space/18-zo-leg-je-het-strijkvinyl-op-de-snijmat.webp)
++ Druk op de knipperende **laadknop**, dan op de **startknop**. Klaar? Weer de **laadknop**.
+!letop | Vingers weg bij de rollers zolang de Cricut bezig is.
+??? Meer weten: waarom spiegelen?
+Je perst het vinyl met de folie naar boven op de pet. Dan draait je ontwerp om. Daarom snijd je het gespiegeld.
+![Waarom je strijkvinyl spiegelt](beeld/cricut-design-space/16-waarom-je-strijkvinyl-spiegelt.webp)
+???
+
+# Wied het vinyl
++ Leg de mat ondersteboven en buig de **mat** weg van het vinyl.
++ Trek het vinyl rond je ontwerp eraf. Begin in een hoek.
++ Haal kleine stukjes weg met het **wiedhaakje**, zoals de binnenkant van een o.
+!plek Foto volgt: vinyl wieden met het wiedhaakje
+
+# Pers op de pet (met je docent)
++ Zet de **persvorm** in de pet. Je docent verwarmt de pet kort voor.
++ Leg je ontwerp op de pet, folie naar boven. Zet het vast met **hittebestendige tape**.
++ Druk op start, druk de pers licht op je ontwerp en beweeg langzaam heen en weer.
++ Zet de pers terug op de **veiligheidsvoet**.
++ Trek de folie er langzaam af als je docent zegt dat het mag.
+!veilig | De Hat Press wordt tot 205 °C heet. Alleen met je docent. Altijd terug op de voet.
+!plek Foto volgt: persen met de Hat Press op de pet
+
+# Alle knoppen
+![Het canvas van Design Space](beeld/cricut-design-space/06-het-canvas-van-design-space.webp)
+| Nr | Knop | Wat doe je ermee? |
+| [1] | Nieuw | Nieuw project |
+| [3] | Vormen | Cirkel, ster, hart |
+| [4] | Afbeeldingen | Plaatje uit de bibliotheek |
+| [5] | Tekst | Tekst toevoegen |
+| [6] | Uploaden | Eigen plaatje (SVG werkt best) |
+| [r7] | Create AI | Alleen als je docent het goed vindt |
+| [9] | Projectnaam | Naam geven |
+| [10] | Ongedaan maken | Stap terug |
+| [11] | Snijmachine instellen | Cricut verbinden |
+| [12] | Proefperiode | Betaald: niet aanklikken |
+| [13] | Voorbeeld | Ontwerp op de pet bekijken |
+| [14] | Maken | Klaarmaken om te snijden |
+| [17] | Lettertype | Ander lettertype |
+| [19] | Formaat | Breedte en hoogte in cm |
+
+# Er gaat iets mis
+| Probleem | Wat doe je? |
+| Tekst staat verkeerd om op de pet | Spiegelen vergeten. Snijd opnieuw met Spiegelen aan. |
+| Vinyl niet goed doorgesneden | Goed materiaal gekozen? Vraag je docent. |
+| Letters vallen los | Voeg ze samen met **Combineren** voor je snijdt. |
+| Vinyl krult bij het wieden | Buig de mat weg, niet het vinyl. |
+| Design Space vraagt om te betalen | Kies iets met het filter **Gratis**. |
+| USB-verbinding mislukt | Cricut uit en aan, kabel controleren, **Opnieuw proberen**. |
+| Rechtsboven staat **Snijmachine instellen** | Cricut aan, klik erop, kies **Cricut Maker 4** en **USB**. |
+| Lampje rood | Vraag je docent. Paars = update, even wachten. |
+
+# Begrippen
+| Woord | Betekenis |
+| Strijkvinyl | Vinyl dat je met warmte op stof perst (Iron-On). |
+| Spiegelen | Ontwerp omdraaien zodat het op de stof goed staat. |
+| Snijmat | Plakkerige mat waarop je het vinyl legt. |
+| Wieden | Het vinyl weghalen dat je niet nodig hebt. |
+| Hat Press | Gebogen pers voor petten. |
+| Veiligheidsvoet | Houder waarop de hete pers altijd terug moet. |

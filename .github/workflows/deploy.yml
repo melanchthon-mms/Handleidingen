@@ -28,6 +28,8 @@ jobs:
         run: pip install python-docx==1.1.2 Pillow==11.0.0
       - name: Word naar site
         run: python scripts/word-naar-json.py
+      - name: Tekst naar site
+        run: python scripts/tekst-naar-json.py
 
       - name: Node klaarzetten
         uses: actions/setup-node@v4

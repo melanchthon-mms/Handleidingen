@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import Icoon from '../components/Icoon.jsx'
 import { maakCodeblokken } from '../arduino.js'
 import { groepen } from '../catalogus.js'
-import { verfraai } from '../opmaak.js'
+import { klaarVan, opVerandering, zetKlaar, zetLaatst } from '../voortgang.js'
+import { isNaslag, zonderNummer } from '../hoofdstukken.js'
 
 function voegKopieerknopToe(pre) {
   const box = pre.parentElement
@@ -118,142 +119,133 @@ function Hoofdstuk({ html, extras = [] }) {
   return delen
 }
 
-// Knop rechtsonder om terug naar boven te gaan; verschijnt pas als je een stuk gescrold hebt
-function NaarBoven() {
-  const [toon, setToon] = useState(false)
-  useEffect(() => {
-    const f = () => setToon(scrollY > 1200)
-    addEventListener('scroll', f, { passive: true })
-    return () => removeEventListener('scroll', f)
-  }, [])
-  if (!toon) return null
-  return <button type="button" className="omhoog" onClick={() => scrollTo({ top: 0, behavior: 'smooth' })}>↑ Naar boven</button>
+function useKlaar(slug) {
+  const [klaar, set] = useState(() => klaarVan(slug))
+  useEffect(() => opVerandering(() => set(klaarVan(slug))), [slug])
+  return klaar
 }
 
-export default function Handleiding({ item, anker, navOpen, setNavOpen }) {
-  const [data, setData] = useState(null)
-  const [fout, setFout] = useState(false)
-  const [actief, setActief] = useState(null)
+// Eén hoofdstuk per pagina. De startpagina (#/slug) laat eerst zien wat je gaat maken en welke taken er zijn.
+export default function Handleiding({ item, anker, actief, pagina, fout, hoofdstukken }) {
   const mainRef = useRef(null)
+  const klaar = useKlaar(item.slug)
 
   useEffect(() => {
-    let weg = false
-    setData(null); setFout(false)
-    fetch(`data/${item.slug}.json?v=${__BOUW__}`)
-      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json() })
-      .then((d) => { if (!weg) setData(d) })
-      .catch(() => { if (!weg) setFout(true) })
-    return () => { weg = true }
-  }, [item.slug])
+    if (!pagina) { document.title = 'Handleidingen'; return }
+    const h = hoofdstukken.find((x) => x.id === actief)
+    document.title = `${h ? `${zonderNummer(h.titel)} · ` : ''}${item.titel} · Handleidingen`
+  }, [pagina, actief, item.titel])
 
-  // HTML uit de omzetter netjes maken (zie opmaak.js); "· PORT" hoort niet in de ondertitel
-  const pagina = useMemo(() => data && {
-    intro: verfraai(data.intro, { id: 'intro', titel: data.titel }).html,
-    sub: (data.sub || '').replace(/\s*·\s*PORT\b/g, ''),
-    secties: data.secties.map((s) => ({ ...s, ...verfraai(s.html, s) })),
-  }, [data])
-
-  // de naam van de tegel voorop: zo heten Word 1 en Word 2 niet allebei "Schrijven met Word"
-  useEffect(() => {
-    if (!data) { document.title = 'Handleidingen'; return }
-    document.title = `${item.titel === data.titel ? data.titel : `${item.titel}: ${data.titel}`} · Handleidingen`
-  }, [data, item.titel])
-
-  // na laden: naar het gekozen hoofdstuk, anders naar boven
+  // naar een tussenkop, anders naar boven; onthouden waar je was
   useEffect(() => {
     if (!pagina) return
-    const el = anker && document.getElementById(anker)
-    if (el) el.scrollIntoView()
-    else if (!anker) window.scrollTo(0, 0)
-  }, [pagina, anker])
+    const el = anker && anker !== actief && document.getElementById(anker)
+    if (el) el.scrollIntoView(); else window.scrollTo(0, 0)
+    if (actief) zetLaatst(item.slug, actief)
+  }, [pagina, anker, actief])
 
-  // Arduino-code als codeblok (oude Word-bestanden), en een kopieerknop bij elk codeblok uit stijl Code (v27)
+  // filmpjes uit de tekstbestanden (figure.lus): spelen als gifje zolang ze in beeld zijn, klikken = stil of verder
+  useEffect(() => {
+    const main = mainRef.current
+    if (!pagina || !main) return
+    const films = [...main.querySelectorAll('figure.lus video')]
+    const rustig = matchMedia('(prefers-reduced-motion: reduce)').matches
+    const io = 'IntersectionObserver' in window && !rustig && new IntersectionObserver((es) => {
+      for (const en of es) { const v = en.target; if (en.isIntersecting && !v.dataset.stil) v.play().catch(() => {}); else v.pause() }
+    }, { threshold: 0.5 })
+    const weg = films.map((v) => {
+      const knop = v.closest('.lus-knop'); const play = knop?.querySelector('.lus-play')
+      const toon = () => { if (play) play.hidden = !v.paused }
+      const klik = () => { if (v.paused) { delete v.dataset.stil; v.play().catch(() => {}) } else { v.dataset.stil = '1'; v.pause() } }
+      v.addEventListener('play', toon); v.addEventListener('pause', toon); knop?.addEventListener('click', klik)
+      if (io) io.observe(v)
+      return () => { v.removeEventListener('play', toon); v.removeEventListener('pause', toon); knop?.removeEventListener('click', klik) }
+    })
+    return () => { io && io.disconnect(); weg.forEach((f) => f()) }
+  }, [pagina, actief])
+
   useEffect(() => {
     if (!pagina || !mainRef.current) return
     if (item.slug === 'arduino') maakCodeblokken(mainRef.current)
     mainRef.current.querySelectorAll('.code > pre').forEach(voegKopieerknopToe)
-  }, [pagina, item.slug])
-
-  // huidig hoofdstuk oplichten in het menu
-  useEffect(() => {
-    if (!pagina || !('IntersectionObserver' in window)) return
-    const io = new IntersectionObserver((es) => {
-      for (const en of es) if (en.isIntersecting) setActief(en.target.id)
-    }, { rootMargin: '-15% 0px -75% 0px' })
-    document.querySelectorAll('section.ch').forEach((s) => io.observe(s))
-    return () => io.disconnect()
-  }, [pagina])
+  }, [pagina, item.slug, actief])
 
   if (fout) {
     return (
-      <main id="main" className="home">
-        <p className="crumb"><a href="#/">Alle handleidingen</a> / {item.groep}</p>
+      <main id="main" className="pag">
         <h1>{item.titel}</h1>
         <p>Deze handleiding staat nog niet online. Probeer het later nog eens.</p>
       </main>
     )
   }
-  if (!pagina) return <main id="main" className="home"><p className="laden">Handleiding laden…</p></main>
+  if (!pagina) return <main id="main" className="pag"><p className="laden">Handleiding laden…</p></main>
 
   const { perSectie, los } = verdeelExtras(item.extras, pagina.secties)
-  const hoofdstukken = [...pagina.secties.map((s) => ({ id: s.id, titel: s.titel, koppen: s.koppen })), ...(los.length ? [{ id: 'uitproberen', titel: 'Uitproberen', koppen: [] }] : [])]
-  // volgende handleiding in dezelfde groep, voor onderaan de pagina
+  const taken = hoofdstukken.filter((h) => !isNaslag(h.titel))
+  const uitleg = item.slug.startsWith('wat-is-')   // informatiedocument: lezen, geen taken
   const buren = groepen.find((g) => g.titel === item.groep)?.items || []
-  const volgende = buren[buren.findIndex((it) => it.slug === item.slug) + 1]
+  const volgendeHl = buren[buren.findIndex((it) => it.slug === item.slug) + 1]
 
-  return (
-    <div className="layout">
-      <nav id="nav" className={`nav${navOpen ? ' open' : ''}`} aria-label="Hoofdstukken">
-        <a className="back" href="#/">Alle handleidingen</a>
-        <p className="nav-t">{item.titel}</p>
-        <ol>
-          {hoofdstukken.map((h) => (
-            <li key={h.id}>
-              <a href={`#/${item.slug}/${h.id}`} aria-current={actief === h.id ? 'true' : undefined} onClick={() => setNavOpen(false)}>{h.titel}</a>
-              {/* lang hoofdstuk: de tussenkoppen (Stap 1, Stap 2 …) erbij zolang je in dat hoofdstuk bent */}
-              {actief === h.id && h.koppen.length >= 3 && (
-                <ol>
-                  {h.koppen.map((k) => <li key={k.id}><a href={`#/${item.slug}/${k.id}`} onClick={() => setNavOpen(false)}>{k.titel}</a></li>)}
-                </ol>
-              )}
-            </li>
+  // startpagina
+  if (!actief) {
+    const eerste = taken.find((t) => !klaar.includes(t.id)) || taken[0]
+    const begonnen = taken.some((t) => klaar.includes(t.id))
+    return (
+      <main id="main" className="pag" ref={mainRef}>
+        <div className="pag-kop">
+          <Icoon naam={item.icoon} maat={56} />
+          <div>
+            <h1>{pagina.titel} {item.beta && <span className="beta">Beta</span>}</h1>
+            {pagina.sub && <p className="sub" dangerouslySetInnerHTML={{ __html: pagina.sub }} />}
+          </div>
+        </div>
+        {item.beta && <aside className="beta-note"><b>Beta</b>Aan deze handleiding wordt nog gewerkt. Klopt er iets niet? Zeg het tegen je docent.</aside>}
+        {eerste && <a className="grote-knop" href={`#/${item.slug}/${eerste.id}`}>{begonnen ? 'Ga verder' : 'Begin'}: {zonderNummer(eerste.titel)} →</a>}
+        <div className="inhoud" dangerouslySetInnerHTML={{ __html: pagina.intro }} />
+        <h2 className="pag-h">{uitleg ? 'Wat je leest' : 'De taken'}</h2>
+        <ol className="takenlijst">
+          {taken.map((t, i) => (
+            <li key={t.id}><a href={`#/${item.slug}/${t.id}`} className={klaar.includes(t.id) ? 'af' : undefined}>
+              <span className="zb-nr" aria-hidden="true">{klaar.includes(t.id) ? '✓' : i + 1}</span>{zonderNummer(t.titel)}</a></li>
           ))}
         </ol>
-      </nav>
-      <main id="main" ref={mainRef}>
-        <div className="hero">
-          <p className="crumb"><a href="#/">Alle handleidingen</a> / {item.groep} / {item.titel}</p>
-          <div className="title">
-            <Icoon naam={item.icoon} maat={56} />
-            <div>
-              <h1>{data.titel} {item.beta && <span className="beta">Beta</span>}</h1>
-              {pagina.sub && <p className="sub" dangerouslySetInnerHTML={{ __html: pagina.sub }} />}
-            </div>
-          </div>
-          {item.beta && (
-            <aside className="beta-note"><b>Beta</b>Aan deze handleiding wordt nog gewerkt. Er kan nog iets veranderen of ontbreken. Klopt er iets niet? Zeg het tegen je docent.</aside>
-          )}
-          <div dangerouslySetInnerHTML={{ __html: pagina.intro }} />
-        </div>
-        {pagina.secties.map((s) => (
-          <section id={s.id} className="ch" key={s.id}>
-            <h2>{s.titel}</h2>
-            <Hoofdstuk html={s.html} extras={perSectie[s.id]} />
-          </section>
-        ))}
-        {los.length > 0 && (
-          <section id="uitproberen" className="ch">
-            <h2>Uitproberen</h2>
-            {los.map((x) => <Extra key={x.src || x.video} x={x} />)}
-          </section>
-        )}
-        <p className="einde">
-          <a href="#/">‹ Alle handleidingen</a>
-          {volgende && <a className="hoofd" href={`#/${volgende.slug}`}>Verder met {volgende.titel} ›</a>}
-        </p>
-        <footer className="foot">Handleidingen · Melanchthon Mavo Schiebroek · versie {data.versie}</footer>
-        <NaarBoven />
+        <footer className="foot">Handleidingen · Melanchthon Mavo Schiebroek · versie {pagina.versie}</footer>
       </main>
-    </div>
+    )
+  }
+
+  const i = hoofdstukken.findIndex((h) => h.id === actief)
+  const h = hoofdstukken[i]
+  const sectie = pagina.secties.find((s) => s.id === actief)
+  const vorige = hoofdstukken[i - 1]
+  const taakNr = taken.findIndex((t) => t.id === actief)
+  // na de laatste taak niet door naar Opzoeken, maar klaar
+  const volgende = taakNr >= 0 ? taken[taakNr + 1] : hoofdstukken[i + 1]
+  const isAf = klaar.includes(actief)
+
+  return (
+    <main id="main" className="pag" ref={mainRef}>
+      <p className="pag-boven">{taakNr >= 0 ? `${uitleg ? 'Deel' : 'Taak'} ${taakNr + 1} van ${taken.length}` : 'Opzoeken'}</p>
+      <h1>{zonderNummer(h.titel)}</h1>
+      <div className="inhoud">
+        {sectie ? <Hoofdstuk html={sectie.html} extras={perSectie[sectie.id]} />
+          : los.map((x) => <Extra key={x.src || x.video} x={x} />)}
+      </div>
+      <div className="pag-eind">
+        {taakNr >= 0 && (
+          <button type="button" className={`vink${isAf ? ' aan' : ''}`} aria-pressed={isAf}
+            onClick={() => { zetKlaar(item.slug, actief, !isAf); if (!isAf && volgende) location.hash = `#/${item.slug}/${volgende.id}` }}>
+            {uitleg ? (isAf ? (volgende ? '✓ Gelezen' : '✓ Klaar! Je hebt alles gelezen') : volgende ? 'Gelezen? Ga verder' : 'Gelezen? Vink af')
+              : isAf ? (volgende ? '✓ Gelukt' : '✓ Klaar! Je hebt alle taken gedaan') : volgende ? 'Gelukt? Vink af en ga verder' : 'Gelukt? Vink af'}
+          </button>
+        )}
+        <div className="pag-nav">
+          {vorige ? <a href={`#/${item.slug}/${vorige.id}`}>← {zonderNummer(vorige.titel)}</a> : <a href={`#/${item.slug}`}>← Start</a>}
+          {volgende ? <a className="r" href={`#/${item.slug}/${volgende.id}`}>{zonderNummer(volgende.titel)} →</a>
+            : volgendeHl ? <a className="r" href={`#/${volgendeHl.slug}`}>Verder met {volgendeHl.titel} →</a> : <a className="r" href="#/">Alle handleidingen →</a>}
+        </div>
+      </div>
+      <footer className="foot">{item.titel} · versie {pagina.versie}</footer>
+    </main>
   )
 }

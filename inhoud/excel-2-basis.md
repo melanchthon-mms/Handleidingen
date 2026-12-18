@@ -1,0 +1,84 @@
+---
+titel: Excel 2 · Basis
+sub: Rekenen met hele rijen tegelijk
+versie: 28.01
+start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
+---
+De schoolkantine is open. Je laat Excel uitrekenen hoeveel de kantine verdient, en maakt er een grafiek van:
+![Zo ziet je grafiek eruit](beeld/excel-2-basis/17-zo-ziet-je-grafiek-eruit-de-kleuren-kunn.webp)
+!letop | Typ nooit zelf een uitkomst. Laat Excel rekenen met een **formule**.
+
+# Typ de verkoop van maandag
++ Typ de prijslijst uit Excel 1 over, of open je bestand van Excel 1.
++ Typ in **C1** **Verkocht** en in **D1** **Omzet**.
++ Typ de aantallen in kolom C: **34, 27, 18, 22, 41, 29**.
+  ![Je begint met deze tabel: kolom D is nog leeg](beeld/excel-2-basis/03-je-begint-met-deze-tabel-kolom-d-is-nog-.webp)
+
+# Reken de omzet uit
++ Klik op **D2** en typ **=B2*C2**. Druk op [[Enter]].
+  ![Prijs keer aantal](beeld/excel-2-basis/06-beeld.webp)
++ Klik op **D2**. Sleep het groene **blokje** rechtsonder naar **D7**.
+  ![Doortrekken met de vulgreep](beeld/excel-2-basis/07-beeld.webp){klein}
++ Excel past de formule zelf aan voor elke rij.
+  ![De formules en de uitkomsten](beeld/excel-2-basis/09-beeld.webp){klein}
+
+# Tel alles op met SOM
++ Typ in **A8** **Totaal** en klik op **D8**.
++ Klik op **AutoSom** [11] of druk op [[Alt + =]].
++ Controleer het bereik **D2:D7** en druk op [[Enter]].
+  ![D2:D7 betekent: van D2 tot en met D7](beeld/excel-2-basis/10-d2-d7-betekent-van-d2-tot-en-met-d7.webp)
++ Maak de tosti's **35**. Alles rekent vanzelf opnieuw.
+??? Meer weten: GEMIDDELDE, MAX en MIN
+| Typ | Wat rekent Excel uit? |
+| =SOM(C2:C7) | Alle aantallen opgeteld |
+| =GEMIDDELDE(C2:C7) | Gemiddeld verkocht per product |
+| =MAX(B2:B7) | De hoogste prijs |
+| =MIN(B2:B7) | De laagste prijs |
+Naam vergeten? Klik op **fx** [13] naast de formulebalk en zoek de functie.
+![Functie invoegen](beeld/excel-2-basis/13-beeld.webp){klein}
+???
+
+# Sorteer: wat verkoopt het best?
++ Klik op één cel in de kolom **Omzet**.
++ Klik op **Sorteren en filteren** [12] en kies **Sorteren van Z naar A**.
+  ![Sorteren van Z naar A](beeld/excel-2-basis/14-beeld.webp){klein}
+!letop | Selecteer nooit één hele kolom. Dan raken de prijzen los van de producten. Mis? Druk op [[Ctrl + Z]].
+
+# Maak een grafiek
++ Selecteer **A1** tot en met **A7**.
++ Houd [[Ctrl]] ingedrukt en selecteer **D1** tot en met **D7**.
++ Klik op **Invoegen** en **Aanbevolen grafieken** [14]. Kies **Gegroepeerde kolom**.
+  ![De knop Aanbevolen grafieken](beeld/excel-2-basis/16-het-tabblad-invoegen-de-knop-aanbevolen-.webp){klein}
++ Klik op de titel en typ **Omzet maandag**.
+!info: Klaar? | Bij elk product staat een formule. | Het totaal is een SOM. | Na sorteren hoort alles nog bij elkaar. | Je grafiek heeft een titel. | Lever je werkmap in via **Teams**.
+
+# Alle knoppen
+![Tabblad Start en de formulebalk](beeld/excel-2-basis/04-tabblad-start-en-de-formulebalk.webp)
+![Tabblad Invoegen](beeld/excel-2-basis/05-tabblad-invoegen.webp)
+| Nr | Knop | Sneltoets of uitleg |
+| [11] | AutoSom | Alt + = |
+| [12] | Sorteren en filteren | Ctrl + Shift + L (filter) |
+| [13] | Functie invoegen (fx) | Alle functies op een rij |
+| [14] | Grafieken | Tabblad Invoegen |
+
+# Er gaat iets mis
+| Probleem | Wat doe je? |
+| Ik zie #NAAM? | De naam van de functie is fout getypt. Verbeter met [[F2]]. |
+| Ik zie #WAARDE! | Er staat tekst, zoals "34 stuks". Typ alleen het getal. |
+| Ik zie ##### | De kolom is te smal. Maak hem breder. |
+| Mijn totaal klopt niet | Kijk in de formulebalk of het bereik klopt. |
+| Na sorteren klopt niets meer | Druk meteen op [[Ctrl + Z]]. |
+
+# Begrippen
+| Woord | Betekenis |
+| Functie | Een kant-en-klare som met een naam, zoals SOM. |
+| Bereik | Een groep cellen, zoals D2:D7. |
+| Doortrekken | Een formule kopiëren met het blokje rechtsonder (de vulgreep). |
+| Omzet | Al het geld dat binnenkomt: prijs keer aantal. |
+
+# Snelkaart
+| Sneltoets | Wat doet het? |
+| Alt + = | AutoSom |
+| Ctrl + D | Formule naar beneden doortrekken |
+| Ctrl + Shift + L | Filter aan of uit |
+| Ctrl + ` | Formules laten zien |
