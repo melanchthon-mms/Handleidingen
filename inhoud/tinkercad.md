@@ -1,7 +1,7 @@
 ---
 titel: Tinkercad
 sub: Maak je eigen 3D-ontwerp en zet het klaar voor de 3D-printer
-versie: 28.01
+versie: 28.02
 start: Ga in Edge naar **tinkercad.com/joinclass**. Log in met de klascode en je bijnaam van je docent.
 ---
 Je bouwt een 3D-ontwerp met blokken, cilinders en letters, net als met LEGO. Tinkercad slaat zelf op.
@@ -27,7 +27,8 @@ Je bouwt een 3D-ontwerp met blokken, cilinders en letters, net als met LEGO. Tin
 # Geef je vorm de goede maat
 !film[De maat aanpassen](extra/tinkercad-02-maat-aanpassen)
 + Klik je vorm aan.
-+ Klik op een getal en typ de maat in millimeters.
++ Houd je muis op een **wit hoekje**. De maten verschijnen.
++ Klik op een getal, typ de maat in millimeters en druk op [[Enter]].
 !tip | Sleep je aan een wit hoekje met [[Shift]] ingedrukt? Dan blijft de vorm in verhouding.
 ??? Meer weten: alle blokjes en pijlen
 ![Blokjes, pijlen en getallen rond een vorm](beeld/tinkercad/vorm-aanpassen.webp)
@@ -49,10 +50,14 @@ Je bouwt een 3D-ontwerp met blokken, cilinders en letters, net als met LEGO. Tin
 
 # Maak een gat
 !film[Een gat maken](extra/tinkercad-07-gat-maken)
-+ Sleep een cilinder naar je vorm en klik rechtsboven op **Gat** [o24].
++ Sleep een cilinder naar het werkvlak. Klik in het vormvenster op **Gat**.
+  ![Klik op Gat](beeld/tinkercad/gat-knop.webp){klein}
 + Schuif het gat in je vorm. Maak het gat hoger dan je vorm.
 + Kies allebei de vormen met [[Shift]] + klik en druk op [[Ctrl + G]].
-!letop: Nog een laagje in het gat? | Maak het gat hoger. Gebruik [[Ctrl + G]], niet [[Ctrl + B]].
+  ![Ctrl + G geeft groepstype verbinding](beeld/tinkercad/groepstype.webp){klein}
++ Klik naast je vorm. Het gat is nu uitgesneden.
+  ![Het gat is uitgesneden](beeld/tinkercad/gat-resultaat.webp){klein}
+!letop: Gat niet uitgesneden? | Je hebt een **bundelgroep** gemaakt ([[Ctrl + B]] of de eerste groepknop). Klik je groep aan en kies bij **Groepstype** de middelste knop (**verbinding**).
 ??? Meer weten: uitlijnen en kleur
 !film[Uitlijnen: het gat precies in het midden](extra/tinkercad-08-uitlijnen)
 !film[Degroeperen en een kleur kiezen](extra/tinkercad-09-degroeperen-en-kleur)
@@ -76,22 +81,24 @@ De kleur maakt niet uit voor de printer: die print in de kleur van het filament.
 | 4 | Dupliceren | Ctrl + D |
 | 5 | Verwijderen | Delete |
 | 6 | Ongedaan maken | Ctrl + Z |
-| 10 | Groeperen (voor gaten) | Ctrl + G |
+| 9 | Bundelgroep (niet voor gaten) | Ctrl + B |
+| 10 | Groeperen: verbinding (voor gaten) | Ctrl + G |
 | 11 | Groep opheffen | Ctrl + Shift + G |
 | 12 | Uitlijnen | L |
 | 13 | Spiegelen | M |
 | 16 | Exporteren | |
 | 19 | Alles in beeld | F |
-| 23 | Vast | |
-| 24 | Gat | |
+| 23 | Vast | S |
+| 24 | Gat | H |
 | 27 | Liniaal | R |
 
 # Er gaat iets mis
 | Probleem | Wat doe je? |
 | Ik kan niet inloggen | Typ de klascode zonder spaties. Bijnaam kwijt? Vraag je docent. |
-| Ik zie mijn ontwerp niet meer | Druk op [[F]]. |
+| Ik zie mijn ontwerp niet meer | Druk op [[F]] of klik links op het **huisje**. |
 | Ik heb iets fout gedaan | Druk op [[Ctrl + Z]]. Dat kan vaker. |
-| Het gat wordt niet uitgesneden | Kies het gat en de vorm. Druk op [[Ctrl + G]]. |
+| Het gat wordt niet uitgesneden | Kies het gat en de vorm. Druk op [[Ctrl + G]], niet [[Ctrl + B]]. Of kies bij **Groepstype** de middelste knop. |
+| Nog een dun laagje in het gat | Het gat is niet hoog genoeg. Klik de groep aan, [[Ctrl + Shift + G]], maak het gat hoger en groepeer opnieuw. |
 | Mijn vorm zweeft | Klik hem aan en druk op [[D]]. |
 | Ik kan een vorm niet verplaatsen | Hij zit vast. Klik op het slotje of druk op [[Ctrl + L]]. |
 
@@ -100,5 +107,5 @@ De kleur maakt niet uit voor de printer: die print in de kleur van het filament.
 | Werkvlak | Het blauwe raster waarop je bouwt. |
 | Vast | Een vorm die geprint wordt. |
 | Gat | Een vorm die materiaal weghaalt. |
-| Groeperen | Vormen samenvoegen tot één geheel. |
+| Groeperen | Vormen samenvoegen. **Verbinding** snijdt gaten uit, een **bundelgroep** niet. |
 | STL | Het bestand dat je naar de 3D-printer brengt. |
