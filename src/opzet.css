@@ -134,3 +134,11 @@ kbd{font:inherit;font-size:.85em;font-weight:700;padding:.05rem .35rem;border-ra
   .pag-nav a{max-width:100%}
 }
 @media print{.zb,.balk,.zb-scherm,.pag-eind{display:none !important}.app.menu-open .kolom{margin-left:0}}
+
+/* tekstbestanden: start-regel, toetsen, plaatje bij een stap */
+.blk.start{border-left-color:var(--paars);background:var(--paars-bg)}
+.blk.start .blk-t{color:var(--paars)}
+.st kbd,.blk kbd,td kbd,p kbd,li kbd{white-space:nowrap}
+.st .shot,.st .anim{margin:.6rem 0 .4rem}
+.steps li{padding-bottom:1.1rem}
+.inhoud .anim.video.lus{max-width:640px}

@@ -272,6 +272,9 @@ if __name__=='__main__':
     items = [it for g in json.load(open(CATALOGUS, encoding='utf-8'))['groepen'] for it in g['items']]
     fouten = 0
     for it in items:
+        # handleidingen die al als tekstbestand bestaan (inhoud/<slug>.md) maakt scripts/tekst-naar-json.py
+        if os.path.exists(os.path.join(ROOT, 'inhoud', it['slug'] + '.md')):
+            continue
         gevonden = nieuwste(it['bron'])
         if not gevonden:
             print(f"::warning::Geen Word-bestand voor {it['slug']} (verwacht word/{it['bron']}_vX_Y.docx)")

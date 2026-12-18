@@ -144,6 +144,26 @@ export default function Handleiding({ item, anker, actief, pagina, fout, hoofdst
     if (actief) zetLaatst(item.slug, actief)
   }, [pagina, anker, actief])
 
+  // filmpjes uit de tekstbestanden (figure.lus): spelen als gifje zolang ze in beeld zijn, klikken = stil of verder
+  useEffect(() => {
+    const main = mainRef.current
+    if (!pagina || !main) return
+    const films = [...main.querySelectorAll('figure.lus video')]
+    const rustig = matchMedia('(prefers-reduced-motion: reduce)').matches
+    const io = 'IntersectionObserver' in window && !rustig && new IntersectionObserver((es) => {
+      for (const en of es) { const v = en.target; if (en.isIntersecting && !v.dataset.stil) v.play().catch(() => {}); else v.pause() }
+    }, { threshold: 0.5 })
+    const weg = films.map((v) => {
+      const knop = v.closest('.lus-knop'); const play = knop?.querySelector('.lus-play')
+      const toon = () => { if (play) play.hidden = !v.paused }
+      const klik = () => { if (v.paused) { delete v.dataset.stil; v.play().catch(() => {}) } else { v.dataset.stil = '1'; v.pause() } }
+      v.addEventListener('play', toon); v.addEventListener('pause', toon); knop?.addEventListener('click', klik)
+      if (io) io.observe(v)
+      return () => { v.removeEventListener('play', toon); v.removeEventListener('pause', toon); knop?.removeEventListener('click', klik) }
+    })
+    return () => { io && io.disconnect(); weg.forEach((f) => f()) }
+  }, [pagina, actief])
+
   useEffect(() => {
     if (!pagina || !mainRef.current) return
     if (item.slug === 'arduino') maakCodeblokken(mainRef.current)
@@ -197,8 +217,9 @@ export default function Handleiding({ item, anker, actief, pagina, fout, hoofdst
   const h = hoofdstukken[i]
   const sectie = pagina.secties.find((s) => s.id === actief)
   const vorige = hoofdstukken[i - 1]
-  const volgende = hoofdstukken[i + 1]
   const taakNr = taken.findIndex((t) => t.id === actief)
+  // na de laatste taak niet door naar Opzoeken, maar klaar
+  const volgende = taakNr >= 0 ? taken[taakNr + 1] : hoofdstukken[i + 1]
   const isAf = klaar.includes(actief)
 
   return (
@@ -213,7 +234,7 @@ export default function Handleiding({ item, anker, actief, pagina, fout, hoofdst
         {taakNr >= 0 && (
           <button type="button" className={`vink${isAf ? ' aan' : ''}`} aria-pressed={isAf}
             onClick={() => { zetKlaar(item.slug, actief, !isAf); if (!isAf && volgende) location.hash = `#/${item.slug}/${volgende.id}` }}>
-            {isAf ? '✓ Gelukt' : volgende ? 'Gelukt? Vink af en ga verder' : 'Gelukt? Vink af'}
+            {isAf ? (volgende ? '✓ Gelukt' : '✓ Klaar! Je hebt alle taken gedaan') : volgende ? 'Gelukt? Vink af en ga verder' : 'Gelukt? Vink af'}
           </button>
         )}
         <div className="pag-nav">
