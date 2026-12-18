@@ -20,22 +20,21 @@ Jij maakt het ontwerp en kiest wat de laser doet: lijnen, graveren of snijden. D
 !info | Heb je al een account? Klik op **Log In**. De training doe je maar één keer.
 
 # Zet tekst of een vorm neer
-+ Klik op **Text** [6], klik op het werkvlak en typ.
++ Klik links op {{Text}}, klik op het werkvlak en typ.
 + Kies links een **dik** lettertype.
   ![Tekst met de lettertypes links](beeld/xtool-studio/17-tekst-met-de-lijst-lettertypes-links.webp)
-+ Een vorm? Klik op [7] en kies bijvoorbeeld **Circle**. Kant-en-klaar: **Elements** [8].
++ Een vorm? Klik op {{Rectangle}} en kies bijvoorbeeld **Circle**. Kant-en-klaar: {{Elements}}.
   ![Een vorm kiezen](beeld/xtool-studio/18-beeld.webp){klein}
-+ Typ de breedte en hoogte in mm [17]. Laat het slotje [18] aan.
-  ![De balk bovenin](beeld/xtool-studio/19-beeld.webp)
++ Typ bovenin de breedte en hoogte in mm: {{Breedte hoogte}}. Laat het slotje ertussen aan.
 ??? Meer weten: een eigen bestand of een rand
-**Import** [5] haalt een bestand binnen. Een **SVG** kun je snijden, een foto alleen graveren.
-**Offset** [27] maakt een rand om je ontwerp, handig voor een sleutelhanger. Kies **External**, de afstand in mm en **Confirm**.
+{{Import}} haalt een bestand binnen. Een **SVG** kun je snijden, een foto alleen graveren.
+{{Offset}} maakt een rand om je ontwerp, handig voor een sleutelhanger. Kies **External**, de afstand in mm en **Confirm**.
 ![Offset](beeld/xtool-studio/32-beeld.webp){klein}
 ???
 
 # Maak van letters één vorm
 + Klik je tekst aan.
-+ Klik bovenin op **Weld** [25]. De letters zijn nu één vorm.
++ Klik bovenin op {{Weld}}. De letters zijn nu één vorm.
 !tip | Zonder Weld snijdt de laser ook tussen de letters en valt je tekst uit elkaar.
 
 # Kies je materiaal

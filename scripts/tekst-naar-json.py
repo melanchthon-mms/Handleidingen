@@ -18,8 +18,23 @@ def slugify(t):
     return re.sub(r'[^a-z0-9]+', '-', t).strip('-')
 
 
+ACTIEF = [None]   # de Omzetter die nu bezig is (voor {{Knop}})
+
+
+def knop(m):
+    """{{Weld}} = plaatje van de echte knop uit beeld/<slug>/knoppen/weld.webp, anders de naam als knop."""
+    naam = m.group(1).strip()
+    o = ACTIEF[0]
+    if o:
+        pad = f'beeld/{o.slug}/knoppen/{slugify(naam)}.webp'
+        if os.path.exists(os.path.join(IN, pad)):
+            return f'<img class="knop" alt="{naam}" src="{o.beeld(pad)}"/>'
+    return f'<span class="knop knop-t">{naam}</span>'
+
+
 def inline(t):
     t = html.escape(t, quote=False)
+    t = re.sub(r'\{\{(.+?)\}\}', knop, t)                                  # {{Weld}}
     t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
     t = re.sub(r'\[([bgor]?)(\d{1,2})\]', lambda m: f'<span class="k k-{KLEUR[m.group(1)]}">{m.group(2)}</span>', t)
     t = re.sub(r'\[\[(.+?)\]\]', r'<kbd>\1</kbd>', t)                      # [[Ctrl + G]]
@@ -30,6 +45,7 @@ def inline(t):
 class Omzetter:
     def __init__(self, slug):
         self.slug, self.beelden = slug, []
+        ACTIEF[0] = self
 
     def beeld(self, pad):
         bron = os.path.join(IN, pad)
