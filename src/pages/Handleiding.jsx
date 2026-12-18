@@ -182,6 +182,7 @@ export default function Handleiding({ item, anker, actief, pagina, fout, hoofdst
 
   const { perSectie, los } = verdeelExtras(item.extras, pagina.secties)
   const taken = hoofdstukken.filter((h) => !isNaslag(h.titel))
+  const uitleg = item.slug.startsWith('wat-is-')   // informatiedocument: lezen, geen taken
   const buren = groepen.find((g) => g.titel === item.groep)?.items || []
   const volgendeHl = buren[buren.findIndex((it) => it.slug === item.slug) + 1]
 
@@ -201,7 +202,7 @@ export default function Handleiding({ item, anker, actief, pagina, fout, hoofdst
         {item.beta && <aside className="beta-note"><b>Beta</b>Aan deze handleiding wordt nog gewerkt. Klopt er iets niet? Zeg het tegen je docent.</aside>}
         {eerste && <a className="grote-knop" href={`#/${item.slug}/${eerste.id}`}>{begonnen ? 'Ga verder' : 'Begin'}: {zonderNummer(eerste.titel)} →</a>}
         <div className="inhoud" dangerouslySetInnerHTML={{ __html: pagina.intro }} />
-        <h2 className="pag-h">De taken</h2>
+        <h2 className="pag-h">{uitleg ? 'Wat je leest' : 'De taken'}</h2>
         <ol className="takenlijst">
           {taken.map((t, i) => (
             <li key={t.id}><a href={`#/${item.slug}/${t.id}`} className={klaar.includes(t.id) ? 'af' : undefined}>
@@ -224,7 +225,7 @@ export default function Handleiding({ item, anker, actief, pagina, fout, hoofdst
 
   return (
     <main id="main" className="pag" ref={mainRef}>
-      <p className="pag-boven">{taakNr >= 0 ? `Taak ${taakNr + 1} van ${taken.length}` : 'Opzoeken'}</p>
+      <p className="pag-boven">{taakNr >= 0 ? `${uitleg ? 'Deel' : 'Taak'} ${taakNr + 1} van ${taken.length}` : 'Opzoeken'}</p>
       <h1>{zonderNummer(h.titel)}</h1>
       <div className="inhoud">
         {sectie ? <Hoofdstuk html={sectie.html} extras={perSectie[sectie.id]} />
@@ -234,7 +235,8 @@ export default function Handleiding({ item, anker, actief, pagina, fout, hoofdst
         {taakNr >= 0 && (
           <button type="button" className={`vink${isAf ? ' aan' : ''}`} aria-pressed={isAf}
             onClick={() => { zetKlaar(item.slug, actief, !isAf); if (!isAf && volgende) location.hash = `#/${item.slug}/${volgende.id}` }}>
-            {isAf ? (volgende ? '✓ Gelukt' : '✓ Klaar! Je hebt alle taken gedaan') : volgende ? 'Gelukt? Vink af en ga verder' : 'Gelukt? Vink af'}
+            {uitleg ? (isAf ? (volgende ? '✓ Gelezen' : '✓ Klaar! Je hebt alles gelezen') : volgende ? 'Gelezen? Ga verder' : 'Gelezen? Vink af')
+              : isAf ? (volgende ? '✓ Gelukt' : '✓ Klaar! Je hebt alle taken gedaan') : volgende ? 'Gelukt? Vink af en ga verder' : 'Gelukt? Vink af'}
           </button>
         )}
         <div className="pag-nav">
