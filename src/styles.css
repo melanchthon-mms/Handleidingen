@@ -576,3 +576,6 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + var(--toph) + 20px)}
 /* {{Knop}}: plaatje van de echte knop midden in de zin */
 img.knop{display:inline-block;height:1.9em;width:auto;vertical-align:middle;margin:-.25em .15em;border:1px solid var(--line);border-radius:6px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.08)}
 span.knop-t{display:inline-block;padding:0 .45em;border:1px solid var(--line);border-radius:6px;background:#fff;font-weight:600;font-size:.92em;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+img.knop.hoog{height:3.4em;margin:.1em .15em}
+td img.knop{margin:0}
+.knop.knop-r{border-color:#C62828;box-shadow:0 0 0 1px #C62828}

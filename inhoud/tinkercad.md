@@ -8,7 +8,7 @@ Je bouwt een 3D-ontwerp met blokken, cilinders en letters, net als met LEGO. Tin
 
 # Start een nieuw ontwerp
 + Klik rechtsboven op **+ Maken** en kies **3D-ontwerp**.
-+ Klik linksboven op de naam [g1] en typ je eigen naam.
++ Klik linksboven op de naam {{Naam}} en typ je eigen naam.
   ![Linksboven geef je je ontwerp een naam](beeld/tinkercad/naam-geven.webp)
 !tip: Ben je je ontwerp kwijt? | Op je Home-pagina staan bij **Ontwerpen** al je ontwerpen.
 
@@ -50,7 +50,7 @@ Je bouwt een 3D-ontwerp met blokken, cilinders en letters, net als met LEGO. Tin
 
 # Maak een gat
 !film[Een gat maken](extra/tinkercad-07-gat-maken)
-+ Sleep een cilinder naar het werkvlak. Klik in het vormvenster op **Gat**.
++ Sleep een cilinder naar het werkvlak. Klik in het vormvenster op {{Gat}}.
   ![Klik op Gat](beeld/tinkercad/gat-knop.webp){klein}
 + Schuif het gat in je vorm. Maak het gat hoger dan je vorm.
 + Kies allebei de vormen met [[Shift]] + klik en druk op [[Ctrl + G]].
@@ -67,30 +67,32 @@ De kleur maakt niet uit voor de printer: die print in de kleur van het filament.
 # Exporteer voor de 3D-printer
 !info: Check eerst | Niets zweeft, alles staat op het werkvlak. | Gaten zijn gegroepeerd. | Niets is dunner dan 1 mm.
 + Klik op een leeg stuk werkvlak.
-+ Klik rechtsboven op **Exporteren** [o16].
++ Klik rechtsboven op {{Exporteren}}.
 + Kies **Alles in het ontwerp** en klik op **.STL**.
   ![Het venster Exporteren](beeld/tinkercad/exporteren.webp)
 + Open het bestand in **Bambu Studio**. Ga verder met de handleiding **Bambu Studio**.
 
 # Alle knoppen
+| Knop | Naam | Sneltoets |
+| {{Naam}} | Naam van je ontwerp | |
+| {{Kopieren}} | Kopiëren | Ctrl + C |
+| {{Plakken}} | Plakken | Ctrl + V |
+| {{Dupliceren}} | Dupliceren | Ctrl + D |
+| {{Verwijderen}} | Verwijderen | Delete |
+| {{Ongedaan maken}} | Ongedaan maken | Ctrl + Z |
+| {{Bundelgroep}} | Bundelgroep (niet voor gaten) | Ctrl + B |
+| {{Groeperen}} | Groeperen: verbinding (voor gaten) | Ctrl + G |
+| {{Groep opheffen}} | Groep opheffen | Ctrl + Shift + G |
+| {{Uitlijnen}} | Uitlijnen | L |
+| {{Spiegelen}} | Spiegelen | M |
+| {{Exporteren}} | Exporteren | |
+| {{Alles in beeld}} | Alles in beeld | F |
+| {{Vast}} | Vast | S |
+| {{Gat}} | Gat | H |
+| {{Liniaal}} | Liniaal | R |
+??? Meer weten: waar zit alles op het scherm?
 ![Het werkvenster met alle knoppen](beeld/tinkercad/werkvenster.webp)
-| Nr | Knop | Sneltoets |
-| 1 | Naam van je ontwerp | |
-| 2 | Kopiëren | Ctrl + C |
-| 3 | Plakken | Ctrl + V |
-| 4 | Dupliceren | Ctrl + D |
-| 5 | Verwijderen | Delete |
-| 6 | Ongedaan maken | Ctrl + Z |
-| 9 | Bundelgroep (niet voor gaten) | Ctrl + B |
-| 10 | Groeperen: verbinding (voor gaten) | Ctrl + G |
-| 11 | Groep opheffen | Ctrl + Shift + G |
-| 12 | Uitlijnen | L |
-| 13 | Spiegelen | M |
-| 16 | Exporteren | |
-| 19 | Alles in beeld | F |
-| 23 | Vast | S |
-| 24 | Gat | H |
-| 27 | Liniaal | R |
+???
 
 # Er gaat iets mis
 | Probleem | Wat doe je? |

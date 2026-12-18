@@ -22,14 +22,20 @@ ACTIEF = [None]   # de Omzetter die nu bezig is (voor {{Knop}})
 
 
 def knop(m):
-    """{{Weld}} = plaatje van de echte knop uit beeld/<slug>/knoppen/weld.webp, anders de naam als knop."""
+    """{{Weld}} = plaatje van de echte knop uit beeld/<slug>/knoppen/weld.webp, anders de naam als knop.
+    {{!Herschrijven}} = rode rand: niet aanklikken."""
     naam = m.group(1).strip()
+    rood = naam.startswith('!')
+    naam = naam.lstrip('!').strip()
+    extra = ' knop-r' if rood else ''
     o = ACTIEF[0]
-    if o:
+    if o and slugify(naam):
         pad = f'beeld/{o.slug}/knoppen/{slugify(naam)}.webp'
         if os.path.exists(os.path.join(IN, pad)):
-            return f'<img class="knop" alt="{naam}" src="{o.beeld(pad)}"/>'
-    return f'<span class="knop knop-t">{naam}</span>'
+            from PIL import Image
+            w, h = Image.open(os.path.join(IN, pad)).size
+            return f'<img class="knop{" hoog" if h > w * 0.6 else ""}{extra}" alt="{naam}" src="{o.beeld(pad)}"/>'
+    return f'<span class="knop knop-t{extra}">{naam}</span>'
 
 
 def inline(t):

@@ -9,7 +9,7 @@ Plaatjes staan in `inhoud/beeld/<naam>/`. Filmpjes staan in `public/extra/`.
 ---
 titel: Tinkercad
 sub: Maak je eigen 3D-ontwerp
-versie: 28.01
+versie: 28.03
 start: Ga naar tinkercad.com/joinclass en log in met je klascode.
 ---
 Eén of twee zinnen: wat ga je maken?
@@ -25,7 +25,8 @@ Tekst, plaatjes of een tabel.
 ???
 ```
 
-- Knopnummer: `[24]` blauw, `[g1]` groen, `[o24]` oranje, `[r5]` rood.
+- Knop: `{{Weld}}` toont het plaatje van de echte knop uit `beeld/<slug>/knoppen/weld.webp` (bestandsnaam = knopnaam in kleine letters, spaties worden streepjes). Is er geen plaatje, dan staat de naam als knopje. `{{!Create AI}}` = rode rand: niet aanklikken. Geen nummers meer in de tekst.
+- "Alle knoppen": tabel `| Knop | Naam | Uitleg |` met `{{Naam}}` in de eerste kolom; de grote screenshot gaat onder `??? Meer weten: waar zit alles op het scherm?`.
 - Vet: `**Opslaan**`. Tabel: regels die met `|` beginnen; de eerste regel is de kop.
 - Klein plaatje: `![bijschrift](beeld/...webp){klein}`.
 - Taken met de titel Alle knoppen, Er gaat iets mis, Begrippen, Snelkaart of Extra komen in het menu onder **Opzoeken**.

@@ -3,7 +3,6 @@ import { groepen, vindItem } from '../catalogus.js'
 import { klaarVan, opVerandering, recent } from '../voortgang.js'
 import { isNaslag, zonderNummer } from '../hoofdstukken.js'
 import Icoon from './Icoon.jsx'
-import Portals from './Portals.jsx'
 import Zoek from './Zoek.jsx'
 
 const PaneelIcoon = () => (
@@ -34,10 +33,6 @@ export default function Zijbalk({ open, sluit, wissel, item, hoofdstukken, actie
 
   return (
     <nav id="zijbalk" className="zb" aria-label="Menu" hidden={!open}>
-      <div className="zb-kop">
-        <MenuKnop open={open} onClick={wissel} />
-        <a className="zb-merk" href="#/" onClick={klik}><img src="img/logo-school.png" alt="Melanchthon Mavo Schiebroek, naar alle handleidingen" width="1163" height="275" /></a>
-      </div>
       <div className="zb-zoek"><Zoek /></div>
       <a className={`zb-link${!item ? ' nu' : ''}`} href="#/" onClick={klik}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" /></svg>
@@ -90,11 +85,6 @@ export default function Zijbalk({ open, sluit, wissel, item, hoofdstukken, actie
           </details>
         ))}
       </div>
-
-      <details className="zb-portals">
-        <summary>Portals: Somtoday, Teams …</summary>
-        <Portals variant="menu" />
-      </details>
     </nav>
   )
 }

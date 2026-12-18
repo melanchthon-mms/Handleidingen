@@ -1,7 +1,7 @@
 ---
 titel: Excel 2 · Basis
 sub: Rekenen met hele rijen tegelijk
-versie: 28.02
+versie: 28.03
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 De schoolkantine is open. Je laat Excel uitrekenen hoeveel de kantine verdient, en maakt er een grafiek van:
@@ -24,7 +24,7 @@ De schoolkantine is open. Je laat Excel uitrekenen hoeveel de kantine verdient, 
 
 # Tel alles op met SOM
 + Typ in **A8** **Totaal** en klik op **D8**.
-+ Klik op **AutoSom** [11] of druk op [[Alt + =]].
++ Klik op {{AutoSom}} of druk op [[Alt + =]].
 + Controleer het bereik **D2:D7** en druk op [[Enter]].
   ![D2:D7 betekent: van D2 tot en met D7](beeld/excel-2-basis/10-d2-d7-betekent-van-d2-tot-en-met-d7.webp)
 + Maak de tosti's **35**. Alles rekent vanzelf opnieuw.
@@ -36,13 +36,13 @@ De schoolkantine is open. Je laat Excel uitrekenen hoeveel de kantine verdient, 
 | =MAX(B2:B7) | De hoogste prijs |
 | =MIN(B2:B7) | De laagste prijs |
 ![Het gemiddelde rekent Excel uit](beeld/excel-2-basis/12-het-gemiddelde-rekent-excel-uit-met-de-a.webp){klein}
-Naam vergeten? Klik op **fx** [13] naast de formulebalk en zoek de functie.
+Naam vergeten? Klik op {{fx}} naast de formulebalk en zoek de functie.
 ![Functie invoegen](beeld/excel-2-basis/13-beeld.webp){klein}
 ???
 
 # Sorteer: wat verkoopt het best?
 + Klik op één cel in de kolom **Omzet**.
-+ Klik op **Sorteren en filteren** [12] en kies **Sorteren van Z naar A**.
++ Klik op {{Sorteren en filteren}} en kies **Sorteren van Z naar A**.
   ![Sorteren van Z naar A](beeld/excel-2-basis/14-beeld.webp){klein}
 + Bovenaan staat nu wat het meeste geld opbrengt.
   ![De tosti's brengen het meeste geld op](beeld/excel-2-basis/15-de-tosti-s-brengen-het-meeste-geld-op-de.webp){klein}
@@ -51,19 +51,22 @@ Naam vergeten? Klik op **fx** [13] naast de formulebalk en zoek de functie.
 # Maak een grafiek
 + Selecteer **A1** tot en met **A7**.
 + Houd [[Ctrl]] ingedrukt en selecteer **D1** tot en met **D7**.
-+ Klik op **Invoegen** en **Aanbevolen grafieken** [14]. Kies **Gegroepeerde kolom**.
++ Klik op **Invoegen** en {{Aanbevolen grafieken}}. Kies **Gegroepeerde kolom**.
   ![De knop Aanbevolen grafieken](beeld/excel-2-basis/16-het-tabblad-invoegen-de-knop-aanbevolen-.webp){klein}
 + Klik op de titel en typ **Omzet maandag**.
 !info: Klaar? | Bij elk product staat een formule. | Het totaal is een SOM. | Na sorteren hoort alles nog bij elkaar. | Je grafiek heeft een titel. | Lever je werkmap in via **Teams**.
 
 # Alle knoppen
+| Knop | Naam | Sneltoets of uitleg |
+| {{AutoSom}} | AutoSom | Alt + = |
+| {{Sorteren en filteren}} | Sorteren en filteren | Ctrl + Shift + L (filter) |
+| {{fx}} | Functie invoegen (fx) | Alle functies op een rij |
+| {{Aanbevolen grafieken}} | Grafieken | Tabblad Invoegen |
+??? Meer weten: waar zit alles op het scherm?
 ![Tabblad Start en de formulebalk](beeld/excel-2-basis/04-tabblad-start-en-de-formulebalk.webp)
 ![Tabblad Invoegen](beeld/excel-2-basis/05-tabblad-invoegen.webp)
-| Nr | Knop | Sneltoets of uitleg |
-| [11] | AutoSom | Alt + = |
-| [12] | Sorteren en filteren | Ctrl + Shift + L (filter) |
-| [13] | Functie invoegen (fx) | Alle functies op een rij |
-| [14] | Grafieken | Tabblad Invoegen |
+???
+
 
 # Er gaat iets mis
 | Probleem | Wat doe je? |

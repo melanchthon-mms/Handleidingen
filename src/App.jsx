@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { vindItem } from './catalogus.js'
-import Zijbalk, { MenuKnop } from './components/Zijbalk.jsx'
+import Zijbalk from './components/Zijbalk.jsx'
+import Kopbalk from './components/Kopbalk.jsx'
 import Home from './pages/Home.jsx'
 import Handleiding from './pages/Handleiding.jsx'
 import Codeslot, { isOntgrendeld } from './components/Codeslot.jsx'
@@ -87,14 +88,10 @@ export default function App() {
 
   return (
     <div className={`app${open ? ' menu-open' : ''}`}>
+      <Kopbalk open={open} wissel={wissel} item={vrij ? item : null} />
       <Zijbalk open={open} sluit={sluit} wissel={wissel} item={vrij ? item : null} hoofdstukken={hoofdstukken} actief={actief} />
       {open && <div className="zb-scherm" onClick={sluit} aria-hidden="true" />}
       <div className="kolom">
-        <header className="balk">
-          {!open && <MenuKnop open={open} onClick={wissel} />}
-          <a className="balk-merk" href="#/">Handleidingen</a>
-          {item && <span className="balk-t">{item.titel}</span>}
-        </header>
         {isBeheer ? <Suspense fallback={<main className="home"><p>Laden…</p></main>}><Beheer /></Suspense>
           : !item ? <Home onbekend={!!route.slug} />
           : !vrij ? <Codeslot key={item.slug} item={item} onOpen={() => setOntgrendeld((n) => n + 1)} />

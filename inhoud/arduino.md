@@ -1,7 +1,7 @@
 ---
 titel: Programmeren met Arduino
 sub: Deel 1. LEDs, knoppen en sensoren
-versie: 28.02
+versie: 28.03
 start: Open **Edge**, ga naar **tinkercad.com/joinclass**, typ de klascode en log in met je bijnaam.
 ---
 Je bouwt een schakeling eerst in **Tinkercad Circuits** en test hem. Werkt het? Dan bouw je hem echt, met een Arduino en een breadboard.

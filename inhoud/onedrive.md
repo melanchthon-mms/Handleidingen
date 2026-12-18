@@ -1,14 +1,14 @@
 ---
 titel: OneDrive
 sub: Je werk opslaan, terugvinden, delen en inleveren
-versie: 28.02
+versie: 28.03
 start: Open **Edge**, ga naar **microsoft365.com** en log in met je schoolaccount.
 ---
 OneDrive is je kluis op internet. Je werk staat dan klaar op elke laptop.
 !letop | Bewaar je werk altijd in OneDrive. Niet op het bureaublad of in Downloads: dan ben je het morgen kwijt.
 
 # Open OneDrive
-+ Klik linksboven op de **puntjes** [g1] en kies **OneDrive**.
++ Klik linksboven op {{Puntjes}} en kies **OneDrive**.
   ![](beeld/onedrive/02-beeld.webp)
 ??? Meer weten: OneDrive in de Verkenner
 Open de Verkenner met [[Windows-toets + E]]. Klik links op de map met het **wolkje** en je naam. Dat is ook je OneDrive.
@@ -16,7 +16,7 @@ Open de Verkenner met [[Windows-toets + E]]. Klik links op de map met het **wolk
 ???
 
 # Maak een map
-+ Klik op **+ Maken of uploaden** [2] en kies **Map**.
++ Klik op {{+ Maken of uploaden}} en kies **Map**.
   ![](beeld/onedrive/05-beeld.webp){klein}
 + Typ een naam, bijvoorbeeld **Tinkercad**, en klik op **Maken**.
   ![](beeld/onedrive/06-beeld.webp){klein}
@@ -34,7 +34,7 @@ Open de Verkenner met [[Windows-toets + E]]. Klik links op de map met het **wolk
 
 # Zet een bestand uit Downloads in OneDrive
 + Open je map in OneDrive.
-+ Klik op **+ Maken of uploaden** [2] en kies **Bestanden uploaden**.
++ Klik op {{+ Maken of uploaden}} en kies **Bestanden uploaden**.
   ![](beeld/onedrive/11-beeld.webp)
 + Kies je bestand in **Downloads** en klik op **Openen**.
   ![](beeld/onedrive/12-beeld.webp)
@@ -51,7 +51,7 @@ Open het venster **Delen**. Klik naast de naam op **Kan bewerken** en kies **Toe
 ???
 
 # Haal iets terug uit de prullenbak
-+ Klik links op **Prullenbak** [7].
++ Klik links op {{Prullenbak}}.
 + Vink je bestand aan.
   ![](beeld/onedrive/18-beeld.webp)
 + Klik bovenaan op **Herstellen**.
@@ -62,19 +62,22 @@ Klik met de rechtermuisknop op het bestand en kies **Versiegeschiedenis**. Kies 
 ???
 
 # Alle knoppen
+| Knop | Naam | Wat doe je ermee? |
+| {{Puntjes}} | Puntjes (apps) | Naar een andere app, zoals Word of Teams |
+| {{+ Maken of uploaden}} | + Maken of uploaden | Map maken of bestand uploaden |
+| {{Zoeken}} | Zoeken | Een bestand zoeken op naam |
+| {{Startpagina}} | Startpagina | Waar je het laatst aan werkte |
+| {{Mijn bestanden}} | Mijn bestanden | Al je mappen en bestanden |
+| {{Gedeeld}} | Gedeeld | Wat anderen met jou deelden |
+| {{Prullenbak}} | Prullenbak | Weggegooide bestanden terughalen |
+??? Meer weten: waar zit alles op het scherm?
 ![Het scherm van OneDrive](beeld/onedrive/04-beeld.webp)
-| Nr | Knop | Wat doe je ermee? |
-| [g1] | Puntjes (apps) | Naar een andere app, zoals Word of Teams |
-| [2] | + Maken of uploaden | Map maken of bestand uploaden |
-| [3] | Zoeken | Een bestand zoeken op naam |
-| [g4] | Startpagina | Waar je het laatst aan werkte |
-| [g5] | Mijn bestanden | Al je mappen en bestanden |
-| [6] | Gedeeld | Wat anderen met jou deelden |
-| [7] | Prullenbak | Weggegooide bestanden terughalen |
+???
+
 
 # Er gaat iets mis
 | Probleem | Wat doe je? |
-| Mijn bestand is weg | Zoek op de naam met **Zoeken** [3]. Kijk ook bij **Startpagina** [g4] en in de **Prullenbak** [7]. |
+| Mijn bestand is weg | Zoek op de naam met {{Zoeken}}. Kijk ook bij {{Startpagina}} en in de {{Prullenbak}}. |
 | Mijn bestand staat in Downloads | Zet het in OneDrive (taak 4). |
 | Verkeerde naam | Rechtermuisknop op het bestand, **Naam wijzigen**. |
 | Verkeerde map | Rechtermuisknop op het bestand, **Verplaatsen naar**. |
