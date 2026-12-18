@@ -47,7 +47,7 @@ Klik naast het bestand op de drie puntjes **...**, dan op **Openen in** en kies 
 | {{Opdrachten}} | Opdrachten | Je opdrachten, met de inleverdatum |
 | {{Teams}} | Teams | Al je klassen |
 | {{Agenda}} | Agenda | Je lessen en afspraken |
-| {{OneDrive}} | OneDrive | Je eigen bestanden |
+| | OneDrive | Je eigen bestanden |
 
 # Er gaat iets mis
 | Probleem | Wat doe je? |

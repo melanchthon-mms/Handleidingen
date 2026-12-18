@@ -65,7 +65,7 @@ Je kiest een sjabloon, maakt het van jou en downloadt het. Zo maak je elk ontwer
 # Download je ontwerp
 + Klik rechtsboven op {{Downloaden}}.
 + Kies bij **Bestandsindeling**: **PDF** om te printen, **PNG** voor een scherm.
-+ Klik op de blauwe knop **Downloaden**. Het bestand staat nu in **Downloads**.
++ Klik op de blauwe knop {{Downloaden}}. Het bestand staat nu in **Downloads**.
   ![Het venster Downloaden](beeld/adobe-express/30-het-venster-downloaden.webp){klein}
 !info: Klaar? | Geen voorbeeldtekst of voorbeeldfoto meer. | Namen, tijden, prijzen en spelling kloppen. | Lever in zoals je docent zegt.
 
