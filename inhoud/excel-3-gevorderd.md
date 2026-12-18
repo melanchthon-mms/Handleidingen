@@ -1,7 +1,7 @@
 ---
 titel: Excel 3 · Gevorderd
 sub: Excel laat zelf beslissen
-versie: 28.01
+versie: 28.02
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Maakt de kantine winst? Je laat Excel rekenen, beslissen en zelf kleuren:
@@ -45,7 +45,7 @@ Niets laten zien bij nee? Typ **""**. Bijvoorbeeld **=ALS(D2>=30;"Topper";"")**.
 Alle prijzen gaan **20%** omhoog. Het percentage staat in **E1**.
 + Typ in **C2**: **=B2*(1+$E$1)**
 + Trek de formule door. Alle prijzen worden duurder.
-  ![Met $E$1 blijft Excel naar E1 kijken](beeld/excel-3-gevorderd/11-beeld.webp){klein}
+  ![Zonder $ gaat het mis: Excel kijkt naar E2](beeld/excel-3-gevorderd/10-beeld.webp){klein} ![Met $E$1 blijft Excel naar E1 kijken](beeld/excel-3-gevorderd/11-beeld.webp){klein}
 !info: Onthoud | **E1** schuift mee als je doortrekt. **$E$1** blijft staan. Klik in de formule op E1 en druk op [[F4]].
 
 # Maak een blad per dag

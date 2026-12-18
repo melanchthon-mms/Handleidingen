@@ -1,7 +1,7 @@
 ---
 titel: Ontwerpen met Adobe Express
 sub: Logo, flyer, poster en menukaart maken in je browser
-versie: 28.01
+versie: 28.02
 start: Open **Edge**, ga naar **express.adobe.com** en klik op **Doorgaan met Microsoft**. Log in met je schoolaccount.
 ---
 Je kiest een sjabloon, maakt het van jou en downloadt het. Zo maak je elk ontwerp: logo, flyer, poster of menukaart.
@@ -12,6 +12,7 @@ Je kiest een sjabloon, maakt het van jou en downloadt het. Zo maak je elk ontwer
   ![Het startscherm](beeld/adobe-express/06-het-startscherm-van-adobe-express.webp)
 + Typ wat je wilt maken: **logo**, **flyer**, **poster** of **menu**.
 + Klik op de tegel met die naam.
+  ![Logo](beeld/adobe-express/08-beeld.webp) ![Flyer](beeld/adobe-express/09-beeld.webp) ![Poster](beeld/adobe-express/10-beeld.webp) ![Menu](beeld/adobe-express/11-beeld.webp)
   ![Het venster Aan de slag](beeld/adobe-express/07-het-venster-aan-de-slag.webp)
 !letop | Menukaart? Kies **Menu**, niet **Online menu**.
 
@@ -27,6 +28,7 @@ Je kiest een sjabloon, maakt het van jou en downloadt het. Zo maak je elk ontwer
 + Kies een lettertype [23] en de grootte [24].
 + Klik op het kleurvak [25] en kies je kleur.
 + Nieuwe tekst? Klik links op **Tekst** [16] en dan **Je tekst toevoegen** [27].
+  ![Het paneel Tekst](beeld/adobe-express/15-het-paneel-tekst.webp){klein}
 !letop | **Herschrijven** [r26] is AI. Schrijf je teksten zelf.
 
 # Vervang de afbeeldingen
@@ -41,13 +43,16 @@ Je kiest een sjabloon, maakt het van jou en downloadt het. Zo maak je elk ontwer
 - **Dekking** [32]: doorzichtiger.
 - **Achtergrond verwijderen** [33]: alleen het onderwerp blijft over.
 - Vormen en stickers: **Content toevoegen** [15] en dan **Elementen** [37].
+![Aanpassen](beeld/adobe-express/18-beeld.webp) ![Hoeken](beeld/adobe-express/19-beeld.webp) ![Dekking](beeld/adobe-express/21-beeld.webp)
 ![Het menu Content toevoegen](beeld/adobe-express/22-het-menu-content-toevoegen.webp){klein}
+![Vormen en stickers bij Elementen](beeld/adobe-express/24-beeld.webp){klein}
 ???
 
 # Kies je kleuren
 + Klik links op **Stijlen** [19].
 + Klik op een stijl [35] die bij je onderwerp past.
   ![Het paneel Stijlen](beeld/adobe-express/26-het-paneel-stijlen.webp){klein}
+  ![Voor](beeld/adobe-express/27-beeld.webp) ![Na: met een stijl](beeld/adobe-express/29-beeld.webp)
 !tip | Maak je meer ontwerpen? Kies steeds dezelfde stijl. Dan past alles bij elkaar: dat heet een **huisstijl**.
 ??? Meer weten: huisstijl
 | Kies | Tip |

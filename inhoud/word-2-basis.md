@@ -1,7 +1,7 @@
 ---
 titel: Word 2 · Basis
 sub: Een net werkstuk maken met inhoudsopgave
-versie: 28.01
+versie: 28.02
 start: Open **Word**, klik op **Leeg document** en sla het meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt een werkstuk van een paar pagina's, met kopjes, een inhoudsopgave en paginanummers. Als voorbeeld schrijf je over **Rotterdam**.
@@ -29,11 +29,12 @@ Klik op **Beeld** en vink **Navigatievenster** aan. Links zie je al je kopjes. K
 + Klik op de lege pagina 2.
 + Klik op **Verwijzingen**, **Inhoudsopgave** en kies **Automatische inhoudsopgave 1**.
   ![Kies Automatische inhoudsopgave 1](beeld/word-2-basis/08-verwijzingen-inhoudsopgave-kies-automati.webp){klein}
+  ![Zo ziet de inhoudsopgave eruit](beeld/word-2-basis/07-beeld.webp){klein}
 !tip | Iets veranderd? Klik in de inhoudsopgave en druk op [[F9]]. Word past alles aan.
 
 # Zet paginanummers onderaan
 + Klik op **Invoegen**, **Paginanummer** en kies **Onder aan pagina**.
-  ![Invoegen, Paginanummer, Onder aan pagina](beeld/word-2-basis/10-beeld.webp){klein}
+  ![Paginanummer, Onder aan pagina](beeld/word-2-basis/09-beeld.webp){klein}
 + Typ in de voettekst je naam.
 + Dubbelklik in de gewone tekst om terug te gaan.
 

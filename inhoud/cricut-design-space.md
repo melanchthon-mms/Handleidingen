@@ -1,7 +1,7 @@
 ---
 titel: Snijden en persen met Cricut
 sub: Van ontwerp in Design Space tot opdruk op een pet
-versie: 28.01
+versie: 28.02
 start: Open **Cricut Design Space** (Windows-toets, typ **cricut**). Je bent al ingelogd met het Cricut-account van school.
 ---
 Je ontwerpt, snijdt het uit strijkvinyl, haalt het overbodige vinyl weg en perst het met je docent op een pet.
@@ -14,6 +14,7 @@ Je ontwerpt, snijdt het uit strijkvinyl, haalt het overbodige vinyl weg en perst
 + Kies **Iron-On-accessoires** en klik op **Begin met ontwerpen**.
 + Kies **Pet**. Zie je dat niet? Kies **Leeg canvas**.
 + Klik op het **potlood** [9] en typ een naam met jouw naam erin.
+  ![Het potlood](beeld/cricut-design-space/11-beeld.webp){klein}
 
 # Maak je ontwerp
 + Klik op **Tekst** [5] en typ je tekst. Of klik op **Afbeeldingen** [4].
@@ -23,10 +24,13 @@ Je ontwerpt, snijdt het uit strijkvinyl, haalt het overbodige vinyl weg en perst
 + Tekst? Klik op **•••** [23], **Combineren** en voeg de letters samen.
   ![Letters samenvoegen](beeld/cricut-design-space/10-beeld.webp){klein}
 !tip | Plaatjes zoeken? Klik op het filter [24] en vink **Gratis** aan.
+![Filter: Gratis](beeld/cricut-design-space/09-beeld.webp){klein}
 
 # Spiegel en snijd
 + Klik rechtsboven op **Maken** [14] en kies **Op de mat**, **30,5 × 30,5 cm**.
+  ![Op de mat](beeld/cricut-design-space/14-beeld.webp){klein}
 + Zet **Spiegelen** aan. Je tekst staat nu achterstevoren. Klik op **Doorgaan**.
+  ![Spiegelen aanzetten](beeld/cricut-design-space/15-beeld.webp){klein}
   ![Gespiegeld op de mat](beeld/cricut-design-space/17-gespiegeld-de-tekst-staat-achterstevoren.webp){klein}
 + Kies het materiaal, bijvoorbeeld **Everyday Iron-On**.
 + Leg het vinyl op de **groene mat**, glanzende kant naar beneden.

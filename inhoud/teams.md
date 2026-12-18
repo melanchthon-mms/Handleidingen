@@ -1,7 +1,7 @@
 ---
 titel: Teams
 sub: Berichten lezen en opdrachten inleveren
-versie: 28.01
+versie: 28.02
 start: Druk op de **Windows-toets**, typ **teams** en open **Microsoft Teams**. Log in met je schoolaccount.
 ---
 In Teams zet je docent berichten, bestanden en opdrachten. Alles staat in je **klas**.
@@ -26,7 +26,9 @@ In Teams zet je docent berichten, bestanden en opdrachten. Alles staat in je **k
 !letop | Verander een bestand van je docent alleen als dat mag. De hele klas ziet het.
 
 # Lever een opdracht in
-+ Klik links op **Opdrachten** [3] en klik op een opdracht bij **Toegewezen**.
++ Klik links op **Opdrachten** [3].
+  ![Opdrachten: Toegewezen, Ontbrekend en Voltooid](beeld/teams/10-opdrachten-toegewezen-ontbrekend-en-volt.webp)
++ Klik op een opdracht bij **Toegewezen**.
   ![Een opdracht geopend](beeld/teams/11-een-opdracht-geopend.webp)
 + Klik bij **Mijn werk** op **Bijvoegen** en kies **Cloudbestanden**.
   ![Bijvoegen: kies Cloudbestanden](beeld/teams/13-bijvoegen-kies-cloudbestanden.webp){klein}

@@ -1,7 +1,7 @@
 ---
 titel: Word 1 · Start
 sub: Je eerste document typen en mooi maken
-versie: 28.01
+versie: 28.02
 start: Druk op de **Windows-toets**, typ **word** en open **Word**. Je bent dan meteen ingelogd met je schoolaccount.
 ---
 Je maakt een pagina **Alles over mij**. Zo ziet hij eruit als je klaar bent:
@@ -29,10 +29,12 @@ Je maakt een pagina **Alles over mij**. Zo ziet hij eruit als je klaar bent:
 
 # Maak de titel mooi
 + Klik drie keer op de titel **Alles over mij**. Hij wordt blauw.
+  ![Geselecteerd: de tekst wordt blauw](beeld/word-1-start/07-beeld.webp){klein}
 + Kies bij **Lettertype** [5] grootte **28** en klik op **B** (vet).
   ![De groep Lettertype op het tabblad Start](beeld/word-1-start/08-de-groep-lettertype-op-het-tabblad-start.webp)
 + Klik op het pijltje naast de rode **A** en kies een kleur.
 + Druk op [[Ctrl + E]]. De titel staat nu in het midden.
+  ![Links, midden, rechts, uitgevuld](beeld/word-1-start/10-beeld.webp){klein}
 ??? Meer weten: tekst selecteren
 | Wat? | Zo doe je het |
 | Eén woord | Dubbelklik op het woord. |
@@ -44,6 +46,7 @@ Je maakt een pagina **Alles over mij**. Zo ziet hij eruit als je klaar bent:
 # Maak een lijstje
 + Selecteer je drie hobby's.
 + Klik bij **Alinea** [6] op **Opsommingstekens** (de bolletjes).
+  ![De groep Alinea](beeld/word-1-start/09-beeld.webp){klein}
   ![Opsommingstekens: elke hobby krijgt een bolletje](beeld/word-1-start/11-beeld.webp){klein}
 !tip | Zie je de knoppen van Alinea niet? Klik dan eerst op **Alinea** [6].
 

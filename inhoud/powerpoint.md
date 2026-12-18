@@ -1,7 +1,7 @@
 ---
 titel: PowerPoint
 sub: Een presentatie maken en geven
-versie: 28.01
+versie: 28.02
 start: Open **PowerPoint**, klik op **Lege presentatie** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt een presentatie van 4 tot 6 dia's, bijvoorbeeld over je hobby.
@@ -28,6 +28,10 @@ Je maakt een presentatie van 4 tot 6 dia's, bijvoorbeeld over je hobby.
 + Sleep een **hoekbolletje** om het groter of kleiner te maken.
   ![Sleep aan een hoekbolletje](beeld/powerpoint/11-beeld.webp){klein}
 !letop | Geen foto's van klasgenoten zonder toestemming.
+??? Meer weten: een rand of schaduw om je plaatje
+Klik op je plaatje en dan op het tabblad **Opmaak**. Kies een stijl bij **Afbeeldingsstijlen**.
+![Opmaak: afbeeldingsstijlen](beeld/powerpoint/19-opmaak-afbeeldingsstijlen.webp)
+???
 
 # Voeg een overgang toe
 + Klik op **Overgangen** [5] en kies **Vervagen**.
@@ -44,6 +48,7 @@ Klik op een tekst of plaatje. Kies bij **Animaties** [6] bijvoorbeeld **Verschij
 + Typ wat je wilt vertellen. Het publiek ziet dit niet.
   ![Het notitievak onder de dia](beeld/powerpoint/15-het-notitievak-onder-de-dia.webp)
 + Klik met de rechtermuisknop op woorden met een **rode kronkellijn** en kies het goede woord.
+  ![Rechtermuisknop op een woord met een rode lijn](beeld/powerpoint/16-rechtermuisknop-op-een-woord-met-een-rod.webp){klein}
 
 # Presenteer
 + Druk op [[F5]].

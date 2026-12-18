@@ -1,7 +1,7 @@
 ---
 titel: Programmeren met MakeCode
 sub: Met blokjes in Edge en een USB-kabel
-versie: 28.01
+versie: 28.02
 start: Open **Edge** en ga naar **makecode.microbit.org**. Een account heb je niet nodig. Engels? Tandwiel [1], **Language**, **Nederlands**.
 ---
 Je bouwt een programma met blokjes, test het op je scherm en zet het op een **micro:bit**.
@@ -9,9 +9,11 @@ Je bouwt een programma met blokjes, test het op je scherm en zet het op een **mi
 
 # Maak een project
 + Klik op **Nieuw project** [2].
+  ![Nieuw project](beeld/microbit/03-beeld.webp){klein}
 + Typ een naam, bijvoorbeeld **Hart**, en klik op **Aanmaken** [3].
   ![Een project maken](beeld/microbit/04-het-venster-een-project-maken.webp){klein}
 + Zie je een blauw vak in het Engels? Klik op het **kruisje** [4].
+  ![De rondleiding sluiten](beeld/microbit/05-de-rondleiding-in-het-engels.webp){klein}
   ![Het werkscherm](beeld/microbit/06-het-werkscherm-van-makecode.webp)
 
 # Bouw een kloppend hart
@@ -28,27 +30,32 @@ Je bouwt een programma met blokjes, test het op je scherm en zet het op een **mi
 + Steek de USB-kabel in de micro:bit en in je laptop.
   ![De micro:bit met de USB-kabel](beeld/microbit/14-de-micro-bit-met-de-usb-kabel.webp){klein}
 + Klik op de **drie puntjes** [10] naast **Downloaden** en kies **Verbind het apparaat**.
+  ![Het menu bij de drie puntjes](beeld/microbit/15-het-menu-bij-de-drie-puntjes.webp){klein}
 + Klik op **Volgende** [18], **Koppelen** [19], **BBC micro:bit CMSIS-DAP** en **Connect** [20].
+  ![Volgende](beeld/microbit/16-beeld.webp) ![Koppelen](beeld/microbit/17-beeld.webp)
   ![Het venster van je browser](beeld/microbit/18-het-venster-van-je-browser.webp){klein}
 + Klik op **Downloaden** [9]. Het lampje knippert en je programma start.
 !tip | Koppelen doe je één keer. Daarna klik je alleen op **Downloaden**.
 ??? Meer weten: koppelen lukt niet
 Klik op de drie puntjes [10] en kies **Download als bestand**. Open de **Verkenner** en sleep het **.hex**-bestand uit **Downloads** naar de schijf **MICROBIT**.
-![De micro:bit in de Verkenner](beeld/microbit/20-de-micro-bit-in-de-verkenner.webp){klein}
+![Download voltooid: Klaar](beeld/microbit/19-het-venster-download-voltooid.webp) ![De micro:bit in de Verkenner](beeld/microbit/20-de-micro-bit-in-de-verkenner.webp)
 ???
 
 # Gebruik de knoppen
 + Maak een nieuw project **Knoppen**.
 + Klik op **Invoer** [22] en sleep **wanneer knop A wordt ingedrukt** [23] naar het werkgebied.
+  ![De groep Invoer](beeld/microbit/21-de-groep-invoer.webp){klein}
 + Sleep uit **Basis** het blok **toon lichtjes** erin en klik de letter **A** aan.
 + Doe hetzelfde voor knop **B** met de letter **B**.
-  ![Knop A is ingedrukt](beeld/microbit/22-beeld.webp){klein}
+  ![Knop A is ingedrukt](beeld/microbit/22-beeld.webp) ![De twee blokken](beeld/microbit/23-beeld.webp)
 + Test: klik in de simulator op **A** en **B**.
 
 # Bewaar je project
 + Klik op **Opslaan** [12]. Je krijgt een **.hex**-bestand.
+  ![Downloaden, naam en Opslaan](beeld/microbit/08-onderaan.webp){klein}
 + Zet dat bestand in je **OneDrive**.
 + Weer openen? Klik op het **huisje** [13], **Importeren** [24] en kies je bestand.
+  ![Importeren](beeld/microbit/24-de-startpagina.webp) ![Bestand importeren](beeld/microbit/25-het-venster-importeren.webp)
 !letop | MakeCode bewaart alleen in de browser. Geschiedenis gewist = project weg. Bewaar dus altijd het bestand.
 
 # Alle knoppen

@@ -1,7 +1,7 @@
 ---
 titel: Programmeren met LEGO SPIKE Prime
 sub: Van hub tot robot op de wedstrijdtafel
-versie: 28.01
+versie: 28.02
 start: Open de **SPIKE**-app (Windows-toets, typ **spike**) en kies **SPIKE Prime**. Engels? **Settings**, **Language**, **Nederlands**.
 ---
 Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf over de wedstrijdtafel van **FIRST LEGO League**.
@@ -11,15 +11,18 @@ Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf 
 + Klik links op **Bouwen** [g8].
   ![Bouwen](beeld/lego-spike-prime/08-beeld.webp){klein}
 + Kies **Geavanceerde rijbasis bouwen** en volg de instructie.
+  ![Geavanceerde rijbasis bouwen](beeld/lego-spike-prime/09-beeld.webp)
 + Schrijf op welke motor op welke poort (A tot F) zit.
 
 # Verbind je hub
 + Klik op **Nieuw project** [9], typ een naam met je naam erin, kies **Woordblokken** en **CREËREN**.
+  ![Nieuw project](beeld/lego-spike-prime/11-beeld.webp) ![Woordblokken, CREËREN](beeld/lego-spike-prime/12-beeld.webp)
 + Steek de USB-kabel in de hub en de laptop. Druk op de middelste knop [g3] van de hub.
   ![De knoppen van de hub](beeld/lego-spike-prime/04-beeld.webp){klein}
 + Klik op **Verbinden** [17], kies **USB** en je hub.
   ![Verbinden](beeld/lego-spike-prime/15-beeld.webp){klein}
 + Vraagt de app een kleur? Klik op de kleur van de knop. Wit = bijwerken: kabel er niet uit.
+  ![Welke kleur heeft de knop?](beeld/lego-spike-prime/16-beeld.webp){klein}
 !letop | Gebruik de kabel, geen Bluetooth. Dat mag niet bij de wedstrijd.
 
 # Laat je naam zien
@@ -27,6 +30,7 @@ Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf 
 + Sleep **schrijven** eronder en typ je naam.
   ![Je eerste programma](beeld/lego-spike-prime/17-beeld.webp){klein}
 + Klik rechtsonder op **starten** [g20] en kijk naar de hub.
+  ![Starten](beeld/lego-spike-prime/18-beeld.webp){klein}
 
 # Laat je robot rijden
 + Klik op **Beweging**. Sleep **beweging motoren instellen op** [21] onder het startblok. Kies je twee wielpoorten.
@@ -44,6 +48,7 @@ Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf 
 # Stop bij een lijn
 + Sleep **bewegen starten** [24] onder het startblok.
 + Sleep uit **Bediening** het blok **wacht tot** [30] eronder.
+  ![Bediening: wacht tot](beeld/lego-spike-prime/21-beeld.webp){klein}
 + Sleep uit **Sensoren** het blok **is kleur?** [28] in het gat. Kies de poort en **zwart**.
 + Sleep **stoppen met bewegen** [25] eronder.
   ![Stoppen bij een lijn](beeld/lego-spike-prime/20-beeld.webp){klein}
@@ -60,6 +65,7 @@ Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf 
 + Klik rechtsonder op het icoontje van de hub, kies een plek en klik op **Downloaden naar Hub** [19].
   ![Downloaden naar de hub](beeld/lego-spike-prime/23-beeld.webp){klein}
 + Op de hub: kies het nummer met links [2] en rechts [4], start met de middelste knop [g3].
+  ![De knoppen van de hub](beeld/lego-spike-prime/24-beeld.webp){klein}
 !info: Klaar voor de wedstrijd? | Hub opgeladen. | Elke opdracht een eigen nummer op de hub. | Robot start altijd op dezelfde plek in de thuisbasis. | Projecten staan in OneDrive.
 
 # Ruim op

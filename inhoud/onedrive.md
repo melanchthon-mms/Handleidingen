@@ -1,7 +1,7 @@
 ---
 titel: OneDrive
 sub: Je werk opslaan, terugvinden, delen en inleveren
-versie: 28.01
+versie: 28.02
 start: Open **Edge**, ga naar **microsoft365.com** en log in met je schoolaccount.
 ---
 OneDrive is je kluis op internet. Je werk staat dan klaar op elke laptop.
@@ -20,6 +20,7 @@ Open de Verkenner met [[Windows-toets + E]]. Klik links op de map met het **wolk
   ![](beeld/onedrive/05-beeld.webp){klein}
 + Typ een naam, bijvoorbeeld **Tinkercad**, en klik op **Maken**.
   ![](beeld/onedrive/06-beeld.webp){klein}
+  ![Zo ziet het eruit met een map per programma](beeld/onedrive/07-zo-ziet-je-map-port-eruit-als-het-klaar-.webp){klein}
 !tip | Zet je eigen naam in elke bestandsnaam: **poster_anna**, niet **Document3**.
 
 # Sla op vanuit Word of Excel

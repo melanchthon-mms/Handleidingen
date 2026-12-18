@@ -1,7 +1,7 @@
 ---
 titel: Excel 2 · Basis
 sub: Rekenen met hele rijen tegelijk
-versie: 28.01
+versie: 28.02
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 De schoolkantine is open. Je laat Excel uitrekenen hoeveel de kantine verdient, en maakt er een grafiek van:
@@ -28,12 +28,14 @@ De schoolkantine is open. Je laat Excel uitrekenen hoeveel de kantine verdient, 
 + Controleer het bereik **D2:D7** en druk op [[Enter]].
   ![D2:D7 betekent: van D2 tot en met D7](beeld/excel-2-basis/10-d2-d7-betekent-van-d2-tot-en-met-d7.webp)
 + Maak de tosti's **35**. Alles rekent vanzelf opnieuw.
+  ![Omzet en totaal rekenen vanzelf mee](beeld/excel-2-basis/11-beeld.webp){klein}
 ??? Meer weten: GEMIDDELDE, MAX en MIN
 | Typ | Wat rekent Excel uit? |
 | =SOM(C2:C7) | Alle aantallen opgeteld |
 | =GEMIDDELDE(C2:C7) | Gemiddeld verkocht per product |
 | =MAX(B2:B7) | De hoogste prijs |
 | =MIN(B2:B7) | De laagste prijs |
+![Het gemiddelde rekent Excel uit](beeld/excel-2-basis/12-het-gemiddelde-rekent-excel-uit-met-de-a.webp){klein}
 Naam vergeten? Klik op **fx** [13] naast de formulebalk en zoek de functie.
 ![Functie invoegen](beeld/excel-2-basis/13-beeld.webp){klein}
 ???
@@ -42,6 +44,8 @@ Naam vergeten? Klik op **fx** [13] naast de formulebalk en zoek de functie.
 + Klik op één cel in de kolom **Omzet**.
 + Klik op **Sorteren en filteren** [12] en kies **Sorteren van Z naar A**.
   ![Sorteren van Z naar A](beeld/excel-2-basis/14-beeld.webp){klein}
++ Bovenaan staat nu wat het meeste geld opbrengt.
+  ![De tosti's brengen het meeste geld op](beeld/excel-2-basis/15-de-tosti-s-brengen-het-meeste-geld-op-de.webp){klein}
 !letop | Selecteer nooit één hele kolom. Dan raken de prijzen los van de producten. Mis? Druk op [[Ctrl + Z]].
 
 # Maak een grafiek

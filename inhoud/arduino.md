@@ -1,7 +1,7 @@
 ---
 titel: Programmeren met Arduino
 sub: Deel 1. LEDs, knoppen en sensoren
-versie: 28.01
+versie: 28.02
 start: Open **Edge**, ga naar **tinkercad.com/joinclass**, typ de klascode en log in met je bijnaam.
 ---
 Je bouwt een schakeling eerst in **Tinkercad Circuits** en test hem. Werkt het? Dan bouw je hem echt, met een Arduino en een breadboard.
@@ -14,6 +14,7 @@ Je bouwt een schakeling eerst in **Tinkercad Circuits** en test hem. Werkt het? 
 + Klik op een gaatje en sleep naar een ander gaatje: dat is een draad.
   ![Tinkercad Circuits](beeld/arduino/16-tinkercad-circuits-links-de-schakeling-r.webp)
 + Klik op **Code**, kies **Blokken** en sleep blokken naar het werkvlak.
+  ![Het codevenster in Tinkercad](beeld/arduino/17-het-codevenster-in-tinkercad.webp)
 + Klik op **Simulatie starten**.
 ??? Meer weten: hoe werkt een breadboard?
 De lange rijen aan de zijkant zijn **+** (rood) en **−** (blauw, GND). In het midden is elk rijtje van **vijf gaatjes** verbonden. Over de gleuf in het midden is niets verbonden.
@@ -44,6 +45,7 @@ void loop() {
 
 # Zet je code op de Arduino
 + Klik in Tinkercad bij **Code** op **Code downloaden** en open het bestand. Het opent in de **Arduino IDE**.
+  ![De Arduino IDE](beeld/arduino/03-beeld.webp){klein}
 + Bouw de schakeling echt na: **dezelfde pinnen**, dezelfde gaatjes.
 + Sluit de Arduino aan met de USB-kabel. Kies bij **Bord selecteren** de **Arduino Uno**.
   ![De balk bovenaan de Arduino IDE](beeld/arduino/18-de-balk-bovenaan-de-arduino-ide.webp)
@@ -196,10 +198,12 @@ void loop() {
 
 # Lees een draaiknop uit
 + Zet een draaiknop op het breadboard. Buitenste pootjes naar **5V** en **GND**, middelste naar **A0**.
+  ![De drie pootjes van de draaiknop](beeld/arduino/37-een-potentiometer-en-zijn-drie-pootjes.webp){klein}
   ![De schakeling](beeld/arduino/38-de-schakeling-van-project-8.webp)
 + Maak de blokken zoals op de afbeelding.
   ![De blokken](beeld/arduino/39-de-blokken-van-project-8.webp){klein}
 + Start de simulatie en klik onder de code op **Seriële monitor**.
+  ![Seriële monitor](beeld/arduino/36-beeld.webp){klein}
 + Draai aan de knop. Je ziet een getal van 0 tot 1023.
 ??? De code in tekst
 ```
@@ -296,6 +300,7 @@ void loop() {
 
 # Meng kleuren met een RGB-LED
 + Zet de RGB-LED neer. **Langste pootje** naar **GND**.
+  ![Een RGB-LED: drie kleuren in één lampje](beeld/arduino/46-een-rgb-led-drie-kleuren-in-n-lampje.webp){klein}
 + Rood, groen en blauw via 330 Ω naar **pin 9, 10 en 11**.
   ![De schakeling](beeld/arduino/47-de-schakeling-van-project-12.webp)
 + Maak de blokken: eerst rood, dan paars (rood + blauw).
@@ -328,6 +333,8 @@ void loop() {
 !tip: Zelf proberen | Maak oranje: veel rood en een beetje groen.
 
 # Alle onderdelen
+![Arduino Uno](beeld/arduino/04-beeld.webp) ![Breadboard](beeld/arduino/05-beeld.webp) ![Draadjes](beeld/arduino/06-beeld.webp) ![LEDs](beeld/arduino/07-beeld.webp)
+![Weerstanden](beeld/arduino/08-beeld.webp) ![Drukknop](beeld/arduino/09-beeld.webp) ![Draaiknop](beeld/arduino/10-beeld.webp) ![LDR](beeld/arduino/11-beeld.webp) ![Afstandssensor](beeld/arduino/12-beeld.webp)
 | Onderdeel | Wat doet het? |
 | Arduino Uno | De kleine computer. |
 | Breadboard | Plank met gaatjes, bouwen zonder solderen. |

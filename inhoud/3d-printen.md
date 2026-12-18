@@ -1,7 +1,7 @@
 ---
 titel: 3D printen voor beginners
 sub: Van STL-bestand naar print met Bambu Studio
-versie: 28.01
+versie: 28.02
 start: Open **Bambu Studio** (Windows-toets, typ **bambu**). Klik op **Nieuw project maken**. Inloggen alleen als je docent dat zegt.
 ---
 Je maakt van je 3D-ontwerp (STL) een opdracht voor de printer. Dat heet **slicen**. Daarna print je via een USB-stick of SD-kaart.
@@ -27,10 +27,12 @@ Klik in de lijst op **Printers selecteren/verwijderen** [26]. Vink jouw printer 
 + Is je model **rood**? Het is te groot. Druk op [[S]] en maak het kleiner.
 
 # Controleer de instellingen
-+ Klik op het tabblad **Veelgebruikt** [17].
-+ Laaghoogte [18] **0,2 mm**, vulling [19] **15%**, wanden [20] **2**.
-  ![De instellingen](beeld/3d-printen/08-beeld.webp)
-+ Zweeft een deel in de lucht? Vink **Support inschakelen** [21] aan.
++ Klik links onderaan op het tabblad **Veelgebruikt**.
+  ![Het tabblad Veelgebruikt](beeld/3d-printen/uit-veelgebruikt.webp){klein}
++ Kijk of hier staat: laaghoogte **0,2**, vulling **15**, wanden **2**.
+  ![Laaghoogte, vulling en wanden](beeld/3d-printen/uit-laag-vulling-wanden.webp){klein}
++ Zweeft een deel in de lucht? Vink **Support inschakelen** aan.
+  ![Support inschakelen](beeld/3d-printen/uit-support.webp){klein}
 ??? Meer weten: wanneer heb je support nodig?
 De printer legt laag op laag. Zit er niets onder een stuk, dan zakt het plastic naar beneden. Support is tijdelijk steunmateriaal. Na het printen trek je het er met je handen af.
 ![Wanneer wel en wanneer geen support](beeld/3d-printen/25-wanneer-wel-en-wanneer-geen-support.webp)
@@ -42,10 +44,12 @@ Hoog en smal model? Zet **Brim** (extra randje) aan bij het tabblad **Andere**.
 + Kijk rechtsonder naar de **printtijd**.
   ![Voorvertoning](beeld/3d-printen/23-beeld.webp){klein}
 + Te lang voor je les? Maak je model kleiner of kies laaghoogte **0,28 mm**.
+  ![Hetzelfde voorwerp met drie laaghoogtes](beeld/3d-printen/02-hetzelfde-voorwerp-drie-keer-geprint-met.webp){klein}
 
 # Zet je print op de stick
 + Klik op het **pijltje** [o11] naast de knop Printplaat.
 + Kies het bestand voor jouw printer en sla het op de stick of kaart op.
+  ![Micro-SD-kaart (X1C)](beeld/3d-printen/05-beeld.webp) ![USB-stick (K1C)](beeld/3d-printen/07-beeld.webp)
 | Printer | Kies | Opslaan op |
 | X1C | **Export plate sliced file** | micro SD-kaart |
 | K1C | **Export G-code file** | USB-stick |
@@ -54,6 +58,7 @@ Hoog en smal model? Zet **Brim** (extra randje) aan bij het tabblad **Andere**.
 # Start de print
 + Is de bouwplaat schoon? Steek de stick of kaart in de printer.
 + X1C: tik op het **mapje**, **SD-kaart**, je bestand, **Start**. K1C: tik op **Print**, **USB**, je bestand, **Start**.
+  ![Bambu Lab X1C](beeld/3d-printen/04-beeld.webp) ![Creality K1C](beeld/3d-printen/06-beeld.webp)
 + Blijf bij de printer tot de eerste laag klaar is. De lijntjes liggen plat en tegen elkaar.
 + Klaar en afgekoeld? Haal de plaat eruit, **buig hem een beetje** en je print springt los.
 !info: Weetje | Valt er plastic uit de achterkant van de X1C? Dat is printer-poep: de printer spoelt plastic weg. Dat hoort zo.

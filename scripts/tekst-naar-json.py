@@ -106,6 +106,9 @@ class Omzetter:
                 uit.append(f'<figure class="anim video lus"><button type="button" class="lus-knop" aria-label="Filmpje afspelen of stilzetten: {html.escape(cap)}">'
                            f'<video src="{pad}.mp4" poster="{pad}.jpg" muted loop playsinline preload="none"></video>'
                            f'<span class="lus-play" aria-hidden="true">▶</span></button><figcaption>{inline(cap)}</figcaption></figure>'); i += 1; continue
+            rij = re.findall(r'!\[(.*?)\]\((.+?)\)(?:\{klein\})?', r)
+            if len(rij) > 1 and re.fullmatch(r'(\s*!\[.*?\]\(.+?\)(\{klein\})?\s*)+', r):
+                uit.append('<div class="mt-row">' + ''.join(self.figuur(c, p, True) for c, p in rij) + '</div>'); i += 1; continue
             m = re.match(r'^!\[(.*?)\]\((.+?)\)(\{klein\})?$', r)
             if m:
                 uit.append(self.figuur(m.group(1), m.group(2), bool(m.group(3)))); i += 1; continue
