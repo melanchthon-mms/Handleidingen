@@ -8,7 +8,7 @@ Je telefoon, een verkeerslicht, een wasmachine, je favoriete game: overal zit ee
 
 # Een computer doet precies wat je zegt
 Programmeren is een computer **precies** vertellen wat hij moet doen, stap voor stap. Een computer is snel, maar niet slim. Hij doet precies wat er staat. Niet wat je bedoelt. Ook als er een fout in staat.
-!tip: Stel je voor | **Je zegt tegen een robot: "Smeer een boterham." De robot pakt de boter... en legt het hele pakje op het brood. Je moest zeggen: pak het mes, schep een beetje boter, smeer het uit. Zo werkt programmeren ook.**
+!tip: Stel je voor | Je zegt tegen een robot: "Smeer een boterham." De robot pakt de boter... en legt het hele pakje op het brood. Je moest zeggen: pak het mes, schep een beetje boter, smeer het uit. Zo werkt programmeren ook.
 Zo'n rij stappen heet een **algoritme**. Een recept is ook een algoritme: eerst dit, dan dat.
 Een programma kun je altijd veranderen. Doet het iets anders dan je wilt? Dan pas je een stap aan en probeer je het opnieuw.
 
@@ -18,7 +18,7 @@ Bijna elk programma gebruikt dezelfde vier bouwstenen. Je kent ze al uit het dag
 - **Herhaling.** Iets steeds opnieuw doen. Een robot rijdt een vierkant: 4 keer vooruit en draaien.
 - **Keuze.** De computer kiest wat hij doet. Is het donker? Dan gaat de lamp aan.
 - **Onthouden.** De computer onthoudt iets. Zoals je score in een game.
-!tip: Denk mee | **Een robot moet een vierkant rijden. Welke twee stappen doet hij steeds opnieuw? En hoe vaak?** | **Antwoord: vooruit rijden en draaien. Dat doet hij 4 keer.**
+!tip: Denk mee | Een robot moet een vierkant rijden. Welke twee stappen doet hij steeds opnieuw? En hoe vaak? | Antwoord: vooruit rijden en draaien. Dat doet hij 4 keer.
 
 # Blokken of tekst?
 Je kunt op twee manieren programmeren.
@@ -59,7 +59,7 @@ Doet je programma iets anders dan je wilt? Dan zit er een **bug** in. Een fout z
 + **Lees stap voor stap.** Doe alsof je zelf de computer bent. Wat doet hij echt?
 + **Verander één ding.** Test daarna opnieuw. Dan weet je wat het verschil maakte.
 + **Leg het uit.** Vertel een klasgenoot wat je programma doet. Vaak zie je de fout dan zelf.
-!tip: Denk mee | **Je robot moet een vierkant rijden. Maar hij rijdt maar één stukje en stopt. Wat is er mis?** | **Antwoord: de herhaling ontbreekt. Hij moet het 4 keer doen.**
+!tip: Denk mee | Je robot moet een vierkant rijden. Maar hij rijdt maar één stukje en stopt. Wat is er mis? | Antwoord: de herhaling ontbreekt. Hij moet het 4 keer doen.
 
 # Weetjes
 **Ada Lovelace** schreef rond 1843 als eerste een programma, voor een rekenmachine die nog niet eens gebouwd was.

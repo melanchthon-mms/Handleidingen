@@ -9,7 +9,7 @@ Je video-app stelt filmpjes voor. Een chatbot schrijft een tekst. Een app vertaa
 # Wat is AI?
 AI betekent **kunstmatige intelligentie** (Engels: artificial intelligence). Het is een computerprogramma dat **patronen leert uit heel veel voorbeelden**. Daarna kan het zelf iets voorspellen of maken.
 Bij een gewoon programma schrijft iemand alle regels op. Bij AI zoekt de computer de regels zelf. Hij leert ze uit voorbeelden.
-!tip: Stel je voor | **Je wilt een computer leren wat een kat is. Regels opschrijven lukt niet: ook een hond heeft vier poten en een staart. Dus laat je de computer een miljoen foto’s zien. Bij elke foto staat: “kat” of “geen kat”. De computer zoekt zelf uit wat de kattenfoto’s gemeen hebben. Dat heet leren.**
+!tip: Stel je voor | Je wilt een computer leren wat een kat is. Regels opschrijven lukt niet: ook een hond heeft vier poten en een staart. Dus laat je de computer een miljoen foto’s zien. Bij elke foto staat: “kat” of “geen kat”. De computer zoekt zelf uit wat de kattenfoto’s gemeen hebben. Dat heet leren.
 ## Waar kom je AI al tegen?
 | **Waar?** | **Wat doet de AI?** |
 | **Video-apps** | Kiest filmpjes uit die jij waarschijnlijk leuk vindt. |
@@ -36,7 +36,7 @@ Dit is een voorbeeld om het uit te leggen. Het taalmodel kiest meestal een woord
 - Hij kan overtuigend klinken en toch **ongelijk** hebben.
 - Hij heeft geen gevoel en geen mening. Hij is geen mens.
 !letop: Let op: hallucineren | Soms verzint een chatbot iets. Dat heet **hallucineren**. Hij verzint dan een jaartal, een naam of een bron. Hij zegt vaak niet dat hij het niet weet. Hij maakt gewoon een antwoord dat goed klinkt.
-!tip: Denk mee | **Je vraagt aan een chatbot: “Wat is het weer morgen in Rotterdam?” Waarom kan het antwoord fout zijn?** | **Antwoord: een taalmodel heeft alleen tekst gelezen uit het verleden. Het ziet niet wat er nu gebeurt. Dat kan hij alleen als hij kan zoeken op internet.**
+!tip: Denk mee | Je vraagt aan een chatbot: “Wat is het weer morgen in Rotterdam?” Waarom kan het antwoord fout zijn? | Antwoord: een taalmodel heeft alleen tekst gelezen uit het verleden. Het ziet niet wat er nu gebeurt. Dat kan hij alleen als hij kan zoeken op internet.
 
 # Wat kan AI wel en niet?
 AI is geen toverkunst. Er zijn dingen waar AI goed in is. En er zijn dingen waar je hem niet op mag vertrouwen.
