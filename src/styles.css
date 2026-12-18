@@ -453,14 +453,14 @@ img.ti{display:block;max-width:140px;height:auto;margin:0 auto .4rem}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--danger-bg:#2E1616}}
 :root[data-theme="dark"]{--danger-bg:#2E1616}
 .blk.danger{border-color:var(--danger);background:var(--danger-bg)} .blk.danger .blk-t{color:var(--danger)}
-.shot.small{max-width:320px;margin-inline:auto}
+.shot.small{max-width:320px;width:fit-content;margin-inline:auto}
 .shot.tel{max-width:260px;margin-inline:auto}
 .shot.small .zoom,.shot.tel .zoom{width:100%}
 .shot.small figcaption,.shot.tel figcaption{text-align:center}
 .mt{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
 .mt-m .shot,.mt-m .shot.small{max-width:100%;margin-inline:0}.mt-m .shot.tel{max-width:240px;margin-inline:0}
 .mt-row{justify-content:center}.mt-row .shot{flex:0 1 240px;margin:0}
-@media (max-width:700px){.mt{grid-template-columns:1fr}.shot.small{max-width:100%}.mt-row .shot{flex:1 1 140px}}
+@media (max-width:700px){.mt{grid-template-columns:1fr}.shot.small{max-width:min(100%,320px)}.mt-row .shot{flex:1 1 140px}}
 @media (max-width:700px){.mt-m .shot{max-width:320px;margin-inline:auto}}
 
 /* ---- 24 okt (avond): sitefouten ---- */
