@@ -570,3 +570,6 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + var(--toph) + 20px)}
 .film-rij{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1rem 0 1.4rem}
 .film-rij .anim{margin:0;max-width:none}
 @media print{.anim.lus,.film-rij{display:none}}
+/* rij van plaatjes (tekstbron: meerdere ![..](..) op één regel): altijd naast elkaar */
+.mt-row{display:flex;flex-wrap:nowrap;gap:.6rem;align-items:flex-start}
+.mt-row .shot,.mt-row .shot.small{flex:1 1 0;min-width:0;max-width:240px;width:auto;margin:0}

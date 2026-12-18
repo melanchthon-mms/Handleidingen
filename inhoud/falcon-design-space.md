@@ -1,7 +1,7 @@
 ---
 titel: Laseren met Falcon Design Space
 sub: Zelf een ontwerp klaarzetten voor de lasersnijder
-versie: 28.01
+versie: 28.02
 start: Open **FalconDesignSpace** (Windows-toets, typ **falcon**) en klik op **+ New Project**.
 ---
 Jij maakt het ontwerp en zet elk onderdeel in een **laag**. Per laag kies je wat de laser doet. De **docent** start de laser.
@@ -22,8 +22,10 @@ Jij maakt het ontwerp en zet elk onderdeel in een **laag**. Per laag kies je wat
 + Typ de breedte en hoogte in mm [21]. Zet het slotje [22] dicht.
   ![De bewerkbalk](beeld/falcon-design-space/09-beeld.webp)
 + Wordt je tekst gesneden? Klik op **Weld** [30]. Dan worden de letters één vorm.
+  ![Weld in de bewerkbalk](beeld/falcon-design-space/10-beeld.webp){klein}
 ??? Meer weten: eigen bestand of een rand
 **Import** [10] opent een bestand. **SVG** of **DXF** kun je snijden, een foto alleen graveren.
+![Welke bestanden je kunt importeren](beeld/falcon-design-space/08-beeld.webp){klein}
 **Offset** [26] maakt een rand om je ontwerp, handig voor een sleutelhanger.
 ![Offset](beeld/falcon-design-space/11-beeld.webp){klein}
 ???
@@ -39,6 +41,10 @@ Jij maakt het ontwerp en zet elk onderdeel in een **laag**. Per laag kies je wat
 | Fill Engraving | Graveert het hele vlak. |
 | Line Cutting | Snijdt erdoorheen. Zet dit in de **laatste** laag. |
 !info | De kleur van een laag is alleen een label op je scherm. De laser brandt altijd bruin of zwart.
+??? Meer weten: een laag erbij of een andere kleur
+Klik op **Add Layer** voor een nieuwe laag. Klik op het kleurvakje van een laag om de kleur te veranderen.
+![Add Layer](beeld/falcon-design-space/15-beeld.webp) ![Change Color](beeld/falcon-design-space/16-beeld.webp)
+???
 
 # Kies je materiaal
 + Klik rechts op **Material** [13].

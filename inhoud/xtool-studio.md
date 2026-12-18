@@ -1,7 +1,7 @@
 ---
 titel: Laseren met xTool Studio
 sub: Zelf een ontwerp klaarzetten voor de lasersnijder
-versie: 28.01
+versie: 28.02
 start: Open **xTool Studio** (Windows-toets, typ **xtool**) en klik op **New Project**. Sla vaak op met **Ctrl + S**.
 ---
 Jij maakt het ontwerp en kiest wat de laser doet: lijnen, graveren of snijden. De **docent** legt het materiaal erin en start de laser.
@@ -10,10 +10,11 @@ Jij maakt het ontwerp en kiest wat de laser doet: lijnen, graveren of snijden. D
 
 # Haal je certificaat (één keer)
 + Klik rechtsboven op het **rondje met het poppetje** en dan op **Sign Up**.
-  ![Inloggen of een account maken](beeld/xtool-studio/04-beeld.webp){klein}
+  ![Het poppetje](beeld/xtool-studio/03-beeld.webp) ![Sign Up](beeld/xtool-studio/04-beeld.webp)
 + Typ je school-e-mailadres en een wachtwoord. Vul de code uit je schoolmail in.
 + Zet je geluid aan en klik bij de training op **Start**. Kijk beide trainingen helemaal.
   ![De training](beeld/xtool-studio/06-het-venster-met-de-training.webp)
+  ![De eerste training is klaar](beeld/xtool-studio/08-de-eerste-training-is-klaar.webp)
 + Klik bij **Certificate** op **Download** en laat het aan je docent zien.
   ![Download je certificaat](beeld/xtool-studio/09-je-trainingen-zijn-klaar-download-je-cer.webp)
 !info | Heb je al een account? Klik op **Log In**. De training doe je maar één keer.
@@ -23,6 +24,7 @@ Jij maakt het ontwerp en kiest wat de laser doet: lijnen, graveren of snijden. D
 + Kies links een **dik** lettertype.
   ![Tekst met de lettertypes links](beeld/xtool-studio/17-tekst-met-de-lijst-lettertypes-links.webp)
 + Een vorm? Klik op [7] en kies bijvoorbeeld **Circle**. Kant-en-klaar: **Elements** [8].
+  ![Een vorm kiezen](beeld/xtool-studio/18-beeld.webp){klein}
 + Typ de breedte en hoogte in mm [17]. Laat het slotje [18] aan.
   ![De balk bovenin](beeld/xtool-studio/19-beeld.webp)
 ??? Meer weten: een eigen bestand of een rand
@@ -57,6 +59,7 @@ Jij maakt het ontwerp en kiest wat de laser doet: lijnen, graveren of snijden. D
 + Klik rechtsonder op **Preview** en kijk of alles klopt.
   ![Preview](beeld/xtool-studio/24-preview-zo-ziet-je-ontwerp-er-straks-uit.webp)
 + Druk op [[Ctrl + S]] en kies **Save locally**. Je krijgt een **.xs**-bestand.
+  ![Save locally](beeld/xtool-studio/13-beeld.webp){klein}
 + Lever het in zoals je docent zegt. De docent laseert.
 
 # Alle knoppen

@@ -1,7 +1,7 @@
 ---
 titel: Video maken met Clipchamp
 sub: Lagen stapelen tot één film
-versie: 28.01
+versie: 28.02
 start: Open **Edge**, ga naar **app.clipchamp.com** en kies **Aanmelden voor werk- of schoolaccounts**. Klik op **Videoproject maken**.
 ---
 Je stapelt video, plaatjes, tekst en geluid in **lagen**. Bij het exporteren wordt dat één film.
@@ -9,6 +9,7 @@ Je stapelt video, plaatjes, tekst en geluid in **lagen**. Bij het exporteren wor
 
 # Zet je filmpjes neer
 + Klik bovenaan op **Projectnaam** [g1] en typ een naam.
+  ![Projectnaam](beeld/clipchamp/06-beeld.webp){klein}
 + Klik links op **Stockvideo** [6] of op **Mijn media** [2] voor je eigen filmpjes.
 + Sleep een filmpje naar de **tijdlijn** [o16] onderaan.
   ![Een filmpje naar de tijdlijn slepen](beeld/clipchamp/10-beeld.webp)
@@ -19,6 +20,7 @@ Je stapelt video, plaatjes, tekst en geluid in **lagen**. Bij het exporteren wor
 + Klik op een clip en sleep het **begin of eind** naar binnen.
   ![Inkorten en splitsen](beeld/clipchamp/12-beeld.webp)
 + Of zet de witte lijn op een plek en druk op [[S]]. Nu is de clip in twee stukken.
+  ![Rechtermuisknop: Splitsen](beeld/clipchamp/13-beeld.webp){klein}
 + Klik het stuk aan dat weg moet en druk op [[Delete]].
 
 # Stapel tekst en plaatjes
@@ -27,18 +29,25 @@ Je stapelt video, plaatjes, tekst en geluid in **lagen**. Bij het exporteren wor
 + Klik op de tekst in beeld en typ je titel.
 + Sleep een plaatje ook **boven** je video.
 + Rechtermuisknop op het plaatje: **Afbeelding in afbeelding** en kies een hoek.
+  ![Afbeelding in afbeelding, Rechtsboven](beeld/clipchamp/16-beeld.webp){klein}
   ![Drie lagen, één beeld](beeld/clipchamp/17-beeld.webp){klein}
 !info: Zo werken lagen | Hoger op de tijdlijn = **voor** in beeld. | Boven elkaar = **tegelijk**. Verder naar rechts = **later**.
 
 # Voeg geluid toe
 + Klik links op **Muziek** [5] en sleep een nummer naar de tijdlijn.
+  ![Muziek luisteren en slepen](beeld/clipchamp/18-beeld.webp)
   ![Zo ziet je tijdlijn er nu uit](beeld/clipchamp/19-zo-ziet-je-tijdlijn-er-nu-uit-tekst-plaa.webp)
 + Je stem opnemen? Klik op **Opnemen en maken** [3] en kies **Audio**.
+  ![Opnemen: kies Audio](beeld/clipchamp/20-beeld.webp){klein}
 + Klik op de muziek en zet het **volume** zachter als er iemand praat.
+  ![Volume](beeld/clipchamp/21-beeld.webp){klein}
 ??? Meer weten: ondertitels, kleuren en overgangen
 **Ondertitels:** klik op je stemopname en dan rechts op **Transcriptie en ondertitels**. Kies **Nederlands** en lees de tekst na.
+![Transcriptie en ondertitels](beeld/clipchamp/23-beeld.webp) ![De tekst nalezen](beeld/clipchamp/26-beeld.webp)
 **Kleuren:** klik op een clip en kies rechts **Kleuren aanpassen**, **Filters** of **Vervagen** (rustig beginnen en eindigen).
+![Kleuren aanpassen](beeld/clipchamp/22-beeld.webp){klein}
 **Overgang:** klik op **Overgangen** [9] en sleep er een **tussen** twee clips op dezelfde rij.
+![Overgang tussen twee clips](beeld/clipchamp/11-beeld.webp){klein}
 ![Ondertitelingsstijlen](beeld/clipchamp/28-beeld.webp)
 ???
 

@@ -1,7 +1,7 @@
 ---
 titel: GO-lessen kiezen in Zermelo
 sub: Zelf inschrijven voor je GO-lessen
-versie: 28.01
+versie: 28.02
 start: Ga naar **melanchthon.zportal.nl** en klik op de rode knop **Login met single-sign-on** [1]. Log in met je schoolaccount.
 ---
 Je rooster zie je in Somtoday. Je **GO-lessen** kies je in Zermelo, elke periode opnieuw.
@@ -23,6 +23,7 @@ Je rooster zie je in Somtoday. Je **GO-lessen** kies je in Zermelo, elke periode
 + Herhaal dit bij elk groen plusje tot de balk onderaan **groen** is.
 
 # Alle tekens
+![Groen plusje](beeld/zermelo-go-lessen/07-beeld.webp){klein} ![Oranje driehoek](beeld/zermelo-go-lessen/08-beeld.webp){klein} ![Groen vinkje](beeld/zermelo-go-lessen/09-beeld.webp){klein} ![Grijs vinkje](beeld/zermelo-go-lessen/10-beeld.webp){klein}
 | Nr | Teken | Betekenis |
 | [5] | Groen plusje | Hier kun je kiezen. |
 | [7] | Oranje driehoek | Informatie over de GO-les. |

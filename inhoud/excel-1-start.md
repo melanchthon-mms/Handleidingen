@@ -1,7 +1,7 @@
 ---
 titel: Excel 1 · Start
 sub: Je eerste rekenblad maken
-versie: 28.01
+versie: 28.02
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt de prijslijst van de **schoolkantine** en laat Excel voor je rekenen. Zo ziet hij eruit als hij af is:
@@ -22,6 +22,7 @@ Je maakt de prijslijst van de **schoolkantine** en laat Excel voor je rekenen. Z
 + Valt tekst eraf? Dubbelklik bovenin tussen **A** en **B**.
   ![Dubbelklik tussen de kolomletters](beeld/excel-1-start/08-beeld.webp){klein}
 !tip | Staat een prijs links in de cel? Dan is het tekst en kan Excel er niet mee rekenen. Typ alleen het getal, zonder €.
+![Een getal staat rechts, tekst staat links](beeld/excel-1-start/07-beeld.webp){klein}
 
 # Maak het netjes
 + Selecteer **A1** en **B1** en druk op [[Ctrl + B]]. Kies een **opvulkleur** [14].
