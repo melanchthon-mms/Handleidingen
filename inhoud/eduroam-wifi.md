@@ -1,7 +1,7 @@
 ---
 titel: Verbinden met de wifi eduroam
 sub: School-wifi op je laptop, telefoon of tablet
-versie: 28.02
+versie: 28.03
 ---
 Je logt één keer in. Daarna maakt je apparaat op school vanzelf verbinding. Kies hieronder **alleen jouw apparaat**.
 ![eduroam](beeld/eduroam-wifi/01-beeld.webp)
@@ -14,22 +14,22 @@ Je logt één keer in. Daarna maakt je apparaat op school vanzelf verbinding. Ki
 + Zie je nog **Verbinding maken**? Klik daar ook op. Er staat **Verbonden**.
 
 # iPhone of iPad
-+ Open **Instellingen** [4] en tik op **Wifi** [5].
++ Open {{Instellingen}} en tik op {{Wifi}}.
   ![Wifi in Instellingen](beeld/eduroam-wifi/02-beeld.webp){klein}
 + Tik op **eduroam**. Typ **L3…@cvo.nl** en je wachtwoord.
   ![eduroam in de lijst](beeld/eduroam-wifi/03-beeld.webp){klein}
-+ Tik op **Verbind** [6].
++ Tik op {{Verbind}}.
   ![Inloggen](beeld/eduroam-wifi/04-beeld.webp){klein}
-+ Melding over een certificaat? Tik op **Vertrouw** [7]. Alleen op school!
++ Melding over een certificaat? Tik op {{Vertrouw}}. Alleen op school!
   ![Het certificaat vertrouwen](beeld/eduroam-wifi/05-beeld.webp){klein}
 
 # Android
-+ Open **Instellingen** [8], **Verbindingen**, **Wifi** en tik op **eduroam**.
++ Open {{Instellingen}}, **Verbindingen**, **Wifi** en tik op **eduroam**.
   ![eduroam in de lijst op Android](beeld/eduroam-wifi/06-beeld.webp){klein}
-+ Kies **PEAP** [9], **MSCHAPV2** [10] en bij CA-certificaat **Niet valideren** [11].
++ Kies {{PEAP}}, {{MSCHAPV2}} en bij CA-certificaat {{Niet valideren}}.
   ![De instellingen voor Android](beeld/eduroam-wifi/07-beeld.webp){klein}
 + Identiteit: **L3…@cvo.nl**. Typ je wachtwoord. Laat **Anonieme identiteit** leeg.
-+ Tik op **Verbinden** [12].
++ Tik op {{Verbinden}}.
 
 # Chromebook
 + Klik rechtsonder op de **klok**, **Instellingen**, **Wifi**, **eduroam**.

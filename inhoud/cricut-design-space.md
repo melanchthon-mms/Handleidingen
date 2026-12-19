@@ -1,7 +1,7 @@
 ---
 titel: Snijden en persen met Cricut
 sub: Van ontwerp in Design Space tot opdruk op een pet
-versie: 28.02
+versie: 28.03
 start: Open **Cricut Design Space** (Windows-toets, typ **cricut**). Je bent al ingelogd met het Cricut-account van school.
 ---
 Je ontwerpt, snijdt het uit strijkvinyl, haalt het overbodige vinyl weg en perst het met je docent op een pet.
@@ -9,25 +9,25 @@ Je ontwerpt, snijdt het uit strijkvinyl, haalt het overbodige vinyl weg en perst
 !letop | Koop nooit iets. Klik niet op **Start gratis proefperiode** of **Cricut Access**.
 
 # Start een project
-+ Klik links op **Nieuw** [1].
++ Klik links op {{Nieuw}}.
   ![Wat wil je maken?](beeld/cricut-design-space/05-beeld.webp)
 + Kies **Iron-On-accessoires** en klik op **Begin met ontwerpen**.
 + Kies **Pet**. Zie je dat niet? Kies **Leeg canvas**.
-+ Klik op het **potlood** [9] en typ een naam met jouw naam erin.
++ Klik op het potlood bij {{Projectnaam}} en typ een naam met jouw naam erin.
   ![Het potlood](beeld/cricut-design-space/11-beeld.webp){klein}
 
 # Maak je ontwerp
-+ Klik op **Tekst** [5] en typ je tekst. Of klik op **Afbeeldingen** [4].
-+ Kies een **dik** lettertype [17].
++ Klik op {{Tekst}} en typ je tekst. Of klik op {{Afbeeldingen}}.
++ Kies een **dik** lettertype.
   ![Tekst op het canvas](beeld/cricut-design-space/08-beeld.webp){klein}
-+ Maak het ongeveer **10 cm breed** en niet hoger dan **5 cm** [19].
-+ Tekst? Klik op **•••** [23], **Combineren** en voeg de letters samen.
++ Maak het ongeveer **10 cm breed** en niet hoger dan **5 cm**.
++ Tekst? Klik op {{•••}}, {{Combineren}} en voeg de letters samen.
   ![Letters samenvoegen](beeld/cricut-design-space/10-beeld.webp){klein}
-!tip | Plaatjes zoeken? Klik op het filter [24] en vink **Gratis** aan.
+!tip | Plaatjes zoeken? Klik op het filter en vink **Gratis** aan.
 ![Filter: Gratis](beeld/cricut-design-space/09-beeld.webp){klein}
 
 # Spiegel en snijd
-+ Klik rechtsboven op **Maken** [14] en kies **Op de mat**, **30,5 × 30,5 cm**.
++ Klik rechtsboven op {{Maken}} en kies **Op de mat**, **30,5 × 30,5 cm**.
   ![Op de mat](beeld/cricut-design-space/14-beeld.webp){klein}
 + Zet **Spiegelen** aan. Je tekst staat nu achterstevoren. Klik op **Doorgaan**.
   ![Spiegelen aanzetten](beeld/cricut-design-space/15-beeld.webp){klein}
@@ -58,22 +58,25 @@ Je perst het vinyl met de folie naar boven op de pet. Dan draait je ontwerp om. 
 !plek Foto volgt: persen met de Hat Press op de pet
 
 # Alle knoppen
+| Knop | Naam | Wat doe je ermee? |
+| | Nieuw | Nieuw project |
+| {{Vormen}} | Vormen | Cirkel, ster, hart |
+| {{Afbeeldingen}} | Afbeeldingen | Plaatje uit de bibliotheek |
+| {{Tekst}} | Tekst | Tekst toevoegen |
+| {{Uploaden}} | Uploaden | Eigen plaatje (SVG werkt best) |
+| {{!Create AI}} | Create AI | Alleen als je docent het goed vindt |
+| {{Projectnaam}} | Projectnaam | Naam geven |
+| {{Ongedaan maken}} | Ongedaan maken | Stap terug |
+| {{Snijmachine instellen}} | Snijmachine instellen | Cricut verbinden |
+| {{!Proefperiode}} | Proefperiode | Betaald: niet aanklikken |
+| {{Voorbeeld}} | Voorbeeld | Ontwerp op de pet bekijken |
+| {{Maken}} | Maken | Klaarmaken om te snijden |
+| | Lettertype | Ander lettertype |
+| | Formaat | Breedte en hoogte in cm |
+??? Meer weten: waar zit alles op het scherm?
 ![Het canvas van Design Space](beeld/cricut-design-space/06-het-canvas-van-design-space.webp)
-| Nr | Knop | Wat doe je ermee? |
-| [1] | Nieuw | Nieuw project |
-| [3] | Vormen | Cirkel, ster, hart |
-| [4] | Afbeeldingen | Plaatje uit de bibliotheek |
-| [5] | Tekst | Tekst toevoegen |
-| [6] | Uploaden | Eigen plaatje (SVG werkt best) |
-| [r7] | Create AI | Alleen als je docent het goed vindt |
-| [9] | Projectnaam | Naam geven |
-| [10] | Ongedaan maken | Stap terug |
-| [11] | Snijmachine instellen | Cricut verbinden |
-| [12] | Proefperiode | Betaald: niet aanklikken |
-| [13] | Voorbeeld | Ontwerp op de pet bekijken |
-| [14] | Maken | Klaarmaken om te snijden |
-| [17] | Lettertype | Ander lettertype |
-| [19] | Formaat | Breedte en hoogte in cm |
+???
+
 
 # Er gaat iets mis
 | Probleem | Wat doe je? |

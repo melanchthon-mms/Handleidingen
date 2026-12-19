@@ -142,3 +142,29 @@ kbd{font:inherit;font-size:.85em;font-weight:700;padding:.05rem .35rem;border-ra
 .st .shot,.st .anim{margin:.6rem 0 .4rem}
 .steps li{padding-bottom:1.1rem}
 .inhoud .anim.video.lus{max-width:640px}
+
+/* Bovenbalk (dec 2026), zelfde stijl als het Schoolbord: wit, paars logovlak met schuine kant, grijze knoppen */
+:root{--kooph:64px}
+.kop{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:.5rem;height:var(--kooph);padding-right:.75rem;background:#fff;border-bottom:1px solid var(--line)}
+.kop-logo{flex:none;align-self:stretch;display:flex;align-items:center;padding:0 2.1rem 0 1rem;background:#62256C;clip-path:polygon(0 0,100% 0,calc(100% - 24px) 100%,0 100%)}
+.kop-logo img{height:40px;width:auto;display:block}
+.kop-chip{flex:none;display:inline-flex;align-items:center;gap:.45rem;height:44px;min-width:44px;padding:0 .75rem;border:0;border-radius:12px;background:#F1F2F6;color:var(--paars);font:inherit;font-weight:600;font-size:.9rem;cursor:pointer;justify-content:center}
+.kop-chip:hover{background:#E6E3EC}
+.kop .zb-knop{width:44px;padding:0}
+.kop-t{min-width:0;margin-left:.25rem;font-weight:700;font-size:1rem;color:var(--text);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kop-rechts{position:relative;margin-left:auto;flex:none}
+.kop-portals svg{width:16px;height:16px;fill:currentColor}
+.kop-vak{position:absolute;right:0;top:calc(100% + .5rem);width:min(380px,calc(100vw - 1.5rem));max-height:calc(100dvh - 90px);overflow:auto;padding:.4rem .9rem .8rem;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 32px rgba(30,10,40,.18)}
+.kop-vak .sm-portals{margin:0}
+.kop-vak .sm-h{display:none}
+.kop-vak .sm-portal-grid{grid-template-columns:1fr 1fr !important}
+.zb{top:var(--kooph)}
+@media (max-width:560px){
+  .kop-logo{padding:0 1.6rem 0 .7rem}
+  .kop-logo img{height:32px}
+  .kop-t{display:none}
+  .kop-portals span{display:none}
+  .kop-vak .sm-portal-grid{grid-template-columns:1fr !important}
+}
+@media print{.kop{display:none !important}}
+.kop-vak .sm-portals{border-bottom:0;padding-bottom:0}

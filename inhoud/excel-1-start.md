@@ -1,7 +1,7 @@
 ---
 titel: Excel 1 · Start
 sub: Je eerste rekenblad maken
-versie: 28.02
+versie: 28.03
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt de prijslijst van de **schoolkantine** en laat Excel voor je rekenen. Zo ziet hij eruit als hij af is:
@@ -25,10 +25,10 @@ Je maakt de prijslijst van de **schoolkantine** en laat Excel voor je rekenen. Z
 ![Een getal staat rechts, tekst staat links](beeld/excel-1-start/07-beeld.webp){klein}
 
 # Maak het netjes
-+ Selecteer **A1** en **B1** en druk op [[Ctrl + B]]. Kies een **opvulkleur** [14].
-+ Selecteer **A1** tot en met **B7**. Kies bij **Randen** [13] **Alle randen**.
++ Selecteer **A1** en **B1** en druk op [[Ctrl + B]]. Kies een opvulkleur {{Opvulkleur}}.
++ Selecteer **A1** tot en met **B7**. Kies bij {{Randen}} **Alle randen**.
   ![Randen: Alle randen](beeld/excel-1-start/10-beeld.webp){klein}
-+ Selecteer de prijzen. Kies bij **Getalnotatie** [18] **Valuta**.
++ Selecteer de prijzen. Kies bij {{Getalnotatie}} **Valuta**.
   ![Getalnotatie: Valuta](beeld/excel-1-start/11-beeld.webp){klein}
 
 # Laat Excel rekenen
@@ -36,7 +36,7 @@ Een leerling koopt een tosti en een chocomel. Wat moet hij betalen?
 + Klik op de cel voor het antwoord: **B4**.
   ![Je typt de formule in de cel](beeld/excel-1-start/12-je-typt-de-formule-in-de-cel.webp){klein}
 + Typ **=**, klik op **B2**, typ **+** en klik op **B3**.
-+ Druk op [[Enter]]. In de **formulebalk** [6] zie je de formule.
++ Druk op [[Enter]]. In de {{formulebalk}} zie je de formule.
   ![In de cel € 3,75, in de formulebalk =B2+B3](beeld/excel-1-start/13-in-de-cel-staat-3-75-in-de-formulebalk-b.webp){klein}
 + Maak de tosti **2,50**. Het totaal verandert vanzelf.
   ![Het totaal rekent vanzelf mee](beeld/excel-1-start/14-beeld.webp){klein}
@@ -50,23 +50,25 @@ Een leerling koopt een tosti en een chocomel. Wat moet hij betalen?
 !info: Klaar? | Prijzen staan rechts en in euro's. | Kopjes vet, lijst met randen. | Bij het totaal staat een formule met =. | Lever je werkmap in via **Teams**.
 
 # Alle knoppen
+| Knop | Naam | Uitleg |
+| {{Tabbladen}} | Tabbladen | Bestand, Start, Invoegen |
+| | Werkbladen | Blad1, nieuw blad met + |
+| {{Opslaan, ongedaan maken}} | Opslaan, ongedaan maken | Ctrl + S, Ctrl + Z |
+| | Naamvak | Welke cel je hebt gekozen |
+| {{Formulebalk}} | Formulebalk | Wat er echt in de cel staat |
+| | Kolommen | A, B, C |
+| | Rijen | 1, 2, 3 |
+| | Cel | Eén vakje, bijvoorbeeld A1 |
+| {{Lettertype}} | Lettertype | Letters en grootte |
+| {{Vet}} | Vet | Ctrl + B |
+| {{Randen}} | Randen | Lijntjes om je cellen |
+| {{Opvulkleur}} | Opvulkleur | Kleur van de cel |
+| {{Getalnotatie}} | Getalnotatie | Getal, euro, procent |
+??? Meer weten: waar zit alles op het scherm?
 ![Het scherm van Excel](beeld/excel-1-start/03-beeld.webp)
-| Nr | Knop | Uitleg |
-| [1] | Tabbladen | Bestand, Start, Invoegen |
-| [2] | Werkbladen | Blad1, nieuw blad met + |
-| [3] | Opslaan, ongedaan maken | Ctrl + S, Ctrl + Z |
-| [5] | Naamvak | Welke cel je hebt gekozen |
-| [6] | Formulebalk | Wat er echt in de cel staat |
-| [7] | Kolommen | A, B, C |
-| [8] | Rijen | 1, 2, 3 |
-| [9] | Cel | Eén vakje, bijvoorbeeld A1 |
 ![De knoppen op het tabblad Start](beeld/excel-1-start/05-beeld.webp)
-| Nr | Knop | Uitleg |
-| [11] | Lettertype | Letters en grootte |
-| [12] | Vet | Ctrl + B |
-| [13] | Randen | Lijntjes om je cellen |
-| [14] | Opvulkleur | Kleur van de cel |
-| [18] | Getalnotatie | Getal, euro, procent |
+???
+
 
 # Er gaat iets mis
 | Probleem | Wat doe je? |

@@ -1,7 +1,7 @@
 ---
 titel: Excel 3 · Gevorderd
 sub: Excel laat zelf beslissen
-versie: 28.02
+versie: 28.03
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Maakt de kantine winst? Je laat Excel rekenen, beslissen en zelf kleuren:

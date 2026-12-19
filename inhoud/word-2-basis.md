@@ -1,7 +1,7 @@
 ---
 titel: Word 2 · Basis
 sub: Een net werkstuk maken met inhoudsopgave
-versie: 28.02
+versie: 28.03
 start: Open **Word**, klik op **Leeg document** en sla het meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt een werkstuk van een paar pagina's, met kopjes, een inhoudsopgave en paginanummers. Als voorbeeld schrijf je over **Rotterdam**.
