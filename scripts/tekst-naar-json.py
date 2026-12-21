@@ -5,11 +5,14 @@ Opbouw van een bestand: zie inhoud/LEESMIJ.md.
 """
 import glob, html, json, os, re, shutil, sys
 
+from PIL import Image
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IN = os.path.join(ROOT, 'inhoud')
 OUT_DATA = os.path.join(ROOT, 'public', 'data')
 OUT_I = os.path.join(ROOT, 'public', 'i')
 KLEUR = {'': 'b', 'b': 'b', 'g': 'g', 'o': 'o', 'r': 'r'}
+SCHAAL = 1.5   # {echt}: zoveel beeldpunten van een schermafbeelding per pixel op de site
 KADER = {'tip': ('tip', 'Tip'), 'letop': ('warn', 'Let op'), 'veilig': ('danger', 'Veilig'), 'info': ('info', 'Goed om te weten')}
 
 
@@ -32,7 +35,6 @@ def knop(m):
     if o and slugify(naam):
         pad = f'beeld/{o.slug}/knoppen/{slugify(naam)}.webp'
         if os.path.exists(os.path.join(IN, pad)):
-            from PIL import Image
             w, h = Image.open(os.path.join(IN, pad)).size
             return f'<img class="knop{" hoog" if h > w * 0.6 else ""}{extra}" alt="{naam}" src="{o.beeld(pad)}"/>'
     return f'<span class="knop knop-t{extra}">{naam}</span>'
@@ -66,10 +68,14 @@ class Omzetter:
         self.beelden.append(pad)
         return 'i/' + os.path.relpath(doel, OUT_I).replace(os.sep, '/')
 
-    def figuur(self, alt, pad, klein):
+    def figuur(self, alt, pad, soort=''):
         src = self.beeld(pad)
+        klas, stijl = {'{klein}': ' small', '{echt}': ' echt'}.get(soort, ''), ''
+        if soort == '{echt}':  # schermafbeelding op vaste schaal: overal even grote letters
+            with Image.open(os.path.join(IN, pad)) as im:
+                stijl = f' style="--b:{round(im.width / SCHAAL)}px"'
         cap = f'<figcaption>{inline(alt)}</figcaption>' if alt else ''
-        return (f'<figure class="shot{" small" if klein else ""}"><button aria-label="Vergroot de afbeelding" class="zoom" type="button">'
+        return (f'<figure class="shot{klas}"{stijl}><button aria-label="Vergroot de afbeelding" class="zoom" type="button">'
                 f'<img alt="{html.escape(alt)}" loading="lazy" decoding="async" src="{src}"/></button>{cap}</figure>')
 
     def blok(self, regels):
@@ -136,12 +142,12 @@ class Omzetter:
                 uit.append(f'<figure class="anim video lus"><button type="button" class="lus-knop" aria-label="Filmpje afspelen of stilzetten: {html.escape(cap)}">'
                            f'<video src="{pad}.mp4" poster="{pad}.jpg" muted loop playsinline preload="none"></video>'
                            f'<span class="lus-play" aria-hidden="true">▶</span></button><figcaption>{inline(cap)}</figcaption></figure>'); i += 1; continue
-            rij = re.findall(r'!\[(.*?)\]\((.+?)\)(?:\{klein\})?', r)
-            if len(rij) > 1 and re.fullmatch(r'(\s*!\[.*?\]\(.+?\)(\{klein\})?\s*)+', r):
-                uit.append('<div class="mt-row">' + ''.join(self.figuur(c, p, True) for c, p in rij) + '</div>'); i += 1; continue
-            m = re.match(r'^!\[(.*?)\]\((.+?)\)(\{klein\})?$', r)
+            rij = re.findall(r'!\[(.*?)\]\((.+?)\)(\{klein\}|\{echt\})?', r)
+            if len(rij) > 1 and re.fullmatch(r'(\s*!\[.*?\]\(.+?\)(\{klein\}|\{echt\})?\s*)+', r):
+                uit.append('<div class="mt-row">' + ''.join(self.figuur(c, p, k or '{klein}') for c, p, k in rij) + '</div>'); i += 1; continue
+            m = re.match(r'^!\[(.*?)\]\((.+?)\)(\{klein\}|\{echt\})?$', r)
             if m:
-                uit.append(self.figuur(m.group(1), m.group(2), bool(m.group(3)))); i += 1; continue
+                uit.append(self.figuur(m.group(1), m.group(2), m.group(3))); i += 1; continue
             if r.startswith('## '):
                 uit.append(f'<h3>{inline(r[3:].strip())}</h3>'); letter = 0; i += 1; continue
             uit.append(f'<p>{inline(r.strip())}</p>'); i += 1
