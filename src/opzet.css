@@ -139,6 +139,15 @@ kbd{font:inherit;font-size:.85em;font-weight:700;padding:.05rem .35rem;border-ra
 .blk.start .blk-t{color:var(--paars)}
 .st kbd,.blk kbd,td kbd,p kbd,li kbd{white-space:nowrap}
 .st .shot,.st .anim{margin:.6rem 0 .4rem}
+/* rustige stappen: plaatjes links onder de tekst, nooit hoger dan een half scherm; klikken vergroot */
+.shot.small,.shot.echt{margin-left:0;margin-right:0;width:fit-content}
+.shot.small figcaption,.shot.echt figcaption{text-align:left}
+.shot.small .zoom,.shot.echt .zoom{width:auto}
+.shot.echt{max-width:100%}
+.shot.echt .zoom{max-width:min(100%,var(--b))}
+.shot .zoom img{max-height:min(420px,60vh);width:auto;max-width:100%}
+.shot.small .zoom img{max-height:300px}
+@media (max-width:560px){.mt-row:has(.shot.echt){flex-wrap:wrap}.mt-row .shot.echt{flex:1 1 100%;max-width:100%}}
 .steps li{padding-bottom:1.1rem}
 .inhoud .anim.video.lus{max-width:640px}
 

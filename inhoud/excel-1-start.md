@@ -1,17 +1,17 @@
 ---
 titel: Excel 1 · Start
 sub: Je eerste rekenblad maken
-versie: 28.05
+versie: 28.06
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt de prijslijst van de **schoolkantine** en laat Excel voor je rekenen. Zo ziet hij eruit als hij af is:
-![Zo ziet je prijslijst eruit als hij klaar is](beeld/excel-1-start/09-zo-ziet-je-prijslijst-eruit-als-hij-klaa.webp){klein}
+![Zo ziet je prijslijst eruit als hij klaar is](beeld/excel-1-start/09-prijslijst-klaar.webp){echt}
 !letop | Typ nooit zelf een uitkomst. Laat Excel rekenen met een **formule**.
 
 # Typ de prijslijst
 + Klik op cel **A1** en typ **Product**. Druk op [[Tab]] en typ **Prijs**.
-  ![Kolommen, rijen en cellen](beeld/excel-1-start/06-beeld.webp)
-+ Typ daaronder de producten en prijzen. Een prijs typ je als getal: **1,75**.
+  ![Dit is cel B3: kolom B, rij 3](beeld/excel-1-start/06-cel-b3.webp){echt}
++ Typ daaronder de producten en prijzen. Een prijs typ je als getal: **1,75**. Maakt Excel van 1,40 zelf **1,4**? Dat is goed.
 | Product | Prijs |
 | Broodje kaas | 1,75 |
 | Tosti ham-kaas | 2,25 |
@@ -20,33 +20,34 @@ Je maakt de prijslijst van de **schoolkantine** en laat Excel voor je rekenen. Z
 | Flesje water | 1,20 |
 | Chocomel | 1,50 |
 + Valt tekst eraf? Dubbelklik bovenin op het streepje tussen **A** en **B**.
-  ![Dubbelklik tussen de kolomletters](beeld/excel-1-start/08-beeld.webp){klein}
-!tip | Staat een prijs links in de cel? Dan is het tekst en kan Excel er niet mee rekenen. Typ alleen het getal, zonder €.
-![Een getal staat rechts, tekst staat links](beeld/excel-1-start/07-beeld.webp){klein}
+  ![Dubbelklik op het streepje tussen A en B](beeld/excel-1-start/08-kolom-breder.webp){echt}
+!tip | Staat een prijs links in de cel? Dan is het tekst en kan Excel er niet mee rekenen. Typ alleen het getal, met een komma.
+![Goed: 1,75 staat rechts. Fout: 1,75 euro en 1.75 staan links](beeld/excel-1-start/07-getal-of-tekst.webp){echt}
 
 # Maak het netjes
 + Klik op **A1**. Houd de muisknop ingedrukt en sleep naar **B1**. Zo **selecteer** je cellen.
 + Druk op [[Ctrl + B]]: de tekst wordt vet. Kies een kleur bij {{Opvulkleur}}.
 + Selecteer **A1** tot en met **B7**. Kies bij {{Randen}} **Alle randen**.
-  ![Randen: Alle randen](beeld/excel-1-start/10-beeld.webp){klein}
+  ![Klik op het pijltje naast Randen en kies Alle randen](beeld/excel-1-start/10-randen.webp){echt}
 + Selecteer de prijzen. Kies bij {{Getalnotatie}} **Valuta**.
-  ![Getalnotatie: Valuta](beeld/excel-1-start/11-beeld.webp){klein}
+  ![Klik op het pijltje van de lijst en kies Valuta](beeld/excel-1-start/11-valuta.webp){echt}
 
 # Laat Excel rekenen
 Een leerling koopt een tosti en een chocomel. Wat moet hij betalen? Dat reken je uit op een nieuw blad.
 + Klik onderaan naast **Blad1** op het **plusje**. Typ deze bestelling over:
+  ![Het plusje voor een nieuw blad](beeld/excel-1-start/15-nieuw-blad.webp){echt}
 | | A | B |
 | **1** | Bestelling | Prijs |
 | **2** | Tosti ham-kaas | 2,25 |
 | **3** | Chocomel | 1,50 |
 | **4** | Totaal | |
 + Klik op **B4**. Daar komt het antwoord.
-  ![Je typt de formule in de cel](beeld/excel-1-start/12-je-typt-de-formule-in-de-cel.webp){klein}
 + Typ **=**, klik op **B2**, typ **+** en klik op **B3**.
+  ![De formule in cel B4](beeld/excel-1-start/12-formule-typen.webp){echt}
 + Druk op [[Enter]]. In de {{formulebalk}} zie je de formule.
-  ![In de cel € 3,75, in de formulebalk =B2+B3](beeld/excel-1-start/13-in-de-cel-staat-3-75-in-de-formulebalk-b.webp){klein}
+  ![In de cel staat 3,75. In de formulebalk staat =B2+B3](beeld/excel-1-start/13-uitkomst.webp){echt}
 + Klik op **B2**, typ **2,50** en druk op [[Enter]]. Het totaal verandert vanzelf.
-  ![Het totaal rekent vanzelf mee](beeld/excel-1-start/14-beeld.webp){klein}
+  ![Het totaal is nu 4](beeld/excel-1-start/14-rekent-mee.webp){echt}
 ??? Meer weten: rekenen met + − × ÷
 | Teken | In Excel | Voorbeeld |
 | Plus | + | =B2+B3 |
@@ -81,7 +82,7 @@ Een leerling koopt een tosti en een chocomel. Wat moet hij betalen? Dat reken je
 | Probleem | Wat doe je? |
 | Ik zie ##### in een cel | De kolom is te smal. Maak hem breder. |
 | Mijn formule staat als tekst | Je bent het **=** vergeten. |
-| Mijn prijs staat links | Typ alleen het getal met een komma, zonder €. |
+| Mijn prijs staat links | Typ alleen het getal, met een komma en zonder het woord euro. |
 | Het totaal verandert niet mee | Je hebt de uitkomst zelf getypt. Maak er een formule van. |
 | Iets fout gedaan | Druk op [[Ctrl + Z]]. |
 

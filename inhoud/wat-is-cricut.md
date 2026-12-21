@@ -83,7 +83,7 @@ Je legt strijkvinyl op de pet met de bovenkant naar beneden. Daarom moet de Cric
 !veilig: Veilig werken | Het mesje is **heel scherp**. Pak het alleen vast aan de houder. | Houd je vingers weg bij de **rollers** zolang de Cricut bezig is. | Het **wiedhaakje** is scherp. Werk altijd van je af. | De **Hat Press** wordt tot 205 °C heet. Je perst alleen als je docent erbij is. | Zet de pers **altijd terug op de veiligheidsvoet**. Hij gaat vanzelf uit na 13 minuten niets doen. | Laat de pet na het persen even afkoelen voordat je hem aanraakt.
 
 # Van ontwerp tot product
-![](beeld/wat-is-cricut/03-beeld.webp)
+![Van ontwerp tot pet in vier stappen](beeld/wat-is-cricut/03-beeld.webp)
 | **Stap** | **Uitleg** |
 | **Ontwerpen** | Maak je ontwerp in Cricut Design Space, met tekst of een plaatje. |
 | **Spiegelen** | Zet Spiegelen aan, want je snijdt strijkvinyl. |
@@ -106,35 +106,41 @@ Je legt strijkvinyl op de pet met de bovenkant naar beneden. Daarom moet de Cric
 Een **3D-printer** snijdt niets weg. Die bouwt een voorwerp laag voor laag op.
 
 # Begrippen
-| **Woord** | **Betekenis** | **Woord** | **Betekenis** |
-| **Snijplotter** | Machine die met een mesje snijdt. | Strijkvinyl | Vinyl dat met warmte op stof plakt. |
-| **Design Space** | Programma voor je Cricut-ontwerp. | Plakvinyl | Vinyl met lijm, zoals een sticker. |
-| **Snijmat** | Plakkerige mat voor je materiaal. | Spiegelen | Je ontwerp omdraaien voor het snijden. |
-| **Laadknop** | Knop die de mat laadt of eruit haalt. | Startknop | Knop die het snijden start. |
-| **Wieden** | Overbodig vinyl weghalen. | Hittepers | Machine die vinyl op stof perst. |
-| **Rillen** | Een vouwlijn in karton drukken. | Veiligheidsvoet | Houder voor de hete pers. |
+| Woord | Betekenis |
+| Snijplotter | Machine die met een mesje snijdt. |
+| Design Space | Programma voor je Cricut-ontwerp. |
+| Snijmat | Plakkerige mat voor je materiaal. |
+| Laadknop | Knop die de mat laadt of eruit haalt. |
+| Wieden | Overbodig vinyl weghalen. |
+| Rillen | Een vouwlijn in karton drukken. |
+| Strijkvinyl | Vinyl dat met warmte op stof plakt. |
+| Plakvinyl | Vinyl met lijm, zoals een sticker. |
+| Spiegelen | Je ontwerp omdraaien voor het snijden. |
+| Startknop | Knop die het snijden start. |
+| Hittepers | Machine die vinyl op stof perst. |
+| Veiligheidsvoet | Houder voor de hete pers. |
 
 # Test jezelf
-Weet je het antwoord? De antwoorden staan onderaan de pagina.
-- Wat is een snijplotter?
-- Waarvoor dienen houder A en houder B?
-- Wat is het verschil tussen strijkvinyl en plakvinyl?
-- Waarom moet je strijkvinyl gespiegeld snijden?
-- Hoe leg je strijkvinyl op de snijmat, en welke kleur mat gebruik je?
-- Wat betekent wieden?
-- Hoe heet wordt de Hat Press?
-- Waar zet je de Hat Press neer als je hem niet gebruikt?
-- Wanneer mag je persen?
-- Noem twee dingen die je met een Cricut kunt maken.
+Weet je het antwoord? De antwoorden staan onder de vragen.
+1. Wat is een snijplotter?
+2. Waarvoor dienen houder A en houder B?
+3. Wat is het verschil tussen strijkvinyl en plakvinyl?
+4. Waarom moet je strijkvinyl gespiegeld snijden?
+5. Hoe leg je strijkvinyl op de snijmat, en welke kleur mat gebruik je?
+6. Wat betekent wieden?
+7. Hoe heet wordt de Hat Press?
+8. Waar zet je de Hat Press neer als je hem niet gebruikt?
+9. Wanneer mag je persen?
+10. Noem twee dingen die je met een Cricut kunt maken.
 ??? Antwoorden
-- 1. Een machine die met een klein mesje je ontwerp uitsnijdt.
-- 2. Houder A houdt een pen of rilstift vast, houder B het mesje.
-- 3. Plakvinyl heeft lijm; strijkvinyl plakt door warmte.
-- 4. Omdat je het met de bovenkant naar beneden op de pet legt; anders staat je tekst verkeerd om.
-- 5. Met de glanzende kant naar beneden, op de groene StandardGrip-mat.
-- 6. Het vinyl weghalen dat je niet nodig hebt.
-- 7. Tot 205 °C.
-- 8. Op de veiligheidsvoet.
-- 9. Alleen als je docent erbij is.
-- 10. Bijvoorbeeld een pet met opdruk, stickers, kaarten of een tasje.
+1. Een machine die met een klein mesje je ontwerp uitsnijdt.
+2. Houder A houdt een pen of rilstift vast, houder B het mesje.
+3. Plakvinyl heeft lijm; strijkvinyl plakt door warmte.
+4. Omdat je het met de bovenkant naar beneden op de pet legt; anders staat je tekst verkeerd om.
+5. Met de glanzende kant naar beneden, op de groene StandardGrip-mat.
+6. Het vinyl weghalen dat je niet nodig hebt.
+7. Tot 205 °C.
+8. Op de veiligheidsvoet.
+9. Alleen als je docent erbij is.
+10. Bijvoorbeeld een pet met opdruk, stickers, kaarten of een tasje.
 ???

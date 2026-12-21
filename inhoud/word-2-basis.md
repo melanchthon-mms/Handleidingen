@@ -1,7 +1,7 @@
 ---
 titel: Word 2 · Basis
 sub: Een net werkstuk maken met inhoudsopgave
-versie: 28.05
+versie: 28.06
 start: Open **Word**, klik op **Leeg document** en sla het meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt een werkstuk van een paar pagina's, met kopjes, een inhoudsopgave en paginanummers. Als voorbeeld schrijf je over **Rotterdam**.
@@ -11,7 +11,7 @@ Je maakt een werkstuk van een paar pagina's, met kopjes, een inhoudsopgave en pa
 + Typ de titel. Typ eronder je naam, klas en de datum.
 + Druk op [[Ctrl + A]]: alles is geselecteerd. Druk op [[Ctrl + E]]: alles staat in het midden.
 + Klik drie keer op de titel en kies grootte **28**.
-+ Klik achter de datum en druk **twee keer** op [[Ctrl + Enter]]. Je tekst begint op pagina 3.
++ Klik achter de datum. Druk op [[Ctrl + Enter]], dan op [[Enter]] en weer op [[Ctrl + Enter]]. Je tekst begint op pagina 3.
 + Druk op [[Ctrl + L]]: je tekst begint weer links.
 !tip | [[Ctrl + Enter]] begint een nieuwe pagina. Druk dus niet heel vaak op [[Enter]].
 
@@ -26,10 +26,10 @@ Klik op **Beeld** en vink **Navigatievenster** aan. Links zie je al je kopjes. K
 ???
 
 # Voeg een inhoudsopgave toe
-+ Klik op de lege pagina 2.
++ Klik bovenaan op de lege pagina 2.
 + Klik op **Verwijzingen**, **Inhoudsopgave** en kies **Automatische inhoudsopgave 1**.
-  ![Kies Automatische inhoudsopgave 1](beeld/word-2-basis/08-verwijzingen-inhoudsopgave-kies-automati.webp){klein}
-  ![Zo ziet de inhoudsopgave eruit](beeld/word-2-basis/07-beeld.webp){klein}
+  ![Kies Automatische inhoudsopgave 1](beeld/word-2-basis/08-inhoudsopgave.webp){echt}
+  ![Zo ziet de inhoudsopgave eruit](beeld/word-2-basis/07-inhoud.webp){echt}
 !tip | Iets veranderd? Klik in de inhoudsopgave en druk op [[F9]]. Kies **Hele tabel bijwerken**.
 
 # Zet paginanummers onderaan
@@ -40,10 +40,10 @@ Klik op **Beeld** en vink **Navigatievenster** aan. Links zie je al je kopjes. K
 
 # Maak een tabel
 + Klik op **Invoegen**, **Tabel** en kies **3 kolommen** en **4 rijen**.
-  ![Invoegen, Tabel: kies het aantal vakjes](beeld/word-2-basis/12-invoegen-tabel-kies-het-aantal-vakjes.webp){klein}
+  ![Invoegen, Tabel: kies het aantal vakjes](beeld/word-2-basis/12-tabel.webp){echt}
 + Typ de kopjes **Gebouw**, **Hoogte**, **Jaar**. Met [[Tab]] ga je naar het volgende vakje.
-+ Klik in de tabel. Bovenaan staat nu **Tabelontwerp**. Klik daarop en kies een stijl met kleur.
-  ![Een tabel met drie gebouwen uit Rotterdam](beeld/word-2-basis/11-een-tabel-met-drie-gebouwen-uit-rotterda.webp)
++ Klik in de tabel. Bovenaan staat nu **Tabelontwerp**. Klik daarop, klik bij de stijlen op het pijltje en kies een stijl met kleur.
+  ![Een tabel met drie gebouwen uit Rotterdam](beeld/word-2-basis/11-gebouwen.webp){echt}
 
 # Laat tekst om een plaatje lopen
 + Voeg een plaatje in: **Invoegen**, **Afbeeldingen**, **Stockafbeeldingen**.

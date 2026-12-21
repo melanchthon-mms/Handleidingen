@@ -3,7 +3,7 @@ titel: Wat is lasersnijden?
 sub: Hoe een lasersnijder werkt: CO2-laser en diodelaser
 versie: 28.02
 ---
-![](beeld/wat-is-lasersnijden/01-beeld.webp)
+![Onze twee lasersnijders](beeld/wat-is-lasersnijden/01-beeld.webp)
 Met een lasersnijder kun je hout, karton en acrylaat heel precies **snijden** en er tekeningen en tekst in **graveren**. In deze uitleg leer je wat een laser is, hoe een lasersnijder werkt, wat het verschil is tussen een **CO2-laser** en een **diodelaser**, welke materialen wel en niet mogen en wat je er allemaal mee kunt maken. Daarna weet je genoeg om met de handleidingen **xTool Studio** en **Falcon Design Space** te werken.
 
 # Wat is een laser?
@@ -11,7 +11,7 @@ Een laser is **licht dat heel sterk gebundeld is**. Gewoon licht, zoals van een 
 Het woord LASER komt uit het Engels: **L**ight **A**mplification by **S**timulated **E**mission of **R**adiation. Dat betekent ongeveer: licht dat op een speciale manier sterker wordt gemaakt.
 
 # Hoe werkt een lasersnijder?
-![](beeld/wat-is-lasersnijden/02-beeld.webp)
+![Zo loopt de laserstraal](beeld/wat-is-lasersnijden/02-beeld.webp)
 | **Nr** | **Onderdeel** | **Wat doet het?** |
 | **1** | **Laserbron** | Maakt de laserstraal. Bij een CO2-laser is dat een buis met gas, bij een diodelaser een klein lampje (een diode). |
 | **2** | **Spiegels** | Sturen de straal naar de laserkop (bij een CO2-laser). |
@@ -23,7 +23,7 @@ Omdat er rook en dampen vrijkomen, heeft een lasersnijder altijd een **afzuiging
 
 # Snijden, graveren en lijnen
 Een lasersnijder kan drie dingen. Hieronder zie je hetzelfde woord drie keer, met een andere bewerking.
-![](beeld/wat-is-lasersnijden/03-beeld.webp)
+![Drie bewerkingen op hetzelfde woord](beeld/wat-is-lasersnijden/03-beeld.webp)
 | **Bewerking** | **Wat gebeurt er?** |
 | **Snijden (Cut)** | De laser gaat **helemaal door** het materiaal. Hij gaat langzaam en met veel vermogen. Zo snijd je de buitenrand van je ontwerp uit. |
 | **Graveren (Engrave)** | De laser brandt een **vlak** in het bovenste laagje, regel voor regel, zoals een printer. Voor tekst, logo's en foto's. |
@@ -74,13 +74,9 @@ Er bestaat ook een **fiberlaser**. Die wordt vooral gebruikt om metaal te graver
 - **Brandgevaar:** de laser wordt nooit alleen gelaten. Bij vlammen grijpt de docent in.
 - **Rook en dampen** worden afgezogen. Laat de klep na het laseren even dicht.
 - **Hete randen:** pak je werkstuk pas als de docent zegt dat het mag.
-![](beeld/wat-is-lasersnijden/05-beeld.webp){klein}
+![De noodstop van de Falcon2 Pro](beeld/wat-is-lasersnijden/05-beeld.webp){klein}
 
 # Van ontwerp tot product
-- **Ontwerp** vectortekening
-- **Software** xTool / Falcon
-- **Laser** snijden of graveren
-- **Product** afwerken
 Een lasersnijder werkt het best met een **vectortekening**: een tekening van lijnen, zoals een SVG-bestand. De laser volgt die lijnen precies. Een foto bestaat uit puntjes (**pixels**). Die kun je wel graveren, maar niet snijden.
 | **Stap** | **Uitleg** |
 | **Ontwerpen** | Maak je ontwerp in xTool Studio of Falcon Design Space, of maak het in Tinkercad of Inkscape en sla het op als SVG. |
@@ -105,37 +101,43 @@ Een lasersnijder werkt het best met een **vectortekening**: een tekening van lij
 | **Goed voor** | Doosjes, borden, puzzels, gravures | Sleutelhangers met reliëf, onderdelen, figuurtjes |
 
 # Begrippen
-| **Woord** | **Betekenis** | **Woord** | **Betekenis** |
-| **Laser** | Sterk gebundeld licht. | **Diodelaser** | Laser met een diode en blauw licht. |
-| **Brandpunt** | Het kleinste en heetste punt van de straal. | **Vector** | Een tekening van lijnen die de laser kan volgen. |
-| **Snijden** | Helemaal door het materiaal gaan. | **Pixel** | Een puntje van een foto. |
-| **Graveren** | Een vlak in het oppervlak branden. | **SVG** | Een bestand met een vectortekening. |
-| **Lijnen (score)** | Een dunne lijn in het oppervlak branden. | **Afzuiging** | Zuigt rook en dampen weg. |
-| **CO2-laser** | Laser met een gasbuis en infrarood licht. | **Acrylaat** | Plexiglas, een harde plastic plaat. |
+| Woord | Betekenis |
+| Laser | Sterk gebundeld licht. |
+| Brandpunt | Het kleinste en heetste punt van de straal. |
+| Snijden | Helemaal door het materiaal gaan. |
+| Graveren | Een vlak in het oppervlak branden. |
+| Lijnen (score) | Een dunne lijn in het oppervlak branden. |
+| CO2-laser | Laser met een gasbuis en infrarood licht. |
+| Diodelaser | Laser met een diode en blauw licht. |
+| Vector | Een tekening van lijnen die de laser kan volgen. |
+| Pixel | Een puntje van een foto. |
+| SVG | Een bestand met een vectortekening. |
+| Afzuiging | Zuigt rook en dampen weg. |
+| Acrylaat | Plexiglas, een harde plastic plaat. |
 
 # Test jezelf
-Weet je het antwoord? De antwoorden staan onderaan de pagina.
-- Wat is het verschil tussen laserlicht en het licht van een lamp?
-- Waarvoor zit er een lens in een lasersnijder?
-- Wat is het verschil tussen snijden en graveren?
-- Welke laser hebben we op school met blauw licht, en welke met infrarood licht?
-- Waarom kan de diodelaser geen doorzichtig acrylaat snijden?
-- Waarom snijdt de diodelaser wel zwart, maar geen wit acrylaat?
-- Waarom mag pvc nooit in de laser?
-- Wat moet je doen als je niet weet wat voor materiaal je hebt?
-- Waarom werkt een SVG-bestand beter om te snijden dan een foto?
-- Is een lasersnijder additief of subtractief?
-- Noem twee dingen die je met een lasersnijder kunt maken.
+Weet je het antwoord? De antwoorden staan onder de vragen.
+1. Wat is het verschil tussen laserlicht en het licht van een lamp?
+2. Waarvoor zit er een lens in een lasersnijder?
+3. Wat is het verschil tussen snijden en graveren?
+4. Welke laser hebben we op school met blauw licht, en welke met infrarood licht?
+5. Waarom kan de diodelaser geen doorzichtig acrylaat snijden?
+6. Waarom snijdt de diodelaser wel zwart, maar geen wit acrylaat?
+7. Waarom mag pvc nooit in de laser?
+8. Wat moet je doen als je niet weet wat voor materiaal je hebt?
+9. Waarom werkt een SVG-bestand beter om te snijden dan een foto?
+10. Is een lasersnijder additief of subtractief?
+11. Noem twee dingen die je met een lasersnijder kunt maken.
 ??? Antwoorden
-- 1. Laserlicht gaat in één smalle, rechte straal; lamplicht gaat alle kanten op.
-- 2. Om de straal te bundelen tot een heel klein, heet puntje.
-- 3. Snijden gaat helemaal door het materiaal; graveren brandt alleen het oppervlak.
-- 4. Blauw: Creality Falcon2 Pro (diodelaser). Infrarood: xTool P2S (CO2-laser).
-- 5. Het blauwe licht gaat erdoorheen, dus het materiaal wordt niet warm.
-- 6. Zwart neemt het blauwe licht op en wordt heet; wit kaatst het licht terug.
-- 7. Er komt giftig chloorgas vrij.
-- 8. Niet in de laser doen en het aan je docent vragen.
-- 9. Een SVG bestaat uit lijnen die de laser kan volgen; een foto bestaat uit pixels.
-- 10. Subtractief: er wordt materiaal weggehaald.
-- 11. Bijvoorbeeld: sleutelhanger, naambordje, puzzel, doosje.
+1. Laserlicht gaat in één smalle, rechte straal; lamplicht gaat alle kanten op.
+2. Om de straal te bundelen tot een heel klein, heet puntje.
+3. Snijden gaat helemaal door het materiaal; graveren brandt alleen het oppervlak.
+4. Blauw: Creality Falcon2 Pro (diodelaser). Infrarood: xTool P2S (CO2-laser).
+5. Het blauwe licht gaat erdoorheen, dus het materiaal wordt niet warm.
+6. Zwart neemt het blauwe licht op en wordt heet; wit kaatst het licht terug.
+7. Er komt giftig chloorgas vrij.
+8. Niet in de laser doen en het aan je docent vragen.
+9. Een SVG bestaat uit lijnen die de laser kan volgen; een foto bestaat uit pixels.
+10. Subtractief: er wordt materiaal weggehaald.
+11. Bijvoorbeeld: sleutelhanger, naambordje, puzzel, doosje.
 ???

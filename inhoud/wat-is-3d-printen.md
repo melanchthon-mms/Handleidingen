@@ -1,12 +1,12 @@
 ---
-titel: Wat is 3D printen?
+titel: Wat is 3D-printen?
 sub: Hoe het werkt en wat je ermee kunt
-versie: 27.04
+versie: 28.02
 ---
-Met een 3D-printer maak je van een ontwerp op de computer een echt voorwerp dat je kunt vastpakken. In deze uitleg leer je hoe dat werkt, welke soorten 3D-printers er zijn, van welk materiaal je kunt printen en wat je er allemaal mee kunt. Daarna weet je genoeg om met de handleidingen **Tinkercad** en **3D printen** zelf aan de slag te gaan.
+Met een 3D-printer maak je van een ontwerp op de computer een echt voorwerp dat je kunt vastpakken. In deze uitleg leer je hoe dat werkt, welke soorten 3D-printers er zijn, van welk materiaal je kunt printen en wat je er allemaal mee kunt. Daarna weet je genoeg om met de handleidingen **Tinkercad** en **3D-printen** zelf aan de slag te gaan.
 
-# Wat is 3D printen?
-Als je iets uit hout zaagt, haal je materiaal **weg** tot de vorm overblijft. Dat heet **subtractief** maken. Een 3D-printer doet het andersom: die **bouwt** een voorwerp op, laagje voor laagje, van onder naar boven. Dat heet **additief** maken. Daarom heet 3D printen ook wel **additive manufacturing**.
+# Wat is 3D-printen?
+Als je iets uit hout zaagt, haal je materiaal **weg** tot de vorm overblijft. Dat heet **subtractief** maken. Een 3D-printer doet het andersom: die **bouwt** een voorwerp op, laagje voor laagje, van onder naar boven. Dat heet **additief** maken. Daarom heet 3D-printen ook wel **additive manufacturing**.
 ![Opbouwen (3D-printer) tegenover weghalen (zagen, lasersnijden)](beeld/wat-is-3d-printen/01-opbouwen-3d-printer-tegenover-weghalen-z.webp)
 Omdat de printer alleen plastic neerlegt waar het nodig is, kun je vormen maken die met zagen of boren bijna onmogelijk zijn: holle vormen, kronkels, of onderdelen die in elkaar zitten.
 
@@ -21,7 +21,7 @@ Omdat de printer alleen plastic neerlegt waar het nodig is, kun je vormen maken 
 
 # Hoe werkt een 3D-printer?
 Op school gebruiken we **FDM-printers**. FDM betekent: plastic draad smelten en laag voor laag neerleggen. Zo werkt het:
-![](beeld/wat-is-3d-printen/02-beeld.webp)
+![De onderdelen van een 3D-printer](beeld/wat-is-3d-printen/02-beeld.webp)
 | **Nr** | **Onderdeel** | **Wat doet het?** |
 | **1** | **Filament** | Een lange plastic draad op een spoel. Dit is het materiaal waarvan je print. |
 | **2** | **Extruder** | Een motortje dat het filament naar de nozzle duwt. |
@@ -32,33 +32,28 @@ Op school gebruiken we **FDM-printers**. FDM betekent: plastic draad smelten en 
 
 ## Lagen
 Hoe dunner de lagen, hoe gladder je print, maar hoe langer het duurt. Hieronder zie je drie keer hetzelfde voorwerp met een andere laagdikte.
-![](beeld/wat-is-3d-printen/03-beeld.webp)
+![Hetzelfde voorwerp met drie laagdiktes](beeld/wat-is-3d-printen/03-beeld.webp)
 Hieronder zie je hoe onze X1C een bootje print. Eerst de onderkant, dan gaat de printer laag voor laag omhoog.
-![](beeld/wat-is-3d-printen/04-beeld.webp){klein}
-![](beeld/wat-is-3d-printen/05-beeld.webp){klein}
-![](beeld/wat-is-3d-printen/06-beeld.webp){klein}
-Begin, halverwege en bijna klaar
+![Begin](beeld/wat-is-3d-printen/04-beeld.webp) ![Halverwege](beeld/wat-is-3d-printen/05-beeld.webp) ![Bijna klaar](beeld/wat-is-3d-printen/06-beeld.webp)
 Hieronder zie je het filmpje van deze print.
 ## Steunmateriaal
 Een printer kan niet in de lucht printen. Hangt er een stuk van je ontwerp over, dan bouwt de printer er tijdelijk **steunmateriaal** (support) onder. Dat haal je na het printen weg.
-![](beeld/wat-is-3d-printen/07-beeld.webp)
+![Wanneer heb je steunmateriaal nodig?](beeld/wat-is-3d-printen/07-beeld.webp)
 **Weetje: de 3DBenchy**
 Het bootje op deze foto heet de **3DBenchy**. Het is een bekend testmodel. Er zitten overhangen, gaten en kleine details in.
 Lukt de Benchy goed? Dan weet je dat de printer goed is ingesteld. Daarom printen veel mensen hem als eerste.
 ![De Benchy op onze X1C](beeld/wat-is-3d-printen/08-de-benchy-op-onze-x1c.webp){klein}
 
 # Soorten 3D-printers
-![](beeld/wat-is-3d-printen/09-beeld.webp)
+![Drie soorten 3D-printers](beeld/wat-is-3d-printen/09-beeld.webp)
 | **Soort** | **Hoe werkt het?** | **Goed in** | **Minder goed** |
 | **FDM** | Gesmolten plastic draad, laag voor laag. | Goedkoop, stevig, veel kleuren. Ideaal voor school. | Je ziet de laagjes. |
 | **SLA (resin)** | Vloeibare hars die uithardt met UV-licht. | Heel fijne details, glad, bijvoorbeeld voor sieraden en tandartsen. | Hars is schadelijk voor je huid: altijd handschoenen aan. |
 | **SLS** | Een laser smelt poeder aan elkaar. | Sterke onderdelen zonder steunmateriaal. | Heel duur, vooral in fabrieken. |
 
 ## Onze printers op school
-![](beeld/wat-is-3d-printen/10-beeld.webp){klein}
-![](beeld/wat-is-3d-printen/11-beeld.webp){klein}
-![](beeld/wat-is-3d-printen/12-beeld.webp){klein}
-Bambu Lab X1C, Creality K1C en Bambu Lab A1. Foto's: Bambu Lab en Creality
+![Bambu Lab X1C](beeld/wat-is-3d-printen/10-beeld.webp) ![Creality K1C](beeld/wat-is-3d-printen/11-beeld.webp) ![Bambu Lab A1](beeld/wat-is-3d-printen/12-beeld.webp)
+Foto's: Bambu Lab en Creality
 | **Printer** | **Soort en grootte** | **Bijzonder** |
 | **Bambu Lab X1C** | Dichte kast · 256 × 256 × 256 mm | Met de AMS bovenop kan hij met 4 kleuren printen: hij wisselt zelf van filament. |
 | **Creality K1C** | Dichte kast · 220 × 220 × 250 mm | Snel en compact. |
@@ -77,16 +72,11 @@ Filament is er in veel soorten. Op school printen we met **PLA**.
 
 # Van idee tot voorwerp
 Een 3D-print maak je altijd in deze stappen:
-- **Ontwerp** Tinkercad of internet
-- **STL-bestand** de vorm van je model
-- **Slicer** Bambu Studio
-- **G-code** de opdracht voor de printer
-- **Printer** X1C of K1C
-- **Ontwerpen:** je maakt een 3D-model op de computer, bijvoorbeeld in **Tinkercad**. Of je downloadt een model van een website.
-- **STL-bestand:** je slaat het model op als STL-bestand. Daarin staat alleen de vorm.
-- **Slicen:** in een **slicer**, zoals **Bambu Studio**, wordt je model in laagjes gesneden. De slicer maakt de **G-code**: de opdracht voor de printer.
-- **Printen:** de printer volgt de G-code en bouwt je voorwerp laag voor laag op.
-- **Afwerken:** steunmateriaal eraf halen, en eventueel schuren of verven.
+1. **Ontwerpen:** je maakt een 3D-model op de computer, bijvoorbeeld in **Tinkercad**. Of je downloadt een model van een website.
+2. **STL-bestand:** je slaat het model op als STL-bestand. Daarin staat alleen de vorm.
+3. **Slicen:** in een **slicer**, zoals **Bambu Studio**, wordt je model in laagjes gesneden. De slicer maakt de **G-code**: de opdracht voor de printer.
+4. **Printen:** de printer volgt de G-code en bouwt je voorwerp laag voor laag op.
+5. **Afwerken:** steunmateriaal eraf halen, en eventueel schuren of verven.
 
 # Wat kun je ermee?
 | **Waar?** | **Voorbeelden** |
@@ -108,35 +98,41 @@ Een 3D-print maak je altijd in deze stappen:
 !info: Denk aan het milieu | PLA is gemaakt van planten, maar je kunt het niet zomaar thuis composteren. Gooi het niet in de natuur. | Print alleen wat je echt nodig hebt, en maak je ontwerp niet groter dan nodig. | Mislukte prints en steunmateriaal gaan in de afvalbak bij de printer.
 
 # Begrippen
-| **Woord** | **Betekenis** | **Woord** | **Betekenis** |
-| **Additief** | Iets maken door materiaal toe te voegen. | **Support** | Tijdelijk steunmateriaal onder een overhang. |
-| **Subtractief** | Iets maken door materiaal weg te halen. | **Prototype** | Een proefmodel om een ontwerp te testen. |
-| **FDM** | 3D printen met gesmolten plastic draad. | **STL** | Een 3D-bestand met de vorm van je model. |
-| **Filament** | De plastic draad waarmee je print. | **Slicer** | Programma dat je model in lagen snijdt. |
-| **Nozzle** | Het hete mondstuk van de printer. | **G-code** | De opdracht voor de printer. |
-| **Laag** | Eén dun laagje plastic. | **PLA** | Het filament dat we op school gebruiken. |
+| Woord | Betekenis |
+| Additief | Iets maken door materiaal toe te voegen. |
+| Subtractief | Iets maken door materiaal weg te halen. |
+| FDM | 3D-printen met gesmolten plastic draad. |
+| Filament | De plastic draad waarmee je print. |
+| Nozzle | Het hete mondstuk van de printer. |
+| Laag | Eén dun laagje plastic. |
+| Support | Tijdelijk steunmateriaal onder een overhang. |
+| Prototype | Een proefmodel om een ontwerp te testen. |
+| STL | Een 3D-bestand met de vorm van je model. |
+| Slicer | Programma dat je model in lagen snijdt. |
+| G-code | De opdracht voor de printer. |
+| PLA | Het filament dat we op school gebruiken. |
 
 # Test jezelf
-Weet je het antwoord? De antwoorden staan onderaan de pagina.
-- Is 3D printen additief of subtractief? Leg uit wat dat betekent.
-- Waarom is de bouwplaat van een 3D-printer warm?
-- Hoe heet de plastic draad waarmee een FDM-printer print?
-- Waarom duurt een print met dunne lagen langer?
-- Wanneer heb je steunmateriaal nodig?
-- Noem het verschil tussen een FDM-printer en een SLA-printer.
-- Waarvan is PLA gemaakt?
-- Welke drie stappen zitten er tussen een idee en een print? (Tip: Tinkercad, Bambu Studio, printer)
-- Noem twee voorbeelden van 3D printen in de zorg.
-- Noem één voordeel en één nadeel van 3D printen.
+Weet je het antwoord? De antwoorden staan onder de vragen.
+1. Is 3D-printen additief of subtractief? Leg uit wat dat betekent.
+2. Waarom is de bouwplaat van een 3D-printer warm?
+3. Hoe heet de plastic draad waarmee een FDM-printer print?
+4. Waarom duurt een print met dunne lagen langer?
+5. Wanneer heb je steunmateriaal nodig?
+6. Noem het verschil tussen een FDM-printer en een SLA-printer.
+7. Waarvan is PLA gemaakt?
+8. Welke drie stappen zitten er tussen een idee en een print? (Tip: Tinkercad, Bambu Studio, printer)
+9. Noem twee voorbeelden van 3D-printen in de zorg.
+10. Noem één voordeel en één nadeel van 3D-printen.
 ??? Antwoorden
-- 1. Additief: je bouwt iets op door materiaal toe te voegen, laag voor laag.
-- 2. Zodat de print blijft plakken.
-- 3. Filament.
-- 4. Er zijn meer lagen nodig voor dezelfde hoogte.
-- 5. Als een deel van je ontwerp overhangt of in de lucht zweeft.
-- 6. FDM smelt plastic draad; SLA hardt vloeibare hars uit met UV-licht.
-- 7. Van planten, zoals maïs of suikerriet.
-- 8. Ontwerpen (Tinkercad, STL), slicen (Bambu Studio) en printen.
-- 9. Bijvoorbeeld protheses, tandbeugels, hoortoestellen of modellen van organen.
-- 10. Bijvoorbeeld: elke vorm mogelijk / het duurt lang.
+1. Additief: je bouwt iets op door materiaal toe te voegen, laag voor laag.
+2. Zodat de print blijft plakken.
+3. Filament.
+4. Er zijn meer lagen nodig voor dezelfde hoogte.
+5. Als een deel van je ontwerp overhangt of in de lucht zweeft.
+6. FDM smelt plastic draad; SLA hardt vloeibare hars uit met UV-licht.
+7. Van planten, zoals maïs of suikerriet.
+8. Ontwerpen (Tinkercad, STL), slicen (Bambu Studio) en printen.
+9. Bijvoorbeeld protheses, tandbeugels, hoortoestellen of modellen van organen.
+10. Bijvoorbeeld: elke vorm mogelijk / het duurt lang.
 ???
