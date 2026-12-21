@@ -1,7 +1,7 @@
 ---
 titel: Excel 2 · Basis
 sub: Rekenen met hele rijen tegelijk
-versie: 28.03
+versie: 28.04
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 De schoolkantine is open. Je laat Excel uitrekenen hoeveel de kantine verdient, en maakt er een grafiek van:

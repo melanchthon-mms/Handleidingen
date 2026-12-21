@@ -1,7 +1,7 @@
 ---
 titel: Snijden en persen met Cricut
 sub: Van ontwerp in Design Space tot opdruk op een pet
-versie: 28.03
+versie: 28.04
 start: Open **Cricut Design Space** (Windows-toets, typ **cricut**). Je bent al ingelogd met het Cricut-account van school.
 ---
 Je ontwerpt, snijdt het uit strijkvinyl, haalt het overbodige vinyl weg en perst het met je docent op een pet.
@@ -59,7 +59,7 @@ Je perst het vinyl met de folie naar boven op de pet. Dan draait je ontwerp om. 
 
 # Alle knoppen
 | Knop | Naam | Wat doe je ermee? |
-| | Nieuw | Nieuw project |
+| {{Nieuw}} | Nieuw | Nieuw project |
 | {{Vormen}} | Vormen | Cirkel, ster, hart |
 | {{Afbeeldingen}} | Afbeeldingen | Plaatje uit de bibliotheek |
 | {{Tekst}} | Tekst | Tekst toevoegen |

@@ -1,7 +1,7 @@
 ---
 titel: 3D printen voor beginners
 sub: Van STL-bestand naar print met Bambu Studio
-versie: 28.03
+versie: 28.04
 start: Open **Bambu Studio** (Windows-toets, typ **bambu**). Klik op **Nieuw project maken**. Inloggen alleen als je docent dat zegt.
 ---
 Je maakt van je 3D-ontwerp (STL) een opdracht voor de printer. Dat heet **slicen**. Daarna print je via een USB-stick of SD-kaart.

@@ -1,7 +1,7 @@
 ---
 titel: Laseren met Falcon Design Space
 sub: Zelf een ontwerp klaarzetten voor de lasersnijder
-versie: 28.03
+versie: 28.04
 start: Open **FalconDesignSpace** (Windows-toets, typ **falcon**) en klik op **+ New Project**.
 ---
 Jij maakt het ontwerp en zet elk onderdeel in een **laag**. Per laag kies je wat de laser doet. De **docent** start de laser.

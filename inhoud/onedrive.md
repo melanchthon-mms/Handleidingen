@@ -1,7 +1,7 @@
 ---
 titel: OneDrive
 sub: Je werk opslaan, terugvinden, delen en inleveren
-versie: 28.03
+versie: 28.04
 start: Open **Edge**, ga naar **microsoft365.com** en log in met je schoolaccount.
 ---
 OneDrive is je kluis op internet. Je werk staat dan klaar op elke laptop.

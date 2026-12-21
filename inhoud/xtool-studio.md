@@ -1,7 +1,7 @@
 ---
 titel: Laseren met xTool Studio
 sub: Zelf een ontwerp klaarzetten voor de lasersnijder
-versie: 28.03
+versie: 28.04
 start: Open **xTool Studio** (Windows-toets, typ **xtool**) en klik op **New Project**. Sla vaak op met **Ctrl + S**.
 ---
 Jij maakt het ontwerp en kiest wat de laser doet: lijnen, graveren of snijden. De **docent** legt het materiaal erin en start de laser.

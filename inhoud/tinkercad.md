@@ -1,15 +1,16 @@
 ---
 titel: Tinkercad
 sub: Maak je eigen 3D-ontwerp en zet het klaar voor de 3D-printer
-versie: 28.03
+versie: 28.04
 start: Ga in Edge naar **tinkercad.com/joinclass**. Log in met de klascode en je bijnaam van je docent.
 ---
 Je bouwt een 3D-ontwerp met blokken, cilinders en letters, net als met LEGO. Tinkercad slaat zelf op.
 
 # Start een nieuw ontwerp
 + Klik rechtsboven op **+ Maken** en kies **3D-ontwerp**.
+  ![Klik op Maken en kies 3D-ontwerp](beeld/tinkercad/naam-geven.webp){klein}
 + Klik linksboven op de naam {{Naam}} en typ je eigen naam.
-  ![Linksboven geef je je ontwerp een naam](beeld/tinkercad/naam-geven.webp)
+  ![Linksboven geef je je ontwerp een naam](beeld/tinkercad/naam-invullen.webp)
 !tip: Ben je je ontwerp kwijt? | Op je Home-pagina staan bij **Ontwerpen** al je ontwerpen.
 
 # Plaats een vorm

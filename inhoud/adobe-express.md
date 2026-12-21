@@ -1,14 +1,14 @@
 ---
 titel: Ontwerpen met Adobe Express
 sub: Logo, flyer, poster en menukaart maken in je browser
-versie: 28.03
+versie: 28.04
 start: Open **Edge**, ga naar **express.adobe.com** en klik op **Doorgaan met Microsoft**. Log in met je schoolaccount.
 ---
 Je kiest een sjabloon, maakt het van jou en downloadt het. Zo maak je elk ontwerp: logo, flyer, poster of menukaart.
-![Een ontwerp in Adobe Express](beeld/adobe-express/01-beeld.webp)
+![Adobe Express](beeld/adobe-express/01-beeld.webp)
 
 # Start een ontwerp
-+ Klik op de blauwe {{+}}.
++ Klik op de blauwe {{Plus}}.
   ![Het startscherm](beeld/adobe-express/06-het-startscherm-van-adobe-express.webp)
 + Typ wat je wilt maken: **logo**, **flyer**, **poster** of **menu**.
 + Klik op de tegel met die naam.
@@ -65,13 +65,13 @@ Je kiest een sjabloon, maakt het van jou en downloadt het. Zo maak je elk ontwer
 # Download je ontwerp
 + Klik rechtsboven op {{Downloaden}}.
 + Kies bij **Bestandsindeling**: **PDF** om te printen, **PNG** voor een scherm.
-+ Klik op de blauwe knop {{Downloaden}}. Het bestand staat nu in **Downloads**.
++ Klik op de blauwe knop {{Downloaden blauw}}. Het bestand staat nu in **Downloads**.
   ![Het venster Downloaden](beeld/adobe-express/30-het-venster-downloaden.webp){klein}
 !info: Klaar? | Geen voorbeeldtekst of voorbeeldfoto meer. | Namen, tijden, prijzen en spelling kloppen. | Lever in zoals je docent zegt.
 
 # Alle knoppen
 | Knop | Naam | Wat doe je ermee? |
-| | + (blauw) | Nieuw ontwerp starten |
+| {{Plus}} | Plus (blauw) | Nieuw ontwerp starten |
 | {{Jouw spullen}} | Jouw spullen | Je ontwerpen terugvinden |
 | {{Bestandsnaam}} | Bestandsnaam | Je ontwerp een naam geven |
 | {{Zoom}} | Zoom | Groter of kleiner in beeld |
