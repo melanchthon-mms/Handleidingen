@@ -1,7 +1,7 @@
 ---
 titel: Teams
 sub: Berichten lezen en opdrachten inleveren
-versie: 28.04
+versie: 28.05
 start: Druk op de **Windows-toets**, typ **teams** en open **Microsoft Teams**. Log in met je schoolaccount.
 ---
 In Teams zet je docent berichten, bestanden en opdrachten. Alles staat in je **klas**.
@@ -27,12 +27,12 @@ In Teams zet je docent berichten, bestanden en opdrachten. Alles staat in je **k
 
 # Lever een opdracht in
 + Klik links op {{Opdrachten}}.
-  ![Opdrachten: Toegewezen, Ontbrekend en Voltooid](beeld/teams/10-opdrachten-toegewezen-ontbrekend-en-volt.webp)
-+ Klik op een opdracht bij **Toegewezen**.
+  ![Opdrachten: Binnenkort, Einddatum verstreken en Voltooid](beeld/teams/10-opdrachten-toegewezen-ontbrekend-en-volt.webp)
++ Klik op een opdracht bij **Binnenkort**. Ben je te laat? Kijk bij **Einddatum verstreken**.
   ![Een opdracht geopend](beeld/teams/11-een-opdracht-geopend.webp)
 + Klik bij **Mijn werk** op **Bijvoegen** en kies **Cloudbestanden**.
   ![Bijvoegen: kies Cloudbestanden](beeld/teams/13-bijvoegen-kies-cloudbestanden.webp){klein}
-+ Kies je bestand uit OneDrive.
++ Kies je bestand uit OneDrive. Staat het op je laptop? Kies dan **Uploaden van dit apparaat**.
 + Klik rechtsboven op **Inleveren**. Nu staat er **Ingeleverd**.
   ![De knop Inleveren](beeld/teams/14-de-knop-inleveren.webp){klein}
 ??? Meer weten: het bestand van je docent openen in Word
@@ -54,7 +54,7 @@ Klik naast het bestand op de drie puntjes **...**, dan op **Openen in** en kies 
 | Ik zie mijn klas niet | Vraag je docent om je toe te voegen. |
 | Teams vraagt steeds om in te loggen | Log in met je school-e-mailadres, niet met een privé-account. |
 | Verkeerd bestand ingeleverd | Open de opdracht en klik op **Inlevering ongedaan maken**. Voeg het goede bestand toe en lever opnieuw in. |
-| Ik zie geen opdrachten | Staat er niets bij Toegewezen? Dan heb je nu niets te doen. |
+| Ik zie geen opdrachten | Kijk ook bij **Einddatum verstreken**. Staat daar niets? Dan heb je nu niets te doen. |
 | Ik vind een bericht niet terug | Kijk bij {{Activiteit}}. |
 
 # Begrippen

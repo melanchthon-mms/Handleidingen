@@ -1,8 +1,8 @@
 ---
 titel: Programmeren met Arduino
 sub: Deel 1. LEDs, knoppen en sensoren
-versie: 28.04
-start: Open **Edge**, ga naar **tinkercad.com/joinclass**, typ de klascode en log in met je bijnaam.
+versie: 28.05
+start: Open **Edge**, ga naar [tinkercad.com/joinclass](https://www.tinkercad.com/joinclass), typ de klascode en log in met je bijnaam.
 ---
 Je bouwt een schakeling eerst in **Tinkercad Circuits** en test hem. Werkt het? Dan bouw je hem echt, met een Arduino en een breadboard.
 ![Een Arduino Uno met een breadboard en LEDs](beeld/arduino/01-een-arduino-uno-met-een-breadboard-en-le.webp){klein}
@@ -22,7 +22,8 @@ De lange rijen aan de zijkant zijn **+** (rood) en **−** (blauw, GND). In het 
 ???
 
 # Laat een LED knipperen
-+ Zet een LED in het breadboard. **Lange pootje** via een weerstand van 330 Ω naar **pin 13**.
++ Zet een LED in het breadboard. **Lange pootje** via een weerstand naar **pin 13**.
++ Klik op de weerstand. Typ **330** en kies **Ω** (ohm). Dat is hoe sterk hij de stroom remt.
 + **Korte pootje** naar **GND**.
   ![De schakeling](beeld/arduino/19-de-schakeling-van-project-1.webp)
 + Maak de blokken zoals op de afbeelding.

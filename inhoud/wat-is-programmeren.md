@@ -1,7 +1,7 @@
 ---
 titel: Wat is programmeren?
 sub: Hoe je een computer laat doen wat jij wilt
-versie: 28.01
+versie: 28.02
 ---
 ![](beeld/wat-is-programmeren/01-beeld.webp){klein}
 Je telefoon, een verkeerslicht, een wasmachine, je favoriete game: overal zit een programma in. Iemand heeft dat bedacht en opgeschreven. Dat noem je programmeren. In deze uitleg lees je wat programmeren is, hoe een programma werkt en hoe je zelf kunt beginnen.
@@ -43,7 +43,7 @@ Op school hebben we ook robots en elektronica. Dat is leuk, maar wel pittig.
 ![](beeld/wat-is-programmeren/02-beeld.webp){klein}
 **LEGO SPIKE Prime.** Een robot die je zelf bouwt. Je programmeert hem in de SPIKE App, met blokken.
 ![](beeld/wat-is-programmeren/03-beeld.webp){klein}
-**Arduino.** Elektronica met draadjes, lampjes en sensoren. Je programmeert met tekst. Dit is het moeilijkst.
+**Arduino.** Elektronica met draadjes, lampjes en sensoren. Je begint met blokken in Tinkercad en gaat daarna naar tekst. Dit is het moeilijkst.
 **3D-printer en laser.** Die programmeer je niet zelf. Bambu Studio en xTool Studio maken het programma voor je.
 !letop: Let op | Begin niet meteen met een robot. Oefen eerst met blokken in Scratch of in MakeCode op het scherm. Werk met de robots en de elektronica alleen als je docent dat zegt.
 
@@ -52,7 +52,7 @@ Op school hebben we ook robots en elektronica. Dat is leuk, maar wel pittig.
 - **Begin klein.** Eerst een lampje dat knippert. Pas daarna een hele game.
 - **Typ over.** Zie je een voorbeeld? Typ het zelf over. Niet kopiëren en plakken. Zo onthoud je het beter.
 - **Kom je er niet uit?** Neem even pauze. Vaak zie je de fout daarna meteen.
-- **Zoek hulp.** Kijk in de handleidingen van PORT. Of vraag een klasgenoot of je docent.
+- **Zoek hulp.** Kijk in de handleidingen [MakeCode](#/microbit), [LEGO SPIKE Prime](#/lego-spike-prime) en [Arduino](#/arduino). Of vraag een klasgenoot of je docent.
 
 # Fouten zoeken: debuggen
 Doet je programma iets anders dan je wilt? Dan zit er een **bug** in. Een fout zoeken en oplossen heet **debuggen**. Iedere programmeur doet dat, elke dag. Zo pak je het aan:

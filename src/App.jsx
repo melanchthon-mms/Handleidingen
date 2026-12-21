@@ -33,7 +33,7 @@ function useHandleiding(item) {
     return () => { weg = true }
   }, [item?.slug])
   const pagina = useMemo(() => data && {
-    titel: data.titel, versie: data.versie,
+    titel: data.titel, versie: data.versie, start: data.start || '',
     intro: verfraai(data.intro, { id: 'intro', titel: data.titel }).html,
     sub: (data.sub || '').replace(/\s*·\s*PORT\b/g, ''),
     secties: data.secties.map((s) => ({ ...s, ...verfraai(s.html, s) })),

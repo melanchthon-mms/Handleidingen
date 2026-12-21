@@ -1,7 +1,7 @@
 ---
 titel: Wat is 3D printen?
 sub: Hoe het werkt en wat je ermee kunt
-versie: 27.03
+versie: 27.04
 ---
 Met een 3D-printer maak je van een ontwerp op de computer een echt voorwerp dat je kunt vastpakken. In deze uitleg leer je hoe dat werkt, welke soorten 3D-printers er zijn, van welk materiaal je kunt printen en wat je er allemaal mee kunt. Daarna weet je genoeg om met de handleidingen **Tinkercad** en **3D printen** zelf aan de slag te gaan.
 
@@ -38,7 +38,7 @@ Hieronder zie je hoe onze X1C een bootje print. Eerst de onderkant, dan gaat de 
 ![](beeld/wat-is-3d-printen/05-beeld.webp){klein}
 ![](beeld/wat-is-3d-printen/06-beeld.webp){klein}
 Begin, halverwege en bijna klaar
-Op de website kun je het filmpje van deze print bekijken.
+Hieronder zie je het filmpje van deze print.
 ## Steunmateriaal
 Een printer kan niet in de lucht printen. Hangt er een stuk van je ontwerp over, dan bouwt de printer er tijdelijk **steunmateriaal** (support) onder. Dat haal je na het printen weg.
 ![](beeld/wat-is-3d-printen/07-beeld.webp)
@@ -64,7 +64,7 @@ Bambu Lab X1C, Creality K1C en Bambu Lab A1. Foto's: Bambu Lab en Creality
 | **Creality K1C** | Dichte kast · 220 × 220 × 250 mm | Snel en compact. |
 | **Bambu Lab A1 (binnenkort op school)** | Open printer · 256 × 256 × 256 mm | De bouwplaat beweegt naar voren en naar achteren. Er zit geen kast omheen: handen weg tijdens het printen. |
 
-Hoe je ermee print, staat in de handleiding **3D printen voor beginners**.
+Hoe je ermee print, staat in de handleiding [Bambu Studio](#/3d-printen).
 
 # Materialen
 Filament is er in veel soorten. Op school printen we met **PLA**.
@@ -100,8 +100,12 @@ Een 3D-print maak je altijd in deze stappen:
 
 # Voordelen, nadelen en duurzaamheid
 | **Voordelen** | **Nadelen** |
-| **Je kunt bijna elke vorm maken, ook hol of ingewikkeld. Elk voorwerp kan anders zijn: maatwerk. Snel een proefmodel maken. Weinig afval: alleen plastic waar het nodig is.** | Printen duurt lang: vaak uren. Je ziet laagjes; het is minder glad dan een product uit de fabriek. Niet zo sterk als hetzelfde voorwerp van metaal of gegoten plastic. Grote voorwerpen passen niet op de printer. |
-| **Denk aan het milieu PLA is gemaakt van planten, maar je kunt het niet zomaar thuis composteren. Gooi het niet in de natuur. Print alleen wat je echt nodig hebt, en maak je ontwerp niet groter dan nodig. Mislukte prints en steunmateriaal gaan in de afvalbak bij de printer.** |  |
+| Je kunt bijna elke vorm maken, ook hol of ingewikkeld. | Printen duurt lang: vaak uren. |
+| Elk voorwerp kan anders zijn: maatwerk. | Je ziet laagjes. Het is minder glad dan een product uit de fabriek. |
+| Je maakt snel een proefmodel. | Het is niet zo sterk als metaal of gegoten plastic. |
+| Weinig afval: alleen plastic waar het nodig is. | Grote voorwerpen passen niet op de printer. |
+
+!info: Denk aan het milieu | PLA is gemaakt van planten, maar je kunt het niet zomaar thuis composteren. Gooi het niet in de natuur. | Print alleen wat je echt nodig hebt, en maak je ontwerp niet groter dan nodig. | Mislukte prints en steunmateriaal gaan in de afvalbak bij de printer.
 
 # Begrippen
 | **Woord** | **Betekenis** | **Woord** | **Betekenis** |

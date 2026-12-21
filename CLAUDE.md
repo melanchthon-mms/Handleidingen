@@ -37,6 +37,12 @@ De omzetter herkent onderdelen aan de **Word-stijl**, niet aan tekst. Oude docum
 
 Controle na een wijziging aan de omzetter: draai hem op alle `word/*.docx` en vergelijk met de vorige uitvoer: de tekst moet gelijk blijven.
 
+## Voor beginners (dec 2026)
+- catalogus.json: `vervolg` = slug van de handleiding die logisch volgt (na de laatste taak); `keuze: true` = de taken zijn een keuze
+  (eduroam: één per apparaat), dus geen volgorde en geen knop Begin.
+- src/wensen.js: lijst "Weet je niet welk programma je nodig hebt?" op de startpagina.
+- Wie via zoeken of een link midden in een handleiding binnenkomt, ziet daar één keer "Programma nog niet open?" (tekst van `start:`).
+
 ## Online zetten
 - **GitHub is de bron van waarheid, niet deze map.** Beheer (#/beheer) en Cowork zetten zelf bestanden in de repo
   (catalogus.json, Word). De Word-bestanden (word/deel-1..5 en word/*.docx) staan alleen in de repo, niet in deze map.

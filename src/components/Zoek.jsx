@@ -69,7 +69,7 @@ export default function Zoek() {
               ))}
             </ul>
           ) : (
-            <p className="zoek-leeg">{bezig ? 'Zoeken…' : <>Niets gevonden voor "{vraag}". Probeer een ander woord, of vraag het je docent.</>}</p>
+            <p className="zoek-leeg">{bezig ? 'Zoeken…' : <>Niets gevonden voor "{vraag}". Probeer een ander woord. Zoek je Somtoday of Outlook? Klik rechtsboven op Portals.</>}</p>
           )}
         </div>
       )}

@@ -1,7 +1,7 @@
 ---
 titel: Excel 1 · Start
 sub: Je eerste rekenblad maken
-versie: 28.04
+versie: 28.05
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt de prijslijst van de **schoolkantine** en laat Excel voor je rekenen. Zo ziet hij eruit als hij af is:
@@ -19,26 +19,33 @@ Je maakt de prijslijst van de **schoolkantine** en laat Excel voor je rekenen. Z
 | Krentenbol | 0,95 |
 | Flesje water | 1,20 |
 | Chocomel | 1,50 |
-+ Valt tekst eraf? Dubbelklik bovenin tussen **A** en **B**.
++ Valt tekst eraf? Dubbelklik bovenin op het streepje tussen **A** en **B**.
   ![Dubbelklik tussen de kolomletters](beeld/excel-1-start/08-beeld.webp){klein}
 !tip | Staat een prijs links in de cel? Dan is het tekst en kan Excel er niet mee rekenen. Typ alleen het getal, zonder €.
 ![Een getal staat rechts, tekst staat links](beeld/excel-1-start/07-beeld.webp){klein}
 
 # Maak het netjes
-+ Selecteer **A1** en **B1** en druk op [[Ctrl + B]]. Kies een opvulkleur {{Opvulkleur}}.
++ Klik op **A1**. Houd de muisknop ingedrukt en sleep naar **B1**. Zo **selecteer** je cellen.
++ Druk op [[Ctrl + B]]: de tekst wordt vet. Kies een kleur bij {{Opvulkleur}}.
 + Selecteer **A1** tot en met **B7**. Kies bij {{Randen}} **Alle randen**.
   ![Randen: Alle randen](beeld/excel-1-start/10-beeld.webp){klein}
 + Selecteer de prijzen. Kies bij {{Getalnotatie}} **Valuta**.
   ![Getalnotatie: Valuta](beeld/excel-1-start/11-beeld.webp){klein}
 
 # Laat Excel rekenen
-Een leerling koopt een tosti en een chocomel. Wat moet hij betalen?
-+ Klik op de cel voor het antwoord: **B4**.
+Een leerling koopt een tosti en een chocomel. Wat moet hij betalen? Dat reken je uit op een nieuw blad.
++ Klik onderaan naast **Blad1** op het **plusje**. Typ deze bestelling over:
+| | A | B |
+| **1** | Bestelling | Prijs |
+| **2** | Tosti ham-kaas | 2,25 |
+| **3** | Chocomel | 1,50 |
+| **4** | Totaal | |
++ Klik op **B4**. Daar komt het antwoord.
   ![Je typt de formule in de cel](beeld/excel-1-start/12-je-typt-de-formule-in-de-cel.webp){klein}
 + Typ **=**, klik op **B2**, typ **+** en klik op **B3**.
 + Druk op [[Enter]]. In de {{formulebalk}} zie je de formule.
   ![In de cel € 3,75, in de formulebalk =B2+B3](beeld/excel-1-start/13-in-de-cel-staat-3-75-in-de-formulebalk-b.webp){klein}
-+ Maak de tosti **2,50**. Het totaal verandert vanzelf.
++ Klik op **B2**, typ **2,50** en druk op [[Enter]]. Het totaal verandert vanzelf.
   ![Het totaal rekent vanzelf mee](beeld/excel-1-start/14-beeld.webp){klein}
 ??? Meer weten: rekenen met + − × ÷
 | Teken | In Excel | Voorbeeld |
@@ -47,7 +54,7 @@ Een leerling koopt een tosti en een chocomel. Wat moet hij betalen?
 | Keer | * | =B2*3 |
 | Delen | / | =B2/2 |
 ???
-!info: Klaar? | Prijzen staan rechts en in euro's. | Kopjes vet, lijst met randen. | Bij het totaal staat een formule met =. | Lever je werkmap in via **Teams**.
+!info: Klaar? | Prijzen staan rechts en in euro's. | Kopjes vet, lijst met randen. | Bij het totaal staat een formule met =. | Lever je werkmap in via [Teams](#/teams/lever-een-opdracht-in).
 
 # Alle knoppen
 | Knop | Naam | Uitleg |

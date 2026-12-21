@@ -1,8 +1,8 @@
 ---
 titel: Video maken met Clipchamp
 sub: Lagen stapelen tot één film
-versie: 28.04
-start: Open **Edge**, ga naar **app.clipchamp.com** en kies **Aanmelden voor werk- of schoolaccounts**. Klik op **Videoproject maken**.
+versie: 28.05
+start: Open **Edge**, ga naar [app.clipchamp.com](https://app.clipchamp.com/) en kies **Aanmelden voor werk- of schoolaccounts**. Klik op **Videoproject maken**.
 ---
 Je stapelt video, plaatjes, tekst en geluid in **lagen**. Bij het exporteren wordt dat één film.
 ![Alle lagen samen worden één film](beeld/clipchamp/14-alle-lagen-samen-worden-bij-het-exporter.webp)
@@ -10,7 +10,7 @@ Je stapelt video, plaatjes, tekst en geluid in **lagen**. Bij het exporteren wor
 # Zet je filmpjes neer
 + Klik bovenaan op {{Projectnaam}} en typ een naam.
   ![Projectnaam](beeld/clipchamp/06-beeld.webp){klein}
-+ Klik links op {{Stockvideo}} of op {{Mijn media}} voor je eigen filmpjes.
++ Klik links op {{Stockvideo}} voor gratis filmpjes. Eigen filmpjes? Klik op {{Mijn media}} en sleep ze vanuit de Verkenner in dat vak.
 + Sleep een filmpje naar de **tijdlijn** onderaan.
   ![Een filmpje naar de tijdlijn slepen](beeld/clipchamp/10-beeld.webp)
 + Sleep het volgende filmpje **achter** het eerste, op dezelfde rij.
@@ -19,16 +19,16 @@ Je stapelt video, plaatjes, tekst en geluid in **lagen**. Bij het exporteren wor
 # Knip wat je niet wilt
 + Klik op een clip en sleep het **begin of eind** naar binnen.
   ![Inkorten en splitsen](beeld/clipchamp/12-beeld.webp)
-+ Of zet de witte lijn op een plek en druk op [[S]] of klik op {{Splitsen}}. Nu is de clip in twee stukken.
++ Iets uit het midden weg? Sleep de witte lijn naar die plek en druk op [[S]] of klik op {{Splitsen}}. Nu is de clip in twee stukken.
   ![Rechtermuisknop: Splitsen](beeld/clipchamp/13-beeld.webp){klein}
-+ Klik het stuk aan dat weg moet en druk op [[Delete]].
++ Splits ook waar het stuk ophoudt. Klik het stuk aan dat weg moet en druk op [[Delete]].
 
 # Stapel tekst en plaatjes
 + Klik links op {{Tekst}} en sleep een stijl naar de tijdlijn, **boven** je video.
   ![Tekst als laag boven de video](beeld/clipchamp/15-beeld.webp){klein}
 + Klik op de tekst in beeld en typ je titel.
-+ Sleep een plaatje ook **boven** je video.
-+ Rechtermuisknop op het plaatje: **Afbeelding in afbeelding** en kies een hoek.
++ Klik links op {{Stockafbeeldingen}}. Sleep een plaatje ook **boven** je video.
++ Klik met de rechtermuisknop op het plaatje. Kies **Afbeelding in afbeelding** en kies een hoek.
   ![Afbeelding in afbeelding, Rechtsboven](beeld/clipchamp/16-beeld.webp){klein}
   ![Drie lagen, één beeld](beeld/clipchamp/17-beeld.webp){klein}
 !info: Zo werken lagen | Hoger op de tijdlijn = **voor** in beeld. | Boven elkaar = **tegelijk**. Verder naar rechts = **later**.

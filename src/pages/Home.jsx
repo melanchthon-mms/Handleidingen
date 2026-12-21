@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { groepen, vindItem } from '../catalogus.js'
+import { wensen } from '../wensen.js'
 import Icoon from '../components/Icoon.jsx'
 import { opVerandering, recent } from '../voortgang.js'
 
@@ -21,6 +22,12 @@ export default function Home({ onbekend }) {
 
       <div className="home-raster">
         <div className="home-links">
+          <details className="wensen">
+            <summary>Weet je niet welk programma je nodig hebt?</summary>
+            <ul>
+              {wensen.map((w) => <li key={w.wil}><a href={`#/${w.naar}`}><b>{w.wil}</b><small>{w.met}</small></a></li>)}
+            </ul>
+          </details>
           <div className="chips" role="group" aria-label="Kies een groep">
             {['Alles', ...groepen.map((g) => g.titel)].map((t) => (
               <button key={t} type="button" className="chip" aria-pressed={groep === t} onClick={() => setGroep(t)}>{t}</button>
@@ -69,6 +76,7 @@ export default function Home({ onbekend }) {
               <span className="naast-plaatje" aria-hidden="true"><i /><i /></span>
               <p>Programma links, handleiding rechts. Klik in dit venster en druk op <kbd>Windows-toets</kbd> + <kbd>→</kbd>.</p>
             </div>
+            <p className="toetsen">Zie je <kbd>Ctrl + Z</kbd>? Houd <kbd>Ctrl</kbd> ingedrukt en druk op <kbd>Z</kbd>.</p>
           </section>
         </aside>
       </div>

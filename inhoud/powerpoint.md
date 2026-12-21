@@ -1,7 +1,7 @@
 ---
 titel: PowerPoint
 sub: Een presentatie maken en geven
-versie: 28.04
+versie: 28.05
 start: Open **PowerPoint**, klik op **Lege presentatie** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt een presentatie van 4 tot 6 dia's, bijvoorbeeld over je hobby.
@@ -15,7 +15,7 @@ Je maakt een presentatie van 4 tot 6 dia's, bijvoorbeeld over je hobby.
   ![De titeldia](beeld/powerpoint/07-beeld.webp)
 
 # Maak je dia's
-+ Klik op het pijltje onder {{Nieuwe dia}} en kies **Titel en object**.
++ Klik op het tabblad **Start**. Klik op het pijltje onder {{Nieuwe dia}} en kies **Titel en object**.
   ![Het menu Nieuwe dia](beeld/powerpoint/08-het-menu-nieuwe-dia-met-de-indelingen.webp){klein}
 + Typ een titel en een paar korte punten.
 + Nog een dia? Druk op [[Ctrl + M]].
@@ -55,7 +55,7 @@ Klik op een tekst of plaatje. Kies bij {{Animaties}} bijvoorbeeld **Verschijnen*
   ![Diavoorstelling: Vanaf begin](beeld/powerpoint/17-diavoorstelling-vanaf-begin.webp)
 + Volgende dia: [[→]] of [[spatiebalk]]. Stoppen: [[Esc]].
 !tip | Digibord blijft zwart? Druk op [[Windows-toets + P]] en kies **Dupliceren**.
-!info: Klaar? | 4 tot 6 dia's met één thema. | Weinig tekst, minstens één plaatje. | Eén keer geoefend met F5. | Lever je presentatie in via **Teams**.
+!info: Klaar? | 4 tot 6 dia's met één thema. | Weinig tekst, minstens één plaatje. | Eén keer geoefend met F5. | Lever je presentatie in via [Teams](#/teams/lever-een-opdracht-in).
 
 # Alle knoppen
 | Knop | Naam | Sneltoets of uitleg |
@@ -80,6 +80,7 @@ Klik op een tekst of plaatje. Kies bij {{Animaties}} bijvoorbeeld **Verschijnen*
 | Tekst past niet op de dia | Maak de punten korter of gebruik twee dia's. |
 | Plaatje staat over de tekst | Rechtermuisknop, **Naar achtergrond**. |
 | Plaatje is uitgerekt | [[Ctrl + Z]] en sleep aan een hoekbolletje. |
+| F5 doet niets | Druk op [[Fn + F5]]. Of klik op {{Diavoorstelling}} en **Vanaf begin**. |
 | Begint bij de verkeerde dia | [[Shift + F5]] begint bij de dia waar je bent. |
 
 # Begrippen

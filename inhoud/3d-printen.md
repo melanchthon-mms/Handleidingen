@@ -1,16 +1,17 @@
 ---
 titel: 3D printen voor beginners
 sub: Van STL-bestand naar print met Bambu Studio
-versie: 28.04
+versie: 28.05
 start: Open **Bambu Studio** (Windows-toets, typ **bambu**). Klik op **Nieuw project maken**. Inloggen alleen als je docent dat zegt.
 ---
-Je maakt van je 3D-ontwerp (STL) een opdracht voor de printer. Dat heet **slicen**. Daarna print je via een USB-stick of SD-kaart.
+Heb je nog geen 3D-ontwerp (STL-bestand)? Maak dat eerst in [Tinkercad](#/tinkercad).
+Je maakt van je 3D-ontwerp een opdracht voor de printer. Dat heet **slicen**. Daarna print je via een USB-stick of SD-kaart.
 ![Een bootje, geprint op onze X1C](beeld/3d-printen/24-een-bootje-geprint-op-onze-x1c.webp){klein}
 !veilig | Het mondstuk is gloeiend heet. Raak het nooit aan. | Handen uit de printer, deur dicht. Lang haar vast. | Rook, rare geur of hard geluid? Druk op **stop** en roep je docent.
 
 # Kies je printer
 + Klik op de printerkaart {{Printer}}.
-+ Kies **Bambu Lab X1 Carbon** of **Creality K1C**.
++ Kies **Bambu Lab X1 Carbon** of **Creality K1C**. Weet je niet welke? Vraag je docent.
   ![De lijst met printers](beeld/3d-printen/14-beeld.webp){klein}
 + Kijk bij filament {{Filament}}: vak 1 staat op **PLA**.
   ![Vak 1 op PLA](beeld/3d-printen/18-beeld.webp){klein}
@@ -20,11 +21,11 @@ Klik in de lijst op {{Printers selecteren/verwijderen}}. Vink jouw printer aan, 
 ???
 
 # Laad je model en leg het plat
-+ Sleep je STL-bestand in het venster.
++ Open de map **Downloads** in de Verkenner. Sleep je STL-bestand naar het venster van Bambu Studio.
 + Klik je model aan en druk op [[F]] of klik bovenin op {{Op vlak leggen}}.
 + Klik op het grootste platte vlak. Dat komt onderop.
   ![Leg het grootste platte vlak onderop](beeld/3d-printen/22-leg-het-grootste-platte-vlak-onderop.webp)
-+ Is je model **rood**? Het is te groot. Druk op [[S]] en maak het kleiner.
++ Is je model **rood**? Het is te groot. Druk op [[S]] en sleep een hoekje naar binnen.
 
 # Controleer de instellingen
 + Klik links onderaan op het tabblad {{Veelgebruikt}}.
@@ -39,18 +40,20 @@ Hoog en smal model? Zet **Brim** (extra randje) aan bij het tabblad **Andere**.
 
 # Slice en bekijk je print
 + Klik rechtsboven op {{Slice printbed}}.
-+ Kijk rechtsonder naar de **printtijd**.
-  ![Voorvertoning](beeld/3d-printen/23-beeld.webp){klein}
-+ Te lang voor je les? Maak je model kleiner of kies laaghoogte **0,28 mm**.
++ Sleep rechts het bovenste bolletje omlaag. Zo bekijk je je print laag voor laag.
+  ![De schuif met de lagen](beeld/3d-printen/23-beeld.webp){klein}
++ Kijk rechtsonder naar de **printtijd**. Te lang voor je les? Klik op {{Voorbereiden}}, maak je model kleiner of kies laaghoogte **0,28 mm**. Slice daarna opnieuw.
   ![Hetzelfde voorwerp met drie laaghoogtes](beeld/3d-printen/02-hetzelfde-voorwerp-drie-keer-geprint-met.webp){klein}
 
 # Zet je print op de stick
++ Steek de stick of kaart van je docent in je **laptop**.
 + Klik op het **pijltje** van {{Printplaat}}.
-+ Kies het bestand voor jouw printer en sla het op de stick of kaart op.
++ Kies wat bij jouw printer hoort (zie de tabel). Sla het op de stick of kaart op, niet in een map.
   ![Micro-SD-kaart (X1C)](beeld/3d-printen/05-beeld.webp) ![USB-stick (K1C)](beeld/3d-printen/07-beeld.webp)
 | Printer | Kies | Opslaan op |
 | X1C | **Export plate sliced file** | micro SD-kaart |
 | K1C | **Export G-code file** | USB-stick |
++ Wacht tot het opslaan klaar is. Haal de stick of kaart uit je laptop.
 !letop | Vertel je docent dat je gaat printen. Hij of zij zet de print met je aan.
 
 # Start de print

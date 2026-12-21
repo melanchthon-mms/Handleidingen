@@ -1,8 +1,8 @@
 ---
 titel: Ontwerpen met Adobe Express
 sub: Logo, flyer, poster en menukaart maken in je browser
-versie: 28.04
-start: Open **Edge**, ga naar **express.adobe.com** en klik op **Doorgaan met Microsoft**. Log in met je schoolaccount.
+versie: 28.05
+start: Open **Edge**, ga naar [express.adobe.com](https://express.adobe.com/) en klik op **Doorgaan met Microsoft**. Log in met je schoolaccount.
 ---
 Je kiest een sjabloon, maakt het van jou en downloadt het. Zo maak je elk ontwerp: logo, flyer, poster of menukaart.
 ![Adobe Express](beeld/adobe-express/01-beeld.webp)
@@ -10,7 +10,7 @@ Je kiest een sjabloon, maakt het van jou en downloadt het. Zo maak je elk ontwer
 # Start een ontwerp
 + Klik op de blauwe {{Plus}}.
   ![Het startscherm](beeld/adobe-express/06-het-startscherm-van-adobe-express.webp)
-+ Typ wat je wilt maken: **logo**, **flyer**, **poster** of **menu**.
++ Typ rechtsboven in het zoekvak wat je wilt maken: **logo**, **flyer**, **poster** of **menu**.
 + Klik op de tegel met die naam.
   ![Logo](beeld/adobe-express/08-beeld.webp) ![Flyer](beeld/adobe-express/09-beeld.webp) ![Poster](beeld/adobe-express/10-beeld.webp) ![Menu](beeld/adobe-express/11-beeld.webp)
   ![Het venster Aan de slag](beeld/adobe-express/07-het-venster-aan-de-slag.webp)

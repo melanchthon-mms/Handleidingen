@@ -167,3 +167,15 @@ kbd{font:inherit;font-size:.85em;font-weight:700;padding:.05rem .35rem;border-ra
 }
 @media print{.kop{display:none !important}}
 .kop-vak .sm-portals{border-bottom:0;padding-bottom:0}
+
+/* hulp voor beginners: "Ik wil ..." op de startpagina, hulpregel onder een taak */
+.wensen{margin:0 0 1.2rem;border:1px solid var(--line);border-radius:14px;background:var(--paars-bg)}
+.wensen summary{cursor:pointer;padding:.85rem 1rem;font-weight:700;color:var(--paars)}
+.wensen ul{list-style:none;margin:0;padding:0 .7rem .8rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.4rem}
+.wensen li{display:flex;margin:0}
+.wensen a{flex:1;display:flex;flex-direction:column;padding:.6rem .8rem;border-radius:10px;background:#fff;color:var(--text);text-decoration:none}
+.wensen a:hover{box-shadow:inset 0 0 0 1.5px var(--paars)}
+.wensen small{color:var(--muted);font-size:.86rem}
+.toetsen{margin:.8rem 0 0;font-size:.92rem}
+.hulp{margin:0;text-align:center;color:var(--muted)}
+.hulp a{color:var(--link);font-weight:600}

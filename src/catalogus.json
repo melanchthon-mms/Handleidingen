@@ -4,7 +4,7 @@
       "titel": "Algemeen",
       "tekst": "Handig voor elke dag op school: de wifi en je keuzes in Zermelo.",
       "items": [
-        { "slug": "eduroam-wifi", "bron": "Handleiding_Eduroam-wifi", "titel": "Wifi eduroam", "tekst": "Verbinden met de school-wifi", "icoon": "wifi", "beta": true },
+        { "slug": "eduroam-wifi", "keuze": true, "bron": "Handleiding_Eduroam-wifi", "titel": "Wifi eduroam", "tekst": "Verbinden met de school-wifi", "icoon": "wifi", "beta": true },
         { "slug": "zermelo-go-lessen", "bron": "Handleiding_Zermelo-GO-lessen", "titel": "Zermelo: GO-lessen", "tekst": "Je GO-lessen kiezen", "icoon": "ico-zermelo.webp" }
       ]
     },
@@ -22,12 +22,12 @@
       "titel": "Office 365",
       "tekst": "Werken met je schoolaccount: opslaan, samenwerken, schrijven, rekenen en presenteren.",
       "items": [
-        { "slug": "onedrive", "bron": "Handleiding_OneDrive", "titel": "OneDrive", "tekst": "Je werk opslaan, terugvinden, delen en inleveren", "icoon": "ico-onedrive.webp" },
+        { "slug": "onedrive", "vervolg": "teams", "bron": "Handleiding_OneDrive", "titel": "OneDrive", "tekst": "Je werk opslaan, terugvinden, delen en inleveren", "icoon": "ico-onedrive.webp" },
         { "slug": "teams", "bron": "Handleiding_Teams", "titel": "Teams", "tekst": "Berichten lezen en opdrachten inleveren", "icoon": "ico-teams.webp" },
-        { "slug": "word-1-start", "bron": "Handleiding_Word-1-Start", "titel": "Word 1 · Start", "tekst": "Je eerste document typen en mooi maken", "icoon": "ico-word.webp" },
+        { "slug": "word-1-start", "vervolg": "word-2-basis", "bron": "Handleiding_Word-1-Start", "titel": "Word 1 · Start", "tekst": "Je eerste document typen en mooi maken", "icoon": "ico-word.webp" },
         { "slug": "word-2-basis", "bron": "Handleiding_Word-2-Basis", "titel": "Word 2 · Basis", "tekst": "Een net werkstuk maken met inhoudsopgave", "icoon": "ico-word.webp" },
-        { "slug": "excel-1-start", "bron": "Handleiding_Excel-1-Start", "titel": "Excel 1 · Start", "tekst": "Je eerste rekenblad maken", "icoon": "ico-excel.webp" },
-        { "slug": "excel-2-basis", "bron": "Handleiding_Excel-2-Basis", "titel": "Excel 2 · Basis", "tekst": "Rekenen met hele rijen tegelijk", "icoon": "ico-excel.webp" },
+        { "slug": "excel-1-start", "vervolg": "excel-2-basis", "bron": "Handleiding_Excel-1-Start", "titel": "Excel 1 · Start", "tekst": "Je eerste rekenblad maken", "icoon": "ico-excel.webp" },
+        { "slug": "excel-2-basis", "vervolg": "excel-3-gevorderd", "bron": "Handleiding_Excel-2-Basis", "titel": "Excel 2 · Basis", "tekst": "Rekenen met hele rijen tegelijk", "icoon": "ico-excel.webp" },
         { "slug": "excel-3-gevorderd", "bron": "Handleiding_Excel-3-Gevorderd", "titel": "Excel 3 · Gevorderd", "tekst": "Excel laten tellen en beslissen", "icoon": "ico-excel.webp" },
         { "slug": "powerpoint", "bron": "Handleiding_PowerPoint", "titel": "PowerPoint", "tekst": "Een presentatie maken en geven", "icoon": "ico-powerpoint.webp" }
       ]
@@ -38,7 +38,7 @@
       "items": [
         { "slug": "adobe-express", "bron": "Handleiding_Adobe-Express", "titel": "Adobe Express", "tekst": "Een poster, flyer of logo ontwerpen", "icoon": "ico-adobe-express.webp" },
         { "slug": "clipchamp", "bron": "Handleiding_Clipchamp", "titel": "Clipchamp", "tekst": "Een filmpje monteren", "icoon": "ico-clipchamp.webp" },
-        { "slug": "tinkercad", "bron": "Handleiding_Tinkercad", "titel": "Tinkercad", "tekst": "Je eigen 3D-ontwerp maken", "icoon": "ico-tinkercad.webp" }
+        { "slug": "tinkercad", "vervolg": "3d-printen", "bron": "Handleiding_Tinkercad", "titel": "Tinkercad", "tekst": "Je eigen 3D-ontwerp maken", "icoon": "ico-tinkercad.webp" }
       ]
     },
     {
@@ -55,10 +55,10 @@
       "titel": "Informatie",
       "tekst": "Wat is het, hoe werkt het en wat kun je ermee?",
       "items": [
-        { "slug": "wat-is-3d-printen", "bron": "Informatie_Wat-is-3D-printen", "titel": "Wat is 3D-printen?", "tekst": "Hoe het werkt en wat je ermee kunt", "icoon": "kubus", "extras": [{"titel":"Zo werkt een 3D-printer","src":"extra/Zo_werkt_een_3D-printer.html","na":"wat-is-3d-printen"},{"titel":"Timelapse: het bootje (3DBenchy) wordt laag voor laag geprint op de Bambu Lab X1C","video":"extra/Timelapse_bootje_X1C.mp4","poster":"extra/Timelapse_bootje_X1C_poster.jpg","na":"hoe-werkt-een-3d-printer","bij":"filmpje van deze print"}] },
-        { "slug": "wat-is-lasersnijden", "bron": "Informatie_Wat-is-lasersnijden", "titel": "Wat is lasersnijden?", "tekst": "CO2-laser en diodelaser", "icoon": "ico-xtool.webp", "extras": [{"titel":"Zo werkt een lasersnijder","src":"extra/Zo_werkt_een_lasersnijder.html","na":"hoe-werkt-een-lasersnijder"}] },
-        { "slug": "wat-is-cricut", "bron": "Informatie_Wat-is-Cricut", "titel": "Wat is een Cricut?", "tekst": "Snijplotter en hittepers", "icoon": "cricut", "beta": true },
-        { "slug": "wat-is-programmeren", "bron": "Informatie_Wat-is-programmeren", "titel": "Wat is programmeren?", "tekst": "Blokken, Python en de bouwstenen van een programma", "icoon": "code", "beta": true },
+        { "slug": "wat-is-3d-printen", "vervolg": "tinkercad", "bron": "Informatie_Wat-is-3D-printen", "titel": "Wat is 3D-printen?", "tekst": "Hoe het werkt en wat je ermee kunt", "icoon": "kubus", "extras": [{"titel":"Zo werkt een 3D-printer","src":"extra/Zo_werkt_een_3D-printer.html","na":"wat-is-3d-printen"},{"titel":"Timelapse: het bootje (3DBenchy) wordt laag voor laag geprint op de Bambu Lab X1C","video":"extra/Timelapse_bootje_X1C.mp4","poster":"extra/Timelapse_bootje_X1C_poster.jpg","na":"hoe-werkt-een-3d-printer","bij":"filmpje van deze print"}] },
+        { "slug": "wat-is-lasersnijden", "vervolg": "xtool-studio", "bron": "Informatie_Wat-is-lasersnijden", "titel": "Wat is lasersnijden?", "tekst": "CO2-laser en diodelaser", "icoon": "ico-xtool.webp", "extras": [{"titel":"Zo werkt een lasersnijder","src":"extra/Zo_werkt_een_lasersnijder.html","na":"hoe-werkt-een-lasersnijder"}] },
+        { "slug": "wat-is-cricut", "vervolg": "cricut-design-space", "bron": "Informatie_Wat-is-Cricut", "titel": "Wat is een Cricut?", "tekst": "Snijplotter en hittepers", "icoon": "cricut", "beta": true },
+        { "slug": "wat-is-programmeren", "vervolg": "microbit", "bron": "Informatie_Wat-is-programmeren", "titel": "Wat is programmeren?", "tekst": "Blokken, Python en de bouwstenen van een programma", "icoon": "code", "beta": true },
         { "slug": "wat-is-ai", "bron": "Informatie_Wat-is-AI", "titel": "Wat is AI?", "tekst": "Hoe AI werkt en hoe je het veilig gebruikt", "icoon": "chip", "beta": true }
       ]
     }
