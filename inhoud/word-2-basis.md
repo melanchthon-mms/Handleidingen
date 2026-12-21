@@ -1,7 +1,7 @@
 ---
 titel: Word 2 · Basis
 sub: Een net werkstuk maken met inhoudsopgave
-versie: 28.03
+versie: 28.04
 start: Open **Word**, klik op **Leeg document** en sla het meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt een werkstuk van een paar pagina's, met kopjes, een inhoudsopgave en paginanummers. Als voorbeeld schrijf je over **Rotterdam**.
@@ -10,7 +10,6 @@ Je maakt een werkstuk van een paar pagina's, met kopjes, een inhoudsopgave en pa
 # Maak een titelpagina
 + Typ de titel. Typ eronder je naam, klas en de datum.
 + Selecteer alles en druk op [[Ctrl + E]]. Maak de titel grootte **28**.
-  ![Een titelpagina](beeld/word-2-basis/04-beeld.webp){klein}
 + Klik achter de datum en druk **twee keer** op [[Ctrl + Enter]]. Je tekst begint op pagina 3.
 + Druk op [[Ctrl + L]]: je tekst begint weer links.
 !tip | [[Ctrl + Enter]] begint een nieuwe pagina. Druk dus niet heel vaak op [[Enter]].
@@ -48,9 +47,9 @@ Klik op **Beeld** en vink **Navigatievenster** aan. Links zie je al je kopjes. K
 # Laat tekst om een plaatje lopen
 + Voeg een plaatje in: **Invoegen**, **Afbeeldingen**, **Stockafbeeldingen**.
 + Klik op het plaatje en dan op het knopje **Indelingsopties**.
-  ![Indelingsopties naast het plaatje](beeld/word-2-basis/13-beeld.webp)
+  ![Indelingsopties naast het plaatje](beeld/word-2-basis/14-beeld.webp)
 + Kies **Vierkant**. Nu kun je het plaatje overal neerzetten.
-  ![Tekst loopt om het plaatje](beeld/word-2-basis/14-beeld.webp)
+  ![Tekst loopt om het plaatje](beeld/word-2-basis/13-beeld.webp)
 !info: Klaar? | Titelpagina met pagina-einde. | Alle kopjes hebben een kopstijl. | Inhoudsopgave bijgewerkt. | Paginanummers en je naam onderaan. | Lever je werkstuk in via **Teams**.
 
 # Er gaat iets mis

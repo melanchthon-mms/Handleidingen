@@ -1,7 +1,7 @@
 ---
 titel: PowerPoint
 sub: Een presentatie maken en geven
-versie: 28.03
+versie: 28.04
 start: Open **PowerPoint**, klik op **Lege presentatie** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt een presentatie van 4 tot 6 dia's, bijvoorbeeld over je hobby.

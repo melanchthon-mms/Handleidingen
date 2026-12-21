@@ -1,7 +1,7 @@
 ---
 titel: Wat is lasersnijden?
 sub: Hoe een lasersnijder werkt: CO2-laser en diodelaser
-versie: 28.01
+versie: 28.02
 ---
 ![](beeld/wat-is-lasersnijden/01-beeld.webp)
 Met een lasersnijder kun je hout, karton en acrylaat heel precies **snijden** en er tekeningen en tekst in **graveren**. In deze uitleg leer je wat een laser is, hoe een lasersnijder werkt, wat het verschil is tussen een **CO2-laser** en een **diodelaser**, welke materialen wel en niet mogen en wat je er allemaal mee kunt maken. Daarna weet je genoeg om met de handleidingen **xTool Studio** en **Falcon Design Space** te werken.
@@ -59,7 +59,12 @@ Er bestaat ook een **fiberlaser**. Die wordt vooral gebruikt om metaal te graver
 
 # Welke materialen mogen wel en niet?
 | **Wel (als je docent het goed vindt)** | **Nooit in de laser** |
-| **Hout, multiplex en MDF Karton en papier Acrylaat (plexiglas); met de diodelaser alleen donker en niet-doorzichtig Leer (echt leer, geen kunstleer) Vilt en stof van katoen Graveren op steen en leisteen; glas alleen met de CO2-laser** | **Pvc en vinyl**: geeft giftig chloorgas **Kunstleer**: bevat vaak pvc **Polycarbonaat** en **ABS**: smelt, brandt en geeft giftige dampen **Piepschuim**: vat vlam **Metaal** snijden: dat doen we op school niet Alles wat je niet kent: eerst vragen! |
+| Hout, multiplex en MDF | **Pvc en vinyl**: geeft giftig chloorgas |
+| Karton en papier | **Kunstleer**: bevat vaak pvc |
+| Acrylaat (plexiglas); met de diodelaser alleen donker en niet-doorzichtig | **Polycarbonaat** en **ABS**: smelt, brandt en geeft giftige dampen |
+| Leer (echt leer, geen kunstleer) | **Piepschuim**: vat vlam |
+| Vilt en stof van katoen | **Metaal** snijden: dat doen we op school niet |
+| Graveren op steen en leisteen; glas alleen met de CO2-laser | Alles wat je niet kent: eerst vragen! |
 
 !veilig: Veiligheid | Twijfel je wat voor materiaal het is? **Niet in de laser** en vraag het je docent. Een verkeerd materiaal kan giftige gassen geven of de laser kapotmaken.
 

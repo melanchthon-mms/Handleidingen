@@ -1,7 +1,7 @@
 ---
 titel: Word 1 · Start
 sub: Je eerste document typen en mooi maken
-versie: 28.03
+versie: 28.04
 start: Druk op de **Windows-toets**, typ **word** en open **Word**. Je bent dan meteen ingelogd met je schoolaccount.
 ---
 Je maakt een pagina **Alles over mij**. Zo ziet hij eruit als je klaar bent:

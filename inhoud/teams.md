@@ -1,7 +1,7 @@
 ---
 titel: Teams
 sub: Berichten lezen en opdrachten inleveren
-versie: 28.03
+versie: 28.04
 start: Druk op de **Windows-toets**, typ **teams** en open **Microsoft Teams**. Log in met je schoolaccount.
 ---
 In Teams zet je docent berichten, bestanden en opdrachten. Alles staat in je **klas**.

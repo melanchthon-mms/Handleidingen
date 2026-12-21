@@ -1,7 +1,7 @@
 ---
 titel: Verbinden met de wifi eduroam
 sub: School-wifi op je laptop, telefoon of tablet
-versie: 28.03
+versie: 28.04
 ---
 Je logt één keer in. Daarna maakt je apparaat op school vanzelf verbinding. Kies hieronder **alleen jouw apparaat**.
 ![eduroam](beeld/eduroam-wifi/01-beeld.webp)

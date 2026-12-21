@@ -1,7 +1,7 @@
 ---
 titel: Excel 1 · Start
 sub: Je eerste rekenblad maken
-versie: 28.03
+versie: 28.04
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Je maakt de prijslijst van de **schoolkantine** en laat Excel voor je rekenen. Zo ziet hij eruit als hij af is:

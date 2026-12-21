@@ -1,7 +1,7 @@
 ---
 titel: Video maken met Clipchamp
 sub: Lagen stapelen tot één film
-versie: 28.03
+versie: 28.04
 start: Open **Edge**, ga naar **app.clipchamp.com** en kies **Aanmelden voor werk- of schoolaccounts**. Klik op **Videoproject maken**.
 ---
 Je stapelt video, plaatjes, tekst en geluid in **lagen**. Bij het exporteren wordt dat één film.

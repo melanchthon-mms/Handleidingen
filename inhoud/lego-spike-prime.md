@@ -1,7 +1,7 @@
 ---
 titel: Programmeren met LEGO SPIKE Prime
 sub: Van hub tot robot op de wedstrijdtafel
-versie: 28.03
+versie: 28.04
 start: Open de **SPIKE**-app (Windows-toets, typ **spike**) en kies **SPIKE Prime**. Engels? **Settings**, **Language**, **Nederlands**.
 ---
 Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf over de wedstrijdtafel van **FIRST LEGO League**.
@@ -29,7 +29,7 @@ Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf 
 + Klik op **Licht** en sleep {{aanzetten}} onder het startblok.
 + Sleep **schrijven** eronder en typ je naam.
   ![Je eerste programma](beeld/lego-spike-prime/17-beeld.webp){klein}
-+ Klik rechtsonder op {{starten}} en kijk naar de hub.
++ Klik rechtsonder op {{Programma starten}} en kijk naar de hub.
   ![Starten](beeld/lego-spike-prime/18-beeld.webp){klein}
 
 # Laat je robot rijden
@@ -37,7 +37,7 @@ Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf 
 + Sleep {{bewegen … gedurende}} eronder: pijltje omhoog, **20 cm**.
 + Sleep {{beweeg … gedurende}} eronder met **rechts: 100**. Nu draait hij op zijn plek.
   ![Blokken voor rijden](beeld/lego-spike-prime/19-beeld.webp){klein}
-+ Zet de robot op tafel en klik op {{starten}}.
++ Zet de robot op tafel en klik op {{Programma starten}}.
 !tip | **rechts: 0** = rechtdoor. Hoe hoger, hoe scherper de bocht.
 
 # Rijd precies
@@ -76,17 +76,17 @@ Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf 
 
 # Alle knoppen
 | Knop | Naam | Wat doe je ermee? |
-| | Links / rechts op de hub | Programma kiezen |
-| | Middelste knop | Aan, starten. 5 seconden: uit |
-| | Home | Beginscherm |
-| | Starten | Zes korte oefenlessen |
-| | Bouwen | Bouwinstructies |
-| | Nieuw project | Zelf programmeren |
-| | Groepen | Beweging, Licht, Sensoren … |
+| {{Links rechts}} | Links / rechts op de hub | Programma kiezen |
+| {{Middelste knop}} | Middelste knop | Aan, starten. 5 seconden: uit |
+| {{Home}} | Home | Beginscherm |
+| {{Starten}} | Starten | Zes korte oefenlessen |
+| {{Bouwen}} | Bouwen | Bouwinstructies |
+| {{Nieuw project}} | Nieuw project | Zelf programmeren |
+| {{Groepen}} | Groepen | Beweging, Licht, Sensoren … |
 | {{Verbinden}} | Verbinden | Hub verbinden |
 | {{Startblok}} | Startblok | Hier begint je programma |
-| | Downloaden naar Hub | Programma op de hub zetten |
-| | Starten | Programma uitvoeren |
+| {{Downloaden naar Hub}} | Downloaden naar Hub | Programma op de hub zetten |
+| {{Programma starten}} | Starten | Programma uitvoeren |
 ??? Meer weten: waar zit alles op het scherm?
 ![Het programmeerscherm](beeld/lego-spike-prime/13-beeld.webp){klein}
 ???

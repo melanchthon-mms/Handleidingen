@@ -1,7 +1,7 @@
 ---
 titel: Wat is een Cricut?
 sub: Hoe een snijplotter en een hittepers werken
-versie: 28.01
+versie: 28.02
 ---
 ![Cricut Maker 4 · Foto: Cricut](beeld/wat-is-cricut/01-cricut-maker-4-foto-cricut.webp)
 Met een **Cricut** snijd je letters en vormen heel precies uit vinyl, papier of karton. Met een **hittepers** zet je dat vinyl daarna op stof, zoals een pet. In deze uitleg leer je wat een snijplotter is, wat hij kan en hoe je er veilig mee werkt.

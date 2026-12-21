@@ -1,7 +1,7 @@
 ---
 titel: Programmeren met MakeCode
 sub: Met blokjes in Edge en een USB-kabel
-versie: 28.03
+versie: 28.04
 start: Open **Edge** en ga naar **makecode.microbit.org**. Een account heb je niet nodig. Engels? Tandwiel, **Language**, **Nederlands**.
 ---
 Je bouwt een programma met blokjes, test het op je scherm en zet het op een **micro:bit**.
