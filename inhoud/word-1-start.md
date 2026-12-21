@@ -1,7 +1,7 @@
 ---
 titel: Word 1 · Start
 sub: Je eerste document typen en mooi maken
-versie: 28.04
+versie: 28.05
 start: Druk op de **Windows-toets**, typ **word** en open **Word**. Je bent dan meteen ingelogd met je schoolaccount.
 ---
 Je maakt een pagina **Alles over mij**. Zo ziet hij eruit als je klaar bent:
@@ -30,7 +30,7 @@ Je maakt een pagina **Alles over mij**. Zo ziet hij eruit als je klaar bent:
 # Maak de titel mooi
 + Klik drie keer op de titel **Alles over mij**. Hij wordt blauw.
   ![Geselecteerd: de tekst wordt blauw](beeld/word-1-start/07-beeld.webp){klein}
-+ Kies bij {{Lettertype}} grootte **28** en klik op **B** (vet).
++ Kies op het tabblad **Start** bij {{Lettertype}} grootte **28** en klik op **B** (vet).
   ![De groep Lettertype op het tabblad Start](beeld/word-1-start/08-de-groep-lettertype-op-het-tabblad-start.webp)
 + Klik op het pijltje naast de rode **A** en kies een kleur.
 + Druk op [[Ctrl + E]]. De titel staat nu in het midden.
@@ -44,8 +44,8 @@ Je maakt een pagina **Alles over mij**. Zo ziet hij eruit als je klaar bent:
 ???
 
 # Maak een lijstje
-+ Selecteer je drie hobby's.
-+ Klik bij {{Alinea}} op **Opsommingstekens** (de bolletjes).
++ Klik vóór je eerste hobby. Houd de muisknop ingedrukt en sleep tot achter je laatste hobby. Ze worden blauw.
++ Klik op het tabblad **Start** bij {{Alinea}} op **Opsommingstekens** (de bolletjes).
   ![De groep Alinea](beeld/word-1-start/09-beeld.webp){klein}
   ![Opsommingstekens: elke hobby krijgt een bolletje](beeld/word-1-start/11-beeld.webp){klein}
 !tip | Zie je de knoppen van Alinea niet? Klik dan eerst op {{Alinea}}.
@@ -63,7 +63,7 @@ Je maakt een pagina **Alles over mij**. Zo ziet hij eruit als je klaar bent:
 + Klik met de rechtermuisknop op een woord met een **rode kronkellijn**.
 + Kies het goede woord bovenaan.
   ![Rechtermuisknop op een fout woord](beeld/word-1-start/14-beeld.webp){klein}
-!info: Klaar? | Titel groot en in het midden. | Hobby's met bolletjes. | Een plaatje dat niet is uitgerekt. | Geen rode lijntjes meer. | Lever je document in via **Teams**.
+!info: Klaar? | Titel groot en in het midden. | Hobby's met bolletjes. | Een plaatje dat niet is uitgerekt. | Geen rode lijntjes meer. | Lever je document in via [Teams](#/teams/lever-een-opdracht-in).
 
 # Alle knoppen
 | Knop | Naam | Sneltoets of uitleg |

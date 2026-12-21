@@ -1,7 +1,7 @@
 ---
 titel: Snijden en persen met Cricut
 sub: Van ontwerp in Design Space tot opdruk op een pet
-versie: 28.04
+versie: 28.05
 start: Open **Cricut Design Space** (Windows-toets, typ **cricut**). Je bent al ingelogd met het Cricut-account van school.
 ---
 Je ontwerpt, snijdt het uit strijkvinyl, haalt het overbodige vinyl weg en perst het met je docent op een pet.
@@ -20,7 +20,7 @@ Je ontwerpt, snijdt het uit strijkvinyl, haalt het overbodige vinyl weg en perst
 + Klik op {{Tekst}} en typ je tekst. Of klik op {{Afbeeldingen}}.
 + Kies een **dik** lettertype.
   ![Tekst op het canvas](beeld/cricut-design-space/08-beeld.webp){klein}
-+ Maak het ongeveer **10 cm breed** en niet hoger dan **5 cm**.
++ Sleep aan een hoekje. Maak het ongeveer **10 cm breed** en niet hoger dan **5 cm**.
 + Tekst? Klik op {{•••}}, {{Combineren}} en voeg de letters samen.
   ![Letters samenvoegen](beeld/cricut-design-space/10-beeld.webp){klein}
 !tip | Plaatjes zoeken? Klik op het filter en vink **Gratis** aan.
@@ -32,10 +32,11 @@ Je ontwerpt, snijdt het uit strijkvinyl, haalt het overbodige vinyl weg en perst
 + Zet **Spiegelen** aan. Je tekst staat nu achterstevoren. Klik op **Doorgaan**.
   ![Spiegelen aanzetten](beeld/cricut-design-space/15-beeld.webp){klein}
   ![Gespiegeld op de mat](beeld/cricut-design-space/17-gespiegeld-de-tekst-staat-achterstevoren.webp){klein}
-+ Kies het materiaal, bijvoorbeeld **Everyday Iron-On**.
++ Zet de Cricut aan met de **aan/uit-knop**. Kies op je scherm het materiaal, bijvoorbeeld **Everyday Iron-On**.
 + Leg het vinyl op de **groene mat**, glanzende kant naar beneden.
   ![Vinyl op de snijmat](beeld/cricut-design-space/18-zo-leg-je-het-strijkvinyl-op-de-snijmat.webp)
-+ Druk op de knipperende **laadknop**, dan op de **startknop**. Klaar? Weer de **laadknop**.
++ Schuif de mat tegen de rollers. Druk op de knipperende **laadknop** en dan op de **startknop**.
++ Klaar met snijden? Druk weer op de **laadknop** en haal de mat eruit.
 !letop | Vingers weg bij de rollers zolang de Cricut bezig is.
 ??? Meer weten: waarom spiegelen?
 Je perst het vinyl met de folie naar boven op de pet. Dan draait je ontwerp om. Daarom snijd je het gespiegeld.

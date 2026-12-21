@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import Icoon from '../components/Icoon.jsx'
 import { maakCodeblokken } from '../arduino.js'
-import { groepen } from '../catalogus.js'
+import { vindItem } from '../catalogus.js'
 import { klaarVan, opVerandering, zetKlaar, zetLaatst } from '../voortgang.js'
 import { isNaslag, zonderNummer } from '../hoofdstukken.js'
 
@@ -68,7 +68,7 @@ function Extra({ x }) {
     <figure className="anim">
       <iframe src={x.src} title={x.titel} loading="lazy" allow="clipboard-write" />
       <figcaption>
-        Op de website kun je dit uitproberen: {x.titel} · <a className="anim-open" href={x.src} target="_blank" rel="noopener">Open in een groot venster</a>
+        Probeer het zelf: {x.titel} · <a className="anim-open" href={x.src} target="_blank" rel="noopener">Open in een groot venster</a>
       </figcaption>
     </figure>
   )
@@ -125,10 +125,21 @@ function useKlaar(slug) {
   return klaar
 }
 
+// Handleidingen waarvan de leerling al heeft gezien hoe je begint (programma openen, inloggen)
+const startGezien = new Set()
+
 // Eén hoofdstuk per pagina. De startpagina (#/slug) laat eerst zien wat je gaat maken en welke taken er zijn.
 export default function Handleiding({ item, anker, actief, pagina, fout, hoofdstukken }) {
   const mainRef = useRef(null)
   const klaar = useKlaar(item.slug)
+
+  // Kom je via zoeken of een link midden in een handleiding? Dan kun je op die eerste pagina openklappen hoe je begint.
+  const [startOp, setStartOp] = useState(null)
+  useEffect(() => {
+    if (!pagina || actief === null) return
+    if (actief && !startGezien.has(item.slug)) setStartOp(actief)
+    startGezien.add(item.slug)
+  }, [pagina, actief, item.slug])
 
   useEffect(() => {
     if (!pagina) { document.title = 'Handleidingen'; return }
@@ -183,8 +194,10 @@ export default function Handleiding({ item, anker, actief, pagina, fout, hoofdst
   const { perSectie, los } = verdeelExtras(item.extras, pagina.secties)
   const taken = hoofdstukken.filter((h) => !isNaslag(h.titel))
   const uitleg = item.slug.startsWith('wat-is-')   // informatiedocument: lezen, geen taken
-  const buren = groepen.find((g) => g.titel === item.groep)?.items || []
-  const volgendeHl = buren[buren.findIndex((it) => it.slug === item.slug) + 1]
+  const keuze = !!item.keuze                       // de taken zijn een keuze (één per apparaat), geen volgorde
+  const volgendeHl = item.vervolg && vindItem(item.vervolg)
+  const mis = hoofdstukken.find((h) => /er gaat iets mis/i.test(h.titel))
+  const start = pagina.start && <div className="inhoud" dangerouslySetInnerHTML={{ __html: pagina.start }} />
 
   // startpagina
   if (!actief) {
@@ -200,13 +213,14 @@ export default function Handleiding({ item, anker, actief, pagina, fout, hoofdst
           </div>
         </div>
         {item.beta && <aside className="beta-note"><b>Beta</b>Aan deze handleiding wordt nog gewerkt. Klopt er iets niet? Zeg het tegen je docent.</aside>}
-        {eerste && <a className="grote-knop" href={`#/${item.slug}/${eerste.id}`}>{begonnen ? 'Ga verder' : 'Begin'}: {zonderNummer(eerste.titel)} →</a>}
+        {start}
+        {eerste && !keuze && <a className="grote-knop" href={`#/${item.slug}/${eerste.id}`}>{begonnen ? 'Ga verder' : 'Begin'}: {zonderNummer(eerste.titel)} →</a>}
         <div className="inhoud" dangerouslySetInnerHTML={{ __html: pagina.intro }} />
-        <h2 className="pag-h">{uitleg ? 'Wat je leest' : 'De taken'}</h2>
+        <h2 className="pag-h">{uitleg ? 'Wat je leest' : keuze ? 'Kies je apparaat' : 'De taken'}</h2>
         <ol className="takenlijst">
           {taken.map((t, i) => (
             <li key={t.id}><a href={`#/${item.slug}/${t.id}`} className={klaar.includes(t.id) ? 'af' : undefined}>
-              <span className="zb-nr" aria-hidden="true">{klaar.includes(t.id) ? '✓' : i + 1}</span>{zonderNummer(t.titel)}</a></li>
+              <span className="zb-nr" aria-hidden="true">{klaar.includes(t.id) ? '✓' : keuze ? '›' : i + 1}</span>{zonderNummer(t.titel)}</a></li>
           ))}
         </ol>
         <footer className="foot">Handleidingen · Melanchthon Mavo Schiebroek · versie {pagina.versie}</footer>
@@ -217,16 +231,17 @@ export default function Handleiding({ item, anker, actief, pagina, fout, hoofdst
   const i = hoofdstukken.findIndex((h) => h.id === actief)
   const h = hoofdstukken[i]
   const sectie = pagina.secties.find((s) => s.id === actief)
-  const vorige = hoofdstukken[i - 1]
+  const vorige = keuze ? null : hoofdstukken[i - 1]
   const taakNr = taken.findIndex((t) => t.id === actief)
   // na de laatste taak niet door naar Opzoeken, maar klaar
-  const volgende = taakNr >= 0 ? taken[taakNr + 1] : hoofdstukken[i + 1]
+  const volgende = keuze && taakNr >= 0 ? null : taakNr >= 0 ? taken[taakNr + 1] : hoofdstukken[i + 1]
   const isAf = klaar.includes(actief)
 
   return (
     <main id="main" className="pag" ref={mainRef}>
-      <p className="pag-boven">{taakNr >= 0 ? `${uitleg ? 'Deel' : 'Taak'} ${taakNr + 1} van ${taken.length}` : 'Opzoeken'}</p>
+      <p className="pag-boven">{keuze && taakNr >= 0 ? 'Jouw apparaat' : taakNr >= 0 ? `${uitleg ? 'Deel' : 'Taak'} ${taakNr + 1} van ${taken.length}` : 'Opzoeken'}</p>
       <h1>{zonderNummer(h.titel)}</h1>
+      {startOp === actief && taakNr >= 0 && start && <details className="meer"><summary>Programma nog niet open?</summary>{start}</details>}
       <div className="inhoud">
         {sectie ? <Hoofdstuk html={sectie.html} extras={perSectie[sectie.id]} />
           : los.map((x) => <Extra key={x.src || x.video} x={x} />)}
@@ -236,9 +251,10 @@ export default function Handleiding({ item, anker, actief, pagina, fout, hoofdst
           <button type="button" className={`vink${isAf ? ' aan' : ''}`} aria-pressed={isAf}
             onClick={() => { zetKlaar(item.slug, actief, !isAf); if (!isAf && volgende) location.hash = `#/${item.slug}/${volgende.id}` }}>
             {uitleg ? (isAf ? (volgende ? '✓ Gelezen' : '✓ Klaar! Je hebt alles gelezen') : volgende ? 'Gelezen? Ga verder' : 'Gelezen? Vink af')
-              : isAf ? (volgende ? '✓ Gelukt' : '✓ Klaar! Je hebt alle taken gedaan') : volgende ? 'Gelukt? Vink af en ga verder' : 'Gelukt? Vink af'}
+              : isAf ? (volgende || keuze ? '✓ Gelukt' : '✓ Klaar! Je hebt alle taken gedaan') : volgende ? 'Gelukt? Vink af en ga verder' : 'Gelukt? Vink af'}
           </button>
         )}
+        {mis && taakNr >= 0 && !uitleg && <p className="hulp">Lukt het niet? <a href={`#/${item.slug}/${mis.id}`}>Kijk bij Er gaat iets mis</a></p>}
         <div className="pag-nav">
           {vorige ? <a href={`#/${item.slug}/${vorige.id}`}>← {zonderNummer(vorige.titel)}</a> : <a href={`#/${item.slug}`}>← Start</a>}
           {volgende ? <a className="r" href={`#/${item.slug}/${volgende.id}`}>{zonderNummer(volgende.titel)} →</a>

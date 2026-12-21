@@ -1,8 +1,8 @@
 ---
 titel: Programmeren met MakeCode
 sub: Met blokjes in Edge en een USB-kabel
-versie: 28.04
-start: Open **Edge** en ga naar **makecode.microbit.org**. Een account heb je niet nodig. Engels? Tandwiel, **Language**, **Nederlands**.
+versie: 28.05
+start: Open **Edge** en ga naar [makecode.microbit.org](https://makecode.microbit.org/). Een account heb je niet nodig. Engels? Tandwiel, **Language**, **Nederlands**.
 ---
 Je bouwt een programma met blokjes, test het op je scherm en zet het op een **micro:bit**.
 ![Zo ziet je programma eruit](beeld/microbit/10-zo-ziet-je-programma-eruit.webp){klein}
@@ -17,7 +17,7 @@ Je bouwt een programma met blokjes, test het op je scherm en zet het op een **mi
   ![Het werkscherm](beeld/microbit/06-het-werkscherm-van-makecode.webp)
 
 # Bouw een kloppend hart
-+ Klik op {{Basis}} en sleep {{toon pictogram}} in **de hele tijd**. Kies het grote hart.
++ Klik op {{Basis}} en sleep {{toon pictogram}} in het blok **de hele tijd**. Klik op het plaatje in het blok en kies het grote hart.
   ![De groep Basis](beeld/microbit/09-blokken-in-de-groep-basis.webp){klein}
 + Sleep {{pauzeer (ms)}} eronder en typ **75**.
 + Sleep nog een **toon pictogram** eronder. Kies het kleine hart.
@@ -42,18 +42,18 @@ Klik op de drie puntjes en kies **Download als bestand**. Open de **Verkenner** 
 ???
 
 # Gebruik de knoppen
-+ Maak een nieuw project **Knoppen**.
++ Klik bovenin op het **huisje** en maak een nieuw project **Knoppen**.
 + Klik op {{Invoer}} en sleep {{wanneer knop A wordt ingedrukt}} naar het werkgebied.
   ![De groep Invoer](beeld/microbit/21-de-groep-invoer.webp){klein}
 + Sleep uit {{Basis}} het blok **toon lichtjes** erin en klik de letter **A** aan.
-+ Doe hetzelfde voor knop **B** met de letter **B**.
++ Doe hetzelfde met de letter **B**. Klik in het nieuwe blok op **A** en kies **B**.
   ![Knop A is ingedrukt](beeld/microbit/22-beeld.webp) ![De twee blokken](beeld/microbit/23-beeld.webp)
 + Test: klik in de simulator op **A** en **B**.
 
 # Bewaar je project
 + Klik op {{Opslaan}}. Je krijgt een **.hex**-bestand.
   ![Downloaden, naam en Opslaan](beeld/microbit/08-onderaan.webp){klein}
-+ Zet dat bestand in je **OneDrive**.
++ Zet dat bestand in je OneDrive. [Zo doe je dat](#/onedrive/zet-een-bestand-uit-downloads-in-onedrive).
 + Weer openen? Klik op het **huisje**, {{Importeren}} en kies je bestand.
   ![Importeren](beeld/microbit/24-de-startpagina.webp) ![Bestand importeren](beeld/microbit/25-het-venster-importeren.webp)
 !letop | MakeCode bewaart alleen in de browser. Geschiedenis gewist = project weg. Bewaar dus altijd het bestand.

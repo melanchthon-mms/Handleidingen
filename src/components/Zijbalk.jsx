@@ -44,7 +44,7 @@ export default function Zijbalk({ open, sluit, wissel, item, hoofdstukken, actie
           <>
             <a className={`zb-hl${actief === '' ? ' nu' : ''}`} href={`#/${item.slug}`} onClick={klik}>
               <Icoon naam={item.icoon} maat={32} />
-              <span><b>{item.titel}</b><small>{taken.filter((t) => klaar.includes(t.id)).length} van {taken.length} taken klaar</small></span>
+              <span><b>{item.titel}</b><small>{item.keuze ? 'Kies je apparaat' : `${taken.filter((t) => klaar.includes(t.id)).length} van ${taken.length} ${item.slug.startsWith('wat-is-') ? 'delen gelezen' : 'taken klaar'}`}</small></span>
             </a>
             <ol className="zb-taken">
               {taken.map((h, i) => {
@@ -52,7 +52,7 @@ export default function Zijbalk({ open, sluit, wissel, item, hoofdstukken, actie
                 return (
                   <li key={h.id}>
                     <a href={`#/${item.slug}/${h.id}`} aria-current={actief === h.id ? 'page' : undefined} className={af ? 'af' : undefined} onClick={klik}>
-                      <span className="zb-nr" aria-hidden="true">{af ? '✓' : i + 1}</span>
+                      <span className="zb-nr" aria-hidden="true">{af ? '✓' : item.keuze ? '›' : i + 1}</span>
                       <span>{zonderNummer(h.titel)}{af && <span className="sr"> (klaar)</span>}</span>
                     </a>
                   </li>

@@ -1,7 +1,7 @@
 ---
 titel: Wat is AI?
 sub: Hoe slimme computers werken en hoe jij ze slim gebruikt
-versie: 28.01
+versie: 28.02
 ---
 ![](beeld/wat-is-ai/01-beeld.webp)
 Je video-app stelt filmpjes voor. Een chatbot schrijft een tekst. Een app vertaalt je zin. Overal zit AI in. In deze uitleg lees je wat AI is, hoe een chatbot werkt, wat AI wel en niet kan en hoe je controleert of iets waar is.
@@ -61,10 +61,10 @@ Je hoort misschien over **AGI**. Dat staat voor “artificial general intelligen
 
 # Is het waar? Zo check je het
 Een AI-antwoord kan fout zijn. Een filmpje of foto kan nep zijn. Je hoeft dus niet alles te geloven. Check het met deze vier stappen.
-| **1** | **Klinkt het te mooi of te zeker? Wees dan extra alert. Fouten klinken vaak heel overtuigend.** |
-| **2** | **Zoek een tweede bron.** Zoek het op in je schoolboek, op een betrouwbare website of vraag het je docent. Staat het daar ook? Dan is het waarschijnlijk waar. |
-| **3** | **Vraag naar de bron en kijk of die bestaat.** Zoek de titel van het boek of artikel zelf op. Klik de link aan. Bestaat de bron niet? Dan heeft de AI hem verzonnen. |
-| **4** | **Reken en tel zelf na.** Check jaartallen, getallen en namen. Dit gaat vaak mis. |
++ **Klinkt het te mooi of te zeker?** Wees dan extra alert. Fouten klinken vaak heel overtuigend.
++ **Zoek een tweede bron.** Zoek het op in je schoolboek, op een betrouwbare website of vraag het je docent. Staat het daar ook? Dan is het waarschijnlijk waar.
++ **Vraag naar de bron en kijk of die bestaat.** Zoek de titel van het boek of artikel zelf op. Klik de link aan. Bestaat de bron niet? Dan heeft de AI hem verzonnen.
++ **Reken en tel zelf na.** Check jaartallen, getallen en namen. Dit gaat vaak mis.
 
 ## Nepfoto’s, nepfilmpjes en nepstemmen
 AI kan ook foto’s, filmpjes en stemmen maken die echt lijken. Zo’n nepbeeld heet een **deepfake**. De fouten die je nu nog kunt zien, worden steeds kleiner. Let daarom vooral op de **bron**:

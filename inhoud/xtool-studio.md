@@ -1,8 +1,8 @@
 ---
 titel: Laseren met xTool Studio
 sub: Zelf een ontwerp klaarzetten voor de lasersnijder
-versie: 28.04
-start: Open **xTool Studio** (Windows-toets, typ **xtool**) en klik op **New Project**. Sla vaak op met **Ctrl + S**.
+versie: 28.05
+start: Open **xTool Studio** (Windows-toets, typ **xtool**) en klik op **New Project**. Werk je met de andere laser? Kies de handleiding [Falcon Design Space](#/falcon-design-space). Sla vaak op met **Ctrl + S**.
 ---
 Jij maakt het ontwerp en kiest wat de laser doet: lijnen, graveren of snijden. De **docent** legt het materiaal erin en start de laser.
 ![Drie bewerkingen op hetzelfde woord](beeld/xtool-studio/21-drie-bewerkingen-op-hetzelfde-woord.webp)
@@ -11,7 +11,8 @@ Jij maakt het ontwerp en kiest wat de laser doet: lijnen, graveren of snijden. D
 # Haal je certificaat (één keer)
 + Klik rechtsboven op het **rondje met het poppetje** en dan op **Sign Up**.
   ![Het poppetje](beeld/xtool-studio/03-beeld.webp) ![Sign Up](beeld/xtool-studio/04-beeld.webp)
-+ Typ je school-e-mailadres en een wachtwoord. Vul de code uit je schoolmail in.
++ Typ je school-e-mailadres en bedenk een wachtwoord. Klik op de knop naast **Verification code**. De code staat in je schoolmail (Outlook).
++ Vul de code in, zet een vinkje bij **I agree** en klik op **Sign Up**.
 + Zet je geluid aan en klik bij de training op **Start**. Kijk beide trainingen helemaal.
   ![De training](beeld/xtool-studio/06-het-venster-met-de-training.webp)
   ![De eerste training is klaar](beeld/xtool-studio/08-de-eerste-training-is-klaar.webp)
@@ -46,7 +47,7 @@ Jij maakt het ontwerp en kiest wat de laser doet: lijnen, graveren of snijden. D
 # Kies wat de laser doet
 + Klik een onderdeel aan.
 + Kies rechts {{Score}}, {{Engrave}} of {{Cut}}.
-+ Zet {{Output}} aan (groen).
++ Zet {{Output}} aan (groen). Doe dit bij elk onderdeel.
 | Bewerking | Wat doet de laser? |
 | Score | Dunne lijn in het oppervlak. |
 | Engrave | Graveert een vlak: tekst, logo, foto. |
@@ -56,7 +57,7 @@ Jij maakt het ontwerp en kiest wat de laser doet: lijnen, graveren of snijden. D
 # Controleer en lever in
 + Klik rechtsonder op {{Preview}} en kijk of alles klopt.
   ![Preview](beeld/xtool-studio/24-preview-zo-ziet-je-ontwerp-er-straks-uit.webp)
-+ Druk op [[Ctrl + S]] en kies **Save locally**. Je krijgt een **.xs**-bestand.
++ Druk op [[Ctrl + S]], kies **Save locally** en bewaar het in je OneDrive. Je krijgt een **.xs**-bestand.
   ![Save locally](beeld/xtool-studio/13-beeld.webp){klein}
 + Lever het in zoals je docent zegt. De docent laseert.
 

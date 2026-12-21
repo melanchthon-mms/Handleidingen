@@ -1,7 +1,7 @@
 ---
 titel: Programmeren met LEGO SPIKE Prime
 sub: Van hub tot robot op de wedstrijdtafel
-versie: 28.04
+versie: 28.05
 start: Open de **SPIKE**-app (Windows-toets, typ **spike**) en kies **SPIKE Prime**. Engels? **Settings**, **Language**, **Nederlands**.
 ---
 Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf over de wedstrijdtafel van **FIRST LEGO League**.
@@ -37,11 +37,11 @@ Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf 
 + Sleep {{bewegen … gedurende}} eronder: pijltje omhoog, **20 cm**.
 + Sleep {{beweeg … gedurende}} eronder met **rechts: 100**. Nu draait hij op zijn plek.
   ![Blokken voor rijden](beeld/lego-spike-prime/19-beeld.webp){klein}
-+ Zet de robot op tafel en klik op {{Programma starten}}.
++ Zet de robot op de grond of op een grote tafel. Houd de kabel omhoog en klik op {{Programma starten}}.
 !tip | **rechts: 0** = rechtdoor. Hoe hoger, hoe scherper de bocht.
 
 # Rijd precies
-+ Meet hoeveel cm je robot rijdt bij 1 rotatie. Vul dat in bij {{stel 1 motorrotatie in op}}, bovenaan.
++ Laat je robot **1 rotatie** rijden en meet met een liniaal hoeveel cm dat is. Vul dat in bij {{stel 1 motorrotatie in op}}, bovenaan.
 + Zet {{snelheid beweging instellen op}} op **30 tot 50%**.
 + Start altijd op **precies dezelfde plek**, bijvoorbeeld tegen de rand.
 
@@ -64,7 +64,7 @@ Je bouwt een robot en programmeert hem met blokken. Aan het eind rijdt hij zelf 
 + Sla je project op: **Bestand**, **Opslaan als**, in **OneDrive**.
 + Klik rechtsonder op het icoontje van de hub, kies een plek en klik op {{Downloaden naar Hub}}.
   ![Downloaden naar de hub](beeld/lego-spike-prime/23-beeld.webp){klein}
-+ Op de hub: kies het nummer met links en rechts, start met de middelste knop.
++ Haal de kabel los. Op de hub: kies het nummer met links en rechts, start met de middelste knop.
   ![De knoppen van de hub](beeld/lego-spike-prime/24-beeld.webp){klein}
 !info: Klaar voor de wedstrijd? | Hub opgeladen. | Elke opdracht een eigen nummer op de hub. | Robot start altijd op dezelfde plek in de thuisbasis. | Projecten staan in OneDrive.
 

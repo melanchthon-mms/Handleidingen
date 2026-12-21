@@ -1,8 +1,8 @@
 ---
 titel: Tinkercad
 sub: Maak je eigen 3D-ontwerp en zet het klaar voor de 3D-printer
-versie: 28.04
-start: Ga in Edge naar **tinkercad.com/joinclass**. Log in met de klascode en je bijnaam van je docent.
+versie: 28.05
+start: Ga in Edge naar [tinkercad.com/joinclass](https://www.tinkercad.com/joinclass). Log in met de klascode en je bijnaam van je docent.
 ---
 Je bouwt een 3D-ontwerp met blokken, cilinders en letters, net als met LEGO. Tinkercad slaat zelf op.
 
@@ -11,7 +11,7 @@ Je bouwt een 3D-ontwerp met blokken, cilinders en letters, net als met LEGO. Tin
   ![Klik op Maken en kies 3D-ontwerp](beeld/tinkercad/naam-geven.webp){klein}
 + Klik linksboven op de naam {{Naam}} en typ je eigen naam.
   ![Linksboven geef je je ontwerp een naam](beeld/tinkercad/naam-invullen.webp)
-!tip: Ben je je ontwerp kwijt? | Op je Home-pagina staan bij **Ontwerpen** al je ontwerpen.
+!tip: Ben je je ontwerp kwijt? | Klik linksboven op het logo van Tinkercad. Bij **Ontwerpen** staan al je ontwerpen.
 
 # Plaats een vorm
 !film[Een vorm naar het werkvlak slepen](extra/tinkercad-01-vorm-plaatsen)
@@ -54,7 +54,7 @@ Je bouwt een 3D-ontwerp met blokken, cilinders en letters, net als met LEGO. Tin
 + Sleep een cilinder naar het werkvlak. Klik in het vormvenster op {{Gat}}.
   ![Klik op Gat](beeld/tinkercad/gat-knop.webp){klein}
 + Schuif het gat in je vorm. Maak het gat hoger dan je vorm.
-+ Kies allebei de vormen met [[Shift]] + klik en druk op [[Ctrl + G]].
++ Klik op de ene vorm. Houd [[Shift]] ingedrukt en klik op de andere. Druk op [[Ctrl + G]].
   ![Ctrl + G geeft groepstype verbinding](beeld/tinkercad/groepstype.webp){klein}
 + Klik naast je vorm. Het gat is nu uitgesneden.
   ![Het gat is uitgesneden](beeld/tinkercad/gat-resultaat.webp){klein}
@@ -71,7 +71,7 @@ De kleur maakt niet uit voor de printer: die print in de kleur van het filament.
 + Klik rechtsboven op {{Exporteren}}.
 + Kies **Alles in het ontwerp** en klik op **.STL**.
   ![Het venster Exporteren](beeld/tinkercad/exporteren.webp)
-+ Open het bestand in **Bambu Studio**. Ga verder met de handleiding **Bambu Studio**.
++ Je STL-bestand staat nu in de map **Downloads**. Ga verder met de handleiding [Bambu Studio](#/3d-printen).
 
 # Alle knoppen
 | Knop | Naam | Sneltoets |

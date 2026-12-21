@@ -1,7 +1,7 @@
 ---
 titel: Wat is een Cricut?
 sub: Hoe een snijplotter en een hittepers werken
-versie: 28.02
+versie: 28.05
 ---
 ![Cricut Maker 4 · Foto: Cricut](beeld/wat-is-cricut/01-cricut-maker-4-foto-cricut.webp)
 Met een **Cricut** snijd je letters en vormen heel precies uit vinyl, papier of karton. Met een **hittepers** zet je dat vinyl daarna op stof, zoals een pet. In deze uitleg leer je wat een snijplotter is, wat hij kan en hoe je er veilig mee werkt.
@@ -12,19 +12,19 @@ Bij vinyl snijdt het mesje alleen door het vinyl en niet door de folie eronder. 
 Op school hebben we de **Cricut Maker 4**. Je maakt je ontwerp in het programma **Cricut Design Space**. Daarna snijdt de Maker 4 het uit.
 
 # Hoe werkt de Cricut Maker 4?
-!plek Screenshot volgt: I1 foto van jullie Cricut Maker 4 met de klep open, met de nummers 1 tot en met 11 (breed, 16 cm)
-| **Nr** | **Onderdeel** | **Wat doet het?** |
-| **1** | Sleuf voor mobiel apparaat | Hier kun je een telefoon of tablet in zetten. |
-| **2** | Houder A | Houdt een pen of een rilstift vast. |
-| **3** | Houder B | Houdt het mesje vast. |
-| **4** | Opbergcompartiment | Bakje voor gereedschap, zoals het wiedhaakje. |
-| **5** | Opbergruimte | Plek voor het mesje en andere hulpstukken. |
-| **6** | Aan/uit-knop | Zet de Cricut aan of uit. Het lampje laat zien hoe het met de machine gaat. |
-| **7** | Laadknop | Laadt de snijmat, of haalt hem eruit. |
-| **8** | Startknop | Start het snijden. |
-| **9** | Pauzeknop | Zet het snijden even stil. |
-| **10** | USB-ingang | Aan de achterkant. Hier sluit je de USB-kabel aan. |
-| **11** | Materiaalgeleiders | Hiertussen schuif je de snijmat de machine in. |
+!plek I1 foto van jullie Cricut Maker 4 met de klep open, met de nummers 1 tot en met 11 (breed, 16 cm)
+| **Onderdeel** | **Wat doet het?** |
+| Sleuf voor mobiel apparaat | Hier kun je een telefoon of tablet in zetten. |
+| Houder A | Houdt een pen of een rilstift vast. |
+| Houder B | Houdt het mesje vast. |
+| Opbergcompartiment | Bakje voor gereedschap, zoals het wiedhaakje. |
+| Opbergruimte | Plek voor het mesje en andere hulpstukken. |
+| Aan/uit-knop | Zet de Cricut aan of uit. Het lampje laat zien hoe het met de machine gaat. |
+| Laadknop | Laadt de snijmat, of haalt hem eruit. |
+| Startknop | Start het snijden. |
+| Pauzeknop | Zet het snijden even stil. |
+| USB-ingang | Aan de achterkant. Hier sluit je de USB-kabel aan. |
+| Materiaalgeleiders | Hiertussen schuif je de snijmat de machine in. |
 
 ## Wat betekenen de lampjes?
 | **Lampje** | **Wat betekent het?** |
@@ -65,15 +65,15 @@ De snijmat houdt je materiaal vast tijdens het snijden. Er zijn vier kleuren, el
 
 # Wat is een hittepers?
 Een **hittepers** maakt strijkvinyl heet, zodat het in de stof smelt. Op school hebben we de **Cricut Hat Press**: een kleine pers met een **gebogen plaat**, speciaal voor petten.
-| **Nr** | **Onderdeel** | **Wat doet het?** |
-| **1** | Gebogen plaat | Wordt heet en perst het vinyl op de pet. De plaat is ongeveer 12,7 bij 7,6 cm. |
-| **2** | Startknop (driehoekje) | Start de timer als je gaat persen. |
-| **3** | Temperatuurknop | Zet de pers aan en kiest de stand: laag, midden of hoog. |
-| **4** | Lampjes (golfjes) | Laten zien welke stand aan staat. |
-| **5** | Veiligheidsvoet | Hier zet je de hete pers altijd op terug. |
-| **6** | Persvorm | Zit in de pet, zodat je een stevige ondergrond hebt. |
+| **Onderdeel** | **Wat doet het?** |
+| Gebogen plaat | Wordt heet en perst het vinyl op de pet. De plaat is ongeveer 12,7 bij 7,6 cm. |
+| Startknop (driehoekje) | Start de timer als je gaat persen. |
+| Temperatuurknop | Zet de pers aan en kiest de stand: laag, midden of hoog. |
+| Lampjes (golfjes) | Laten zien welke stand aan staat. |
+| Veiligheidsvoet | Hier zet je de hete pers altijd op terug. |
+| Persvorm | Zit in de pet, zodat je een stevige ondergrond hebt. |
 
-!plek Screenshot volgt: I2 foto van jullie Hat Press op de veiligheidsvoet, met de nummers 1 tot en met 6 (breed, 16 cm)
+!plek I2 foto van jullie Hat Press op de veiligheidsvoet, met de nummers 1 tot en met 6 (breed, 16 cm)
 De pers heeft drie standen en wordt tot **205 °C** heet. De middelste stand is voor de meeste stoffen en strijkvinyl. Je docent stelt de tijd en temperatuur in met de **Cricut Heat-app**.
 ## Waarom spiegelen?
 Je legt strijkvinyl op de pet met de bovenkant naar beneden. Daarom moet de Cricut het ontwerp gespiegeld snijden. Anders staat je tekst op de pet verkeerd om.
@@ -100,7 +100,7 @@ Je legt strijkvinyl op de pet met de bovenkant naar beneden. Daarom moet de Cric
 |  | **Cricut** | **Lasersnijder** |
 | **Hoe snijdt hij?** | Met een klein mesje | Met een hete lichtstraal |
 | **Materiaal** | Dun: vinyl, papier, karton, stof | Dikker: hout, karton, acrylaat |
-| **Bedienen** | Jij laadt de mat en drukt op Go | Alleen de docent bedient de laser |
+| **Bedienen** | Jij laadt de mat en drukt op de startknop | Alleen de docent bedient de laser |
 | **Typisch** | Opdruk op een pet of stickers | Sleutelhangers en houten doosjes |
 
 Een **3D-printer** snijdt niets weg. Die bouwt een voorwerp laag voor laag op.

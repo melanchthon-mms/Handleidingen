@@ -42,6 +42,9 @@ def inline(t):
     t = html.escape(t, quote=False)
     t = re.sub(r'\{\{(.+?)\}\}', knop, t)                                  # {{Weld}}
     t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
+    # [Teams](#/teams) = link naar een andere handleiding, [tekst](https://...) = link naar buiten
+    t = re.sub(r'\[([^\[\]]+)\]\((#/[^ )]+)\)', r'<a href="\2">\1</a>', t)
+    t = re.sub(r'\[([^\[\]]+)\]\((https://[^ )]+)\)', r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
     t = re.sub(r'\[([bgor]?)(\d{1,2})\]', lambda m: f'<span class="k k-{KLEUR[m.group(1)]}">{m.group(2)}</span>', t)
     t = re.sub(r'\[\[(.+?)\]\]', r'<kbd>\1</kbd>', t)                      # [[Ctrl + G]]
     t = re.sub(r'\(\((https://[^ )]+)\)\)', r'<a href="\1" target="_blank" rel="noopener">\1</a>', t)
@@ -108,8 +111,8 @@ class Omzetter:
                     code.append(regels[i]); i += 1
                 i += 1
                 uit.append('<div class="code"><pre>' + html.escape('\n'.join(code), quote=False) + '</pre></div>'); continue
-            if r.startswith('!plek '):                  # plek voor een screenshot die nog komt
-                uit.append(f'<aside class="blk ph"><p>📷 {inline(r[6:].strip())}</p></aside>'); i += 1; continue
+            if r.startswith('!plek '):                  # plek voor een beeld dat nog komt: niet op de site, wel in het logboek
+                print(f'  nog nodig bij {self.slug}: {r[6:].strip()}'); i += 1; continue
             if r.startswith('??? '):                    # ??? Meer weten: titel ... ???
                 titel, i, binnen = r[4:].strip(), i + 1, []
                 while i < len(regels) and regels[i].strip() != '???':
@@ -146,10 +149,9 @@ class Omzetter:
         kop = dict(re.findall(r'^(\w+):\s*(.*)$', m.group(1), re.M))
         delen = re.split(r'^# (.+)$', m.group(2), flags=re.M)
         intro = self.blok(delen[0].split('\n'))
-        if kop.get('start'):
-            intro = f'<aside class="blk start"><p class="blk-t">Voor je begint</p><p>{inline(kop["start"])}</p></aside>' + intro
+        start = f'<aside class="blk start"><p class="blk-t">Voor je begint</p><p>{inline(kop["start"])}</p></aside>' if kop.get('start') else ''
         secties = [{'id': slugify(t), 'titel': t.strip(), 'html': self.blok(b.split('\n'))} for t, b in zip(delen[1::2], delen[2::2])]
-        return {'slug': self.slug, 'titel': kop['titel'], 'sub': kop.get('sub', ''), 'intro': intro,
+        return {'slug': self.slug, 'titel': kop['titel'], 'sub': kop.get('sub', ''), 'start': start, 'intro': intro,
                 'versie': kop.get('versie', ''), 'bron': f'inhoud/{self.slug}.md', 'secties': secties}
 
 

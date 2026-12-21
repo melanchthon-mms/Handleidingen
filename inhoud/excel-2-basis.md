@@ -1,7 +1,7 @@
 ---
 titel: Excel 2 · Basis
 sub: Rekenen met hele rijen tegelijk
-versie: 28.04
+versie: 28.05
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 De schoolkantine is open. Je laat Excel uitrekenen hoeveel de kantine verdient, en maakt er een grafiek van:
@@ -9,12 +9,13 @@ De schoolkantine is open. Je laat Excel uitrekenen hoeveel de kantine verdient, 
 !letop | Typ nooit zelf een uitkomst. Laat Excel rekenen met een **formule**.
 
 # Typ de verkoop van maandag
-+ Typ de prijslijst uit Excel 1 over, of open je bestand van Excel 1.
++ Open je bestand van Excel 1. Heb je dat niet? Typ de kolommen **Product** en **Prijs** over van het plaatje hieronder.
 + Typ in **C1** **Verkocht** en in **D1** **Omzet**.
 + Typ de aantallen in kolom C: **34, 27, 18, 22, 41, 29**.
   ![Je begint met deze tabel: kolom D is nog leeg](beeld/excel-2-basis/03-je-begint-met-deze-tabel-kolom-d-is-nog-.webp)
 
 # Reken de omzet uit
+**Omzet** is al het geld dat binnenkomt: prijs keer aantal.
 + Klik op **D2** en typ **=B2*C2**. Druk op [[Enter]].
   ![Prijs keer aantal](beeld/excel-2-basis/06-beeld.webp)
 + Klik op **D2**. Sleep het groene **blokje** rechtsonder naar **D7**.
@@ -25,9 +26,9 @@ De schoolkantine is open. Je laat Excel uitrekenen hoeveel de kantine verdient, 
 # Tel alles op met SOM
 + Typ in **A8** **Totaal** en klik op **D8**.
 + Klik op {{AutoSom}} of druk op [[Alt + =]].
-+ Controleer het bereik **D2:D7** en druk op [[Enter]].
++ Staat er **D2:D7**? Druk op [[Enter]].
   ![D2:D7 betekent: van D2 tot en met D7](beeld/excel-2-basis/10-d2-d7-betekent-van-d2-tot-en-met-d7.webp)
-+ Maak de tosti's **35**. Alles rekent vanzelf opnieuw.
++ Klik op **C3**, typ **35** en druk op [[Enter]]. Alles rekent vanzelf opnieuw.
   ![Omzet en totaal rekenen vanzelf mee](beeld/excel-2-basis/11-beeld.webp){klein}
 ??? Meer weten: GEMIDDELDE, MAX en MIN
 | Typ | Wat rekent Excel uit? |
@@ -41,12 +42,12 @@ Naam vergeten? Klik op {{fx}} naast de formulebalk en zoek de functie.
 ???
 
 # Sorteer: wat verkoopt het best?
-+ Klik op één cel in de kolom **Omzet**.
-+ Klik op {{Sorteren en filteren}} en kies **Sorteren van Z naar A**.
++ Klik op **D1**. Houd de muisknop ingedrukt en sleep naar **A7**. De rij **Totaal** doet niet mee.
++ Klik op het tabblad **Start** op {{Sorteren en filteren}} en kies **Sorteren van Z naar A**.
   ![Sorteren van Z naar A](beeld/excel-2-basis/14-beeld.webp){klein}
 + Bovenaan staat nu wat het meeste geld opbrengt.
   ![De tosti's brengen het meeste geld op](beeld/excel-2-basis/15-de-tosti-s-brengen-het-meeste-geld-op-de.webp){klein}
-!letop | Selecteer nooit één hele kolom. Dan raken de prijzen los van de producten. Mis? Druk op [[Ctrl + Z]].
+!letop | Selecteer nooit maar één kolom. Dan raken de prijzen los van de producten. Mis? Druk op [[Ctrl + Z]].
 
 # Maak een grafiek
 + Selecteer **A1** tot en met **A7**.
@@ -54,7 +55,7 @@ Naam vergeten? Klik op {{fx}} naast de formulebalk en zoek de functie.
 + Klik op **Invoegen** en {{Aanbevolen grafieken}}. Kies **Gegroepeerde kolom**.
   ![De knop Aanbevolen grafieken](beeld/excel-2-basis/16-het-tabblad-invoegen-de-knop-aanbevolen-.webp){klein}
 + Klik op de titel en typ **Omzet maandag**.
-!info: Klaar? | Bij elk product staat een formule. | Het totaal is een SOM. | Na sorteren hoort alles nog bij elkaar. | Je grafiek heeft een titel. | Lever je werkmap in via **Teams**.
+!info: Klaar? | Bij elk product staat een formule. | Het totaal is een SOM. | Na sorteren hoort alles nog bij elkaar. | Je grafiek heeft een titel. | Lever je werkmap in via [Teams](#/teams/lever-een-opdracht-in).
 
 # Alle knoppen
 | Knop | Naam | Sneltoets of uitleg |

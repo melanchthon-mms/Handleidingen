@@ -27,6 +27,8 @@ Tekst, plaatjes of een tabel.
 
 - Knop: `{{Weld}}` toont het plaatje van de echte knop uit `beeld/<slug>/knoppen/weld.webp` (bestandsnaam = knopnaam in kleine letters, spaties worden streepjes). Is er geen plaatje, dan staat de naam als knopje. `{{!Create AI}}` = rode rand: niet aanklikken. Geen nummers meer in de tekst.
 - "Alle knoppen": tabel `| Knop | Naam | Uitleg |` met `{{Naam}}` in de eerste kolom; de grote screenshot gaat onder `??? Meer weten: waar zit alles op het scherm?`.
+- Link: `[Teams](#/teams)` naar een andere handleiding, `[Lever in](#/teams/lever-een-opdracht-in)` naar een taak, `[tinkercad.com](https://www.tinkercad.com)` naar buiten.
+- `!plek Foto van ...` = hier komt nog een beeld. Leerlingen zien dit niet; het staat in het logboek van de omzetter.
 - Vet: `**Opslaan**`. Tabel: regels die met `|` beginnen; de eerste regel is de kop.
 - Klein plaatje: `![bijschrift](beeld/...webp){klein}`.
 - Taken met de titel Alle knoppen, Er gaat iets mis, Begrippen, Snelkaart of Extra komen in het menu onder **Opzoeken**.
@@ -34,4 +36,5 @@ Tekst, plaatjes of een tabel.
 ## Regels
 - Hooguit 5 stappen per taak, één korte zin per stap. Het plaatje of filmpje doet het werk.
 - Hooguit één kader per taak. Uitleg en achtergrond gaan onder `??? Meer weten`.
-- Inloggen is geen taak: één zin bij `start:`.
+- Inloggen is geen taak: één zin bij `start:`. Die staat boven de knop Begin.
+- Lees elke taak na als leerling die het programma nooit zag: op welk tabblad zit de knop, waar staat het bestand, wat staat er al op het scherm uit de vorige taak?

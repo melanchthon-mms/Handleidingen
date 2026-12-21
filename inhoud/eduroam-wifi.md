@@ -1,11 +1,11 @@
 ---
 titel: Verbinden met de wifi eduroam
 sub: School-wifi op je laptop, telefoon of tablet
-versie: 28.04
+versie: 28.05
 ---
 Je logt één keer in. Daarna maakt je apparaat op school vanzelf verbinding. Kies hieronder **alleen jouw apparaat**.
 ![eduroam](beeld/eduroam-wifi/01-beeld.webp)
-!letop: Je gebruikersnaam | **L3…@cvo.nl**: een L, je leerlingnummer, dan @cvo.nl. **Niet** @melanchthon.nl. | Wachtwoord = dat van je schoolaccount.
+!letop: Je gebruikersnaam | **L3…@cvo.nl**: een L, je leerlingnummer, dan @cvo.nl. **Niet** @melanchthon.nl. | Het is dus je schoolaccount, maar dan met **@cvo.nl** erachter. | Wachtwoord = dat van je schoolaccount.
 
 # Windows-laptop
 + Klik rechtsonder naast de klok op het **wifi-icoontje** en klik op **eduroam**.

@@ -1,25 +1,25 @@
 ---
 titel: Excel 3 · Gevorderd
 sub: Excel laat zelf beslissen
-versie: 28.04
+versie: 28.05
 start: Open **Excel**, klik op **Lege werkmap** en sla hem meteen op in **OneDrive**, met je naam in de bestandsnaam.
 ---
 Maakt de kantine winst? Je laat Excel rekenen, beslissen en zelf kleuren:
 ![Alleen de croissant kleurt rood](beeld/excel-3-gevorderd/09-alleen-de-croissant-kleurt-rood.webp)
 
 # Reken de winst uit
-+ Typ de tabel: product, prijs, inkoop en verkocht.
++ Typ rij 1 helemaal over. Typ daaronder alleen de kolommen **A** tot en met **D**. De rest rekent Excel uit.
   ![Winst = omzet min kosten](beeld/excel-3-gevorderd/03-winst-omzet-min-kosten-trek-de-formules-.webp)
 + Typ in **E2** **=B2*D2** (omzet), in **F2** **=C2*D2** (kosten) en in **G2** **=E2-F2** (winst).
-+ Trek de drie formules door tot rij 7.
-+ Tel in rij 8 op met **=SOM(E2:E7)**.
++ Selecteer **E2** tot en met **G2**. Sleep het groene blokje rechtsonder naar rij 7. Dat heet **doortrekken**.
++ Typ in **A8** **Totaal** en in **E8** **=SOM(E2:E7)**. Trek **E8** door naar **G8**.
 !tip | Kijk naar de croissant: hij kost de kantine meer dan hij oplevert.
 
 # Laat Excel beslissen met ALS
 + Typ in **H2**: **=ALS(G2>0;"Winst";"Verlies")**
   ![Bij de croissant zegt Excel zelf Verlies](beeld/excel-3-gevorderd/04-trek-de-formule-door-bij-de-croissant-ze.webp)
 + Trek de formule door tot rij 7.
-+ Tel hoeveel producten winst maken: **=AANTAL.ALS(H2:H7;"Winst")**
++ Hoeveel producten maken winst? Typ in **D10**: **=AANTAL.ALS(H2:H7;"Winst")**
   ![Excel telt 5 keer Winst](beeld/excel-3-gevorderd/05-excel-telt-5-keer-winst-in-h2-h7.webp)
 !letop | Gebruik een puntkomma **;** tussen de delen. Woorden zet je tussen **" "**.
 ??? Meer weten: tekens in een vraag
@@ -33,7 +33,7 @@ Niets laten zien bij nee? Typ **""**. Bijvoorbeeld **=ALS(D2>=30;"Topper";"")**.
 ???
 
 # Laat verlies vanzelf rood kleuren
-+ Selecteer **G2** tot en met **G7** en klik op **Voorwaardelijke opmaak**.
++ Selecteer **G2** tot en met **G7** en klik op het tabblad **Start** op **Voorwaardelijke opmaak**.
   ![Voorwaardelijke opmaak](beeld/excel-3-gevorderd/06-beeld.webp){klein}
 + Kies **Markeringsregels voor cellen** en **Kleiner dan...**
   ![Kies Kleiner dan...](beeld/excel-3-gevorderd/07-het-submenu-kies-kleiner-dan.webp){klein}
@@ -42,19 +42,23 @@ Niets laten zien bij nee? Typ **""**. Bijvoorbeeld **=ALS(D2>=30;"Topper";"")**.
 !tip | Maak de inkoop van de croissant **1,20**. Het rood verdwijnt vanzelf.
 
 # Zet een cel vast met $
-Alle prijzen gaan **20%** omhoog. Het percentage staat in **E1**.
+Alle prijzen gaan **20%** omhoog. Je rekent de nieuwe prijzen uit op een nieuw blad.
++ Klik onderaan op het **plusje**. Typ de producten in kolom **A** en de prijzen in kolom **B**.
++ Typ in **C1** **Nieuwe prijs**, in **D1** **Verhoging** en in **E1** **20%**.
 + Typ in **C2**: **=B2*(1+$E$1)**
-+ Trek de formule door. Alle prijzen worden duurder.
++ Trek de formule door tot rij 7. Alle prijzen worden duurder.
   ![Zonder $ gaat het mis: Excel kijkt naar E2](beeld/excel-3-gevorderd/10-beeld.webp){klein} ![Met $E$1 blijft Excel naar E1 kijken](beeld/excel-3-gevorderd/11-beeld.webp){klein}
 !info: Onthoud | **E1** schuift mee als je doortrekt. **$E$1** blijft staan. Klik in de formule op E1 en druk op [[F4]].
 
 # Maak een blad per dag
-+ Klik onderaan op het **plusje** voor een nieuw blad.
-+ Klik met de rechtermuisknop op een blad, kies **Naam wijzigen** en typ **Maandag**. Maak ook **Dinsdag** en **Week**.
++ Klik onderaan met de rechtermuisknop op **Blad1**. Kies **Naam wijzigen** en typ **Maandag**.
   ![Bladen per dag](beeld/excel-3-gevorderd/12-beeld.webp){klein}
-+ Typ op **Week**: **=**, klik op blad **Maandag**, klik op **G8**, typ **+**, klik op blad **Dinsdag**, klik op **G8** en druk op [[Enter]].
++ Klik weer met rechts op **Maandag**. Kies **Verplaatsen of kopiëren**, vink **Kopie maken** aan en klik op **OK**.
++ Noem de kopie **Dinsdag** en typ andere aantallen in kolom **D**.
++ Maak met het **plusje** een blad **Week**. Typ kolom **A** en rij 1 over van het plaatje hieronder.
++ Klik op **B4** en typ **=**. Klik op blad **Maandag** op **G8**, typ **+**, klik op blad **Dinsdag** op **G8** en druk op [[Enter]].
   ![=Maandag!G8 is cel G8 op het blad Maandag](beeld/excel-3-gevorderd/13-maandag-g8-betekent-cel-g8-op-het-blad-m.webp){klein}
-!info: Klaar? | Winst is een formule. | ALS zegt zelf Winst of Verlies. | Verlies kleurt vanzelf rood. | Nieuwe prijzen gebruiken $E$1. | Lever je werkmap in via **Teams**.
+!info: Klaar? | Winst is een formule. | ALS zegt zelf Winst of Verlies. | Verlies kleurt vanzelf rood. | Nieuwe prijzen gebruiken $E$1. | Lever je werkmap in via [Teams](#/teams/lever-een-opdracht-in).
 
 # Er gaat iets mis
 | Probleem | Wat doe je? |

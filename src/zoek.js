@@ -11,7 +11,7 @@ const STOP = new Set(('hoe wat waar wanneer waarom wie welke welk ik je jij jouw
 const SYNONIEMEN = {
   printen: ['3d', 'printer', 'bambu'], printer: ['3d', 'bambu'], '3dprinter': ['3d', 'printer'],
   laser: ['laseren', 'xtool', 'falcon', 'lasersnijden'], snijden: ['cricut', 'laser'],
-  inleveren: ['opdracht', 'teams', 'onedrive'], huiswerk: ['opdracht', 'teams'],
+  inleveren: ['opdracht', 'teams'], huiswerk: ['opdracht', 'teams'],
   wifi: ['eduroam'], internet: ['eduroam', 'wifi'], wachtwoord: ['eduroam', 'inloggen'],
   opslaan: ['onedrive'], bestand: ['onedrive'], delen: ['onedrive', 'teams'],
   presentatie: ['powerpoint'], dia: ['powerpoint'], rekenen: ['excel'], tabel: ['excel', 'word'],
@@ -20,11 +20,17 @@ const SYNONIEMEN = {
   poster: ['adobe', 'express'], flyer: ['adobe', 'express'], logo: ['adobe', 'express'],
   robot: ['lego', 'spike'], programmeren: ['makecode', 'arduino', 'code'], microbit: ['makecode'],
   ontwerpen: ['tinkercad'], '3d': ['tinkercad', 'printen'], rooster: ['zermelo'], keuze: ['zermelo'],
+  sleutelhanger: ['tinkercad', 'laseren'], poppetje: ['tinkercad'], hout: ['laseren', 'xtool'], graveren: ['laseren', 'xtool'],
+  bewerken: ['adobe'], sticker: ['cricut'], stickers: ['cricut'], pet: ['cricut'], tshirt: ['cricut'], shirt: ['cricut'], vinyl: ['cricut'],
+  foto: ['adobe', 'afbeeldingen'], plaatje: ['afbeeldingen'], muziek: ['clipchamp'], film: ['clipchamp'], knippen: ['clipchamp'],
+  spreekbeurt: ['powerpoint'], grafiek: ['excel'], optellen: ['excel', 'som'], kwijt: ['onedrive', 'prullenbak'], weg: ['onedrive', 'prullenbak'],
+  samenwerken: ['onedrive', 'delen'], game: ['makecode', 'programmeren'], spel: ['makecode', 'programmeren'], lampje: ['arduino', 'makecode'],
+  chatgpt: ['chatbot', 'chatbots'], copilot: ['chatbot', 'chatbots'], gemini: ['chatbot', 'chatbots'], klas: ['teams'], somtoday: ['zermelo'], dikker: ['vet', 'word'],
   ai: ['lovable'], app: ['lovable'], website: ['lovable'],
 }
 
 export const normaal = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-const woorden = (s) => normaal(s).split(/[^a-z0-9]+/).filter(Boolean)
+const woorden = (s) => normaal(s).replace(/t-shirt/g, 'tshirt').split(/[^a-z0-9]+/).filter(Boolean)
 
 // Eén letter verschil (vervangen, erbij of eraf)
 function bijna(a, b) {
@@ -58,6 +64,8 @@ export function laadIndex() {
     if (it.slot) return uit // inhoud achter een code niet doorzoeken
     try {
       const d = await (await fetch(`data/${it.slug}.json?v=${__BOUW__}`)).json()
+      const begin = tekstVan((d.start || '') + d.intro)
+      uit[0].lijf = new Set(woorden(begin))
       for (const s of d.secties) {
         const tekst = tekstVan(s.html)
         uit.push({ ...basis, id: s.id, titel: s.titel, tekst, kop: woorden(s.titel), lijf: new Set(woorden(tekst)) })
@@ -71,7 +79,7 @@ export function laadIndex() {
 // Termen uit de zoekvraag; elk met de synoniemen erbij
 function termen(vraag) {
   const w = woorden(vraag)
-  const zonderStop = w.filter((x) => !STOP.has(x))
+  const zonderStop = w.filter((x) => !STOP.has(x) && x.length > 1)
   return (zonderStop.length ? zonderStop : w).map((t) => [t, ...(SYNONIEMEN[t] || [])])
 }
 

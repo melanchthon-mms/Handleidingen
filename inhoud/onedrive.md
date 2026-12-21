@@ -1,8 +1,8 @@
 ---
 titel: OneDrive
 sub: Je werk opslaan, terugvinden, delen en inleveren
-versie: 28.04
-start: Open **Edge**, ga naar **microsoft365.com** en log in met je schoolaccount.
+versie: 28.05
+start: Open **Edge**, ga naar [microsoft365.com](https://www.microsoft365.com/) en log in met je schoolaccount.
 ---
 OneDrive is je kluis op internet. Je werk staat dan klaar op elke laptop.
 !letop | Bewaar je werk altijd in OneDrive. Niet op het bureaublad of in Downloads: dan ben je het morgen kwijt.
@@ -78,10 +78,10 @@ Klik met de rechtermuisknop op het bestand en kies **Versiegeschiedenis**. Kies 
 # Er gaat iets mis
 | Probleem | Wat doe je? |
 | Mijn bestand is weg | Zoek op de naam met {{Zoeken}}. Kijk ook bij {{Startpagina}} en in de {{Prullenbak}}. |
-| Mijn bestand staat in Downloads | Zet het in OneDrive (taak 4). |
+| Mijn bestand staat in Downloads | Zie [Zet een bestand uit Downloads in OneDrive](#/onedrive/zet-een-bestand-uit-downloads-in-onedrive). |
 | Verkeerde naam | Rechtermuisknop op het bestand, **Naam wijzigen**. |
 | Verkeerde map | Rechtermuisknop op het bestand, **Verplaatsen naar**. |
-| Je werk inleveren | Dat doe je in Teams, zie de handleiding **Teams**. |
+| Je werk inleveren | Dat doe je in Teams: [Lever een opdracht in](#/teams/lever-een-opdracht-in). |
 
 # Begrippen
 | Woord | Betekenis |

@@ -1,8 +1,8 @@
 ---
 titel: Laseren met Falcon Design Space
 sub: Zelf een ontwerp klaarzetten voor de lasersnijder
-versie: 28.04
-start: Open **FalconDesignSpace** (Windows-toets, typ **falcon**) en klik op **+ New Project**.
+versie: 28.05
+start: Open **FalconDesignSpace** (Windows-toets, typ **falcon**) en klik op **+ New Project**. Werk je met de andere laser? Kies de handleiding [xTool Studio](#/xtool-studio).
 ---
 Jij maakt het ontwerp en zet elk onderdeel in een **laag**. Per laag kies je wat de laser doet. De **docent** start de laser.
 ![Drie lagen, drie bewerkingen](beeld/falcon-design-space/13-drie-lagen-drie-bewerkingen-de-kleuren-z.webp)
@@ -10,7 +10,7 @@ Jij maakt het ontwerp en zet elk onderdeel in een **laag**. Per laag kies je wat
 
 # Sla je project op
 + Klik op opslaan {{Opslaan}}.
-+ Typ je naam als bestandsnaam en klik op {{Opslaan}}.
++ Kies je OneDrive. Typ je naam als bestandsnaam en klik op **Opslaan**.
   ![Opslaan](beeld/falcon-design-space/05-beeld.webp){klein}
 + Sla daarna vaak op met hetzelfde icoontje.
 
@@ -32,9 +32,9 @@ Jij maakt het ontwerp en zet elk onderdeel in een **laag**. Per laag kies je wat
 
 # Zet elk onderdeel in een laag
 + Klik een onderdeel aan.
-+ Rechtermuisknop, **Move to** en kies een laag, bijvoorbeeld **02** om te snijden.
++ Klik er met de rechtermuisknop op, kies **Move to** en dan een laag. Snijden? Kies de laatste laag, bijvoorbeeld **02**.
   ![Het menu met Move to](beeld/falcon-design-space/12-beeld.webp){klein}
-+ Kies in het lagenpaneel per laag de bewerking.
++ Kies rechts in het lagenpaneel per laag wat de laser doet.
   ![Het lagenpaneel](beeld/falcon-design-space/14-beeld.webp)
 | Bewerking | Wat doet de laser? |
 | Line Engraving | Dunne lijn over de omtrek. |
