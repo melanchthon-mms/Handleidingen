@@ -9,53 +9,53 @@ OneDrive is je kluis op internet. Je werk staat dan klaar op elke laptop.
 
 # Open OneDrive
 + Klik linksboven op {{Puntjes}} en kies **OneDrive**.
-  ![](beeld/onedrive/02-beeld.webp)
+  ![Klik op de puntjes en kies OneDrive](beeld/onedrive/02-beeld.webp)
 ??? Meer weten: OneDrive in de Verkenner
 Open de Verkenner met [[Windows-toets + E]]. Klik links op de map met het **wolkje** en je naam. Dat is ook je OneDrive.
-![](beeld/onedrive/03-beeld.webp)
+![OneDrive in de Verkenner](beeld/onedrive/03-beeld.webp)
 ???
 
 # Maak een map
 + Klik op {{+ Maken of uploaden}} en kies **Map**.
-  ![](beeld/onedrive/05-beeld.webp){klein}
+  ![Kies Map](beeld/onedrive/05-beeld.webp){klein}
 + Typ een naam, bijvoorbeeld **Tinkercad**, en klik op **Maken**.
-  ![](beeld/onedrive/06-beeld.webp){klein}
+  ![Geef je map een naam](beeld/onedrive/06-beeld.webp){klein}
   ![Zo ziet het eruit met een map per programma](beeld/onedrive/07-zo-ziet-je-map-port-eruit-als-het-klaar-.webp){klein}
 !tip | Zet je eigen naam in elke bestandsnaam: **poster_anna**, niet **Document3**.
 
 # Sla op vanuit Word of Excel
 + Klik op **Bestand** en dan op **Opslaan als**.
 + Kies **OneDrive - CVO**.
-  ![](beeld/onedrive/08-beeld.webp)
+  ![Kies OneDrive - CVO](beeld/onedrive/08-beeld.webp)
 + Open je map, typ een goede naam en klik op **Opslaan**.
-  ![](beeld/onedrive/09-beeld.webp)
+  ![Typ een naam en klik op Opslaan](beeld/onedrive/09-beeld.webp)
 + Kijk linksboven: **Automatisch opslaan** staat aan. Nu bewaart Word je werk vanzelf.
-  ![](beeld/onedrive/10-beeld.webp)
+  ![Automatisch opslaan staat aan](beeld/onedrive/10-beeld.webp)
 
 # Zet een bestand uit Downloads in OneDrive
 + Open je map in OneDrive.
 + Klik op {{+ Maken of uploaden}} en kies **Bestanden uploaden**.
-  ![](beeld/onedrive/11-beeld.webp)
+  ![Kies Bestanden uploaden](beeld/onedrive/11-beeld.webp)
 + Kies je bestand in **Downloads** en klik op **Openen**.
-  ![](beeld/onedrive/12-beeld.webp)
+  ![Kies je bestand en klik op Openen](beeld/onedrive/12-beeld.webp)
 
 # Deel een bestand
 + Klik met de rechtermuisknop op je bestand en kies **Delen**.
-  ![](beeld/onedrive/13-beeld.webp)
+  ![Het venster Delen](beeld/onedrive/13-beeld.webp)
 + Typ de naam van je docent of klasgenoot. Kies **Kan weergeven** of **Kan bewerken**.
-  ![](beeld/onedrive/14-beeld.webp)
+  ![Kies wat de ander mag](beeld/onedrive/14-beeld.webp)
 + Klik op **Delen**.
 ??? Meer weten: delen stoppen
 Open het venster **Delen**. Klik naast de naam op **Kan bewerken** en kies **Toegang verwijderen**.
-![](beeld/onedrive/15-beeld.webp)
+![Toegang verwijderen](beeld/onedrive/15-beeld.webp)
 ???
 
 # Haal iets terug uit de prullenbak
 + Klik links op {{Prullenbak}}.
 + Vink je bestand aan.
-  ![](beeld/onedrive/18-beeld.webp)
+  ![De prullenbak](beeld/onedrive/18-beeld.webp)
 + Klik bovenaan op **Herstellen**.
-  ![](beeld/onedrive/19-beeld.webp){klein}
+  ![Klik op Herstellen](beeld/onedrive/19-beeld.webp){klein}
 !letop | Na 93 dagen is een bestand echt weg. Klik nooit op **Prullenbak leegmaken**.
 ??? Meer weten: een oudere versie terugzetten
 Klik met de rechtermuisknop op het bestand en kies **Versiegeschiedenis**. Kies de versie van vóór je fout en klik op **Herstellen**.

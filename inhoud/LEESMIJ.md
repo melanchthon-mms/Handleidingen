@@ -31,6 +31,7 @@ Tekst, plaatjes of een tabel.
 - `!plek Foto van ...` = hier komt nog een beeld. Leerlingen zien dit niet; het staat in het logboek van de omzetter.
 - Vet: `**Opslaan**`. Tabel: regels die met `|` beginnen; de eerste regel is de kop.
 - Klein plaatje: `![bijschrift](beeld/...webp){klein}`.
+- Genummerde lijst: regels die met `1. ` beginnen (bijvoorbeeld bij Test jezelf).
 - Taken met de titel Alle knoppen, Er gaat iets mis, Begrippen, Snelkaart of Extra komen in het menu onder **Opzoeken**.
 
 ## Regels

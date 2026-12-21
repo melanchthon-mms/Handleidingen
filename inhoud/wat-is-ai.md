@@ -3,7 +3,7 @@ titel: Wat is AI?
 sub: Hoe slimme computers werken en hoe jij ze slim gebruikt
 versie: 28.02
 ---
-![](beeld/wat-is-ai/01-beeld.webp)
+![AI en KI betekenen hetzelfde](beeld/wat-is-ai/01-beeld.webp)
 Je video-app stelt filmpjes voor. Een chatbot schrijft een tekst. Een app vertaalt je zin. Overal zit AI in. In deze uitleg lees je wat AI is, hoe een chatbot werkt, wat AI wel en niet kan en hoe je controleert of iets waar is.
 
 # Wat is AI?
@@ -107,14 +107,14 @@ Het doel is dat jij iets **leert**. Gebruik AI dus als hulp, niet om het werk vo
 
 # Test jezelf
 Weet je het antwoord? De antwoorden staan onder de vragen.
-- Wat betekent AI?
-- Hoe maakt een chatbot een antwoord?
-- Wat is hallucineren?
-- Noem twee dingen waar AI vaak goed in is.
-- Een chatbot geeft je een jaartal voor je werkstuk. Wat doe je?
-- Welke gegevens vul je nooit in bij een chatbot? Noem er twee.
-- Mag je een foto van een klasgenoot met AI aanpassen als hij het niet weet?
-- Wat is AGI? Bestaat het al?
+1. Wat betekent AI?
+2. Hoe maakt een chatbot een antwoord?
+3. Wat is hallucineren?
+4. Noem twee dingen waar AI vaak goed in is.
+5. Een chatbot geeft je een jaartal voor je werkstuk. Wat doe je?
+6. Welke gegevens vul je nooit in bij een chatbot? Noem er twee.
+7. Mag je een foto van een klasgenoot met AI aanpassen als hij het niet weet?
+8. Wat is AGI? Bestaat het al?
 ??? Antwoorden
 1. Kunstmatige intelligentie: een programma dat leert van heel veel voorbeelden.
 2. Hij raadt steeds het volgende woord, op basis van de tekst die hij heeft gelezen.

@@ -3,7 +3,7 @@ titel: Wat is programmeren?
 sub: Hoe je een computer laat doen wat jij wilt
 versie: 28.02
 ---
-![](beeld/wat-is-programmeren/01-beeld.webp){klein}
+![Een programma van blokken](beeld/wat-is-programmeren/01-beeld.webp){klein}
 Je telefoon, een verkeerslicht, een wasmachine, je favoriete game: overal zit een programma in. Iemand heeft dat bedacht en opgeschreven. Dat noem je programmeren. In deze uitleg lees je wat programmeren is, hoe een programma werkt en hoe je zelf kunt beginnen.
 
 # Een computer doet precies wat je zegt
@@ -25,7 +25,7 @@ Je kunt op twee manieren programmeren.
 **Met blokken.** Je sleept blokjes in elkaar, als puzzelstukjes. Je kunt geen tikfouten maken. Zo begin je.
 **Met tekst.** Je typt de opdrachten zelf. Zo werken echte programmeurs.
 Achter elk blok zit tekst. Wat je met blokken maakt, kun je later ook typen.
-![](beeld/wat-is-programmeren/01-beeld.webp){klein}
+![Een programma van blokken](beeld/wat-is-programmeren/01-beeld.webp){klein}
 
 # Welke programmeertaal past bij jou?
 Er zijn honderden programmeertalen. Welke past bij jou? Dat hangt af van wat je wilt maken.
@@ -40,9 +40,9 @@ Er zijn honderden programmeertalen. Welke past bij jou? Dat hangt af van wat je 
 # Wat programmeren wij op school?
 Op school hebben we ook robots en elektronica. Dat is leuk, maar wel pittig.
 **micro:bit.** Een klein computertje met 25 lampjes en twee knoppen. Je programmeert hem in MakeCode, met blokken.
-![](beeld/wat-is-programmeren/02-beeld.webp){klein}
+![De micro:bit, versie 2 en versie 1](beeld/wat-is-programmeren/02-beeld.webp){klein}
 **LEGO SPIKE Prime.** Een robot die je zelf bouwt. Je programmeert hem in de SPIKE App, met blokken.
-![](beeld/wat-is-programmeren/03-beeld.webp){klein}
+![Een robot van LEGO SPIKE Prime](beeld/wat-is-programmeren/03-beeld.webp){klein}
 **Arduino.** Elektronica met draadjes, lampjes en sensoren. Je begint met blokken in Tinkercad en gaat daarna naar tekst. Dit is het moeilijkst.
 **3D-printer en laser.** Die programmeer je niet zelf. Bambu Studio en xTool Studio maken het programma voor je.
 !letop: Let op | Begin niet meteen met een robot. Oefen eerst met blokken in Scratch of in MakeCode op het scherm. Werk met de robots en de elektronica alleen als je docent dat zegt.

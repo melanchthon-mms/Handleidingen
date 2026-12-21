@@ -95,6 +95,11 @@ class Omzetter:
                 while i < len(regels) and regels[i].startswith('- '):
                     items.append(f'<li>{inline(regels[i][2:].strip())}</li>'); i += 1
                 uit.append('<ul>' + ''.join(items) + '</ul>'); continue
+            if re.match(r'^\d+\. ', r):                # genummerde lijst
+                items = []
+                while i < len(regels) and re.match(r'^\d+\. ', regels[i]):
+                    items.append(f'<li>{inline(regels[i].split(". ", 1)[1].strip())}</li>'); i += 1
+                uit.append('<ol>' + ''.join(items) + '</ol>'); continue
             if r.startswith('|'):
                 rijen = []
                 while i < len(regels) and regels[i].startswith('|'):
